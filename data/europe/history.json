@@ -798,12 +798,13 @@
     },
     {
       "id": "pace-dayton",
-      "title": "Honouring of membership obligations to the Council of Europe by Bosnia and Herzegovina",
+      "title": "The honouring of obligations and commitments by Bosnia and Herzegovina",
       "organization": "Parliamentary Assembly of the Council of Europe",
       "url": "https://assembly.coe.int/nw/xml/XRef/Xref-XML2HTML-en.asp?fileid=33735&lang=en",
       "type": "institution",
       "claims": "代頓協議、波士尼亞與赫塞哥維納的國家延續及憲政安排。",
-      "accessed": "2026-12-01"
+      "accessed": "2026-12-01",
+      "published": "2024-09-13"
     },
     {
       "id": "ec-croatia-accession",
@@ -851,6 +852,15 @@
       "claims": "2025 年羅馬尼亞與匈牙利和保加利亞邊境措施，以及例行查驗撤除後的抽查。",
       "accessed": "2026-12-01",
       "published": "2025-02-02"
+    },
+    {
+      "id": "halmstad-engelbrekt",
+      "title": "The Engelbrekt Rebellion, 1434–1436",
+      "organization": "Halmstad historia, Föreningen Gamla Halmstad",
+      "url": "https://stadshistoria.gamlahalmstad.se/en/stadshistoria-inlagg/the-engelbrekt-rebellion-1434-1436-en/",
+      "type": "institution",
+      "claims": "恩厄爾布雷克特起事的稅賦背景及各地方團體參與。",
+      "accessed": "2026-12-01"
     }
   ],
   "periods": [
@@ -2964,7 +2974,8 @@
       "sources": [
         "historiska-kalmar",
         "skbl-margareta",
-        "loc-sweden-vasa"
+        "loc-sweden-vasa",
+        "halmstad-engelbrekt"
       ],
       "sections": [
         {
@@ -2988,7 +2999,8 @@
           "text": "瑞典在十五世紀數次脫離共同統治，又曾重返聯盟。1523 年古斯塔夫・瓦薩獲選為瑞典國王後，三國共主的安排結束。丹麥與挪威的政治關係繼續發展，使不同北歐王國在聯盟後出現各自的制度路徑。這些分歧解釋了北歐共主在同一憲制安排下何以具有不同的地方政治經驗。例如十五世紀瑞典的恩厄爾布雷克特（Engelbrekt）起事，使各地對稅收及地方管理的爭議直接進入聯盟政治。地方勢力可以據此重新協商對共同君主的支持。",
           "sources": [
             "historiska-kalmar",
-            "loc-sweden-vasa"
+            "loc-sweden-vasa",
+            "halmstad-engelbrekt"
           ]
         }
       ],
