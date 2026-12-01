@@ -1,0 +1,30 @@
+[
+  {
+    "id": "natural-earth",
+    "title": "Natural Earth 1:50m Vector Data, release v5.1.2",
+    "organization": "Natural Earth",
+    "url": "https://www.naturalearthdata.com/downloads/",
+    "license": "Public domain",
+    "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "type": "geospatial-dataset",
+    "accessed": "2026-12-01",
+    "supportedClaims": [
+      "Generalized modern coastline, islands, drainage, lake polygons, modern boundary reference lines and selected mountain range areas."
+    ]
+  },
+  {
+    "id": "cliopatria",
+    "title": "Cliopatria – A geospatial database of world-wide political entities from 3400BCE to 2024CE, v0.2.2",
+    "organization": "Bennett et al., Seshat Global History Databank",
+    "url": "https://doi.org/10.1038/s41597-025-04516-9",
+    "publicationDate": "2025-02-12",
+    "datasetUrl": "https://github.com/Seshat-Global-History-Databank/cliopatria/tree/v0.2.2",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "type": "historical-geospatial-dataset",
+    "accessed": "2026-12-01",
+    "supportedClaims": [
+      "Approximate reconstructions of selected territories at 117, 800, 1517, 1648, 1815, 1914, and 1989 CE. Original source feature names and ranges accompany geometry."
+    ]
+  }
+]

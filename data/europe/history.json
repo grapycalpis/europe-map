@@ -1,0 +1,3644 @@
+{
+  "sources": [
+    {
+      "id": "acropolis-museum",
+      "title": "The Parthenon Gallery",
+      "organization": "Acropolis Museum",
+      "url": "https://www.theacropolismuseum.gr/en/exhibit-halls/parthenon-gallery",
+      "accessed": "2026-12-01",
+      "type": "museum",
+      "claims": "帕德嫩神廟的建造年代、雕塑裝飾與建築用途。"
+    },
+    {
+      "id": "unesco-acropolis",
+      "title": "Acropolis, Athens",
+      "organization": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/404/",
+      "accessed": "2026-12-01",
+      "type": "institution",
+      "claims": "雅典衛城的古典時代建築群與文化背景。"
+    },
+    {
+      "id": "met-augustan",
+      "title": "Augustan Rule (27 B.C.–14 A.D.)",
+      "organization": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/essays/augustan-rule-27-b-c-14-a-d",
+      "accessed": "2026-12-01",
+      "type": "museum",
+      "claims": "奧古斯都的掌權過程、在位年代及羅馬的公共建築與藝術。",
+      "published": "2000-10-01"
+    },
+    {
+      "id": "met-byzantium",
+      "title": "Byzantium (ca. 330–1453)",
+      "organization": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/essays/byzantium-ca-330-1453",
+      "accessed": "2026-12-01",
+      "type": "museum",
+      "claims": "東羅馬帝國分期、君士坦丁堡及帝國終結。"
+    },
+    {
+      "id": "unesco-lubeck",
+      "title": "Hanseatic City of Lübeck",
+      "organization": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/272/",
+      "accessed": "2026-12-01",
+      "type": "institution",
+      "claims": "呂貝克的北歐海上貿易地位及城市遺產。"
+    },
+    {
+      "id": "unesco-visby",
+      "title": "Hanseatic Town of Visby",
+      "organization": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/731/",
+      "accessed": "2026-12-01",
+      "type": "institution",
+      "claims": "維斯比在十二至十四世紀的波羅的海貿易角色及遺跡。"
+    },
+    {
+      "id": "national-archives-magna-carta",
+      "title": "Magna Carta",
+      "organization": "The National Archives (United Kingdom)",
+      "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/medieval/magna-carta/",
+      "accessed": "2026-12-01",
+      "type": "archive",
+      "claims": "英格蘭大憲章的背景、1215 年版本及後續修訂。"
+    },
+    {
+      "id": "commons-magna-carta",
+      "title": "Magna Carta: Does it still matter?",
+      "organization": "House of Commons Library",
+      "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-11169/",
+      "accessed": "2026-12-01",
+      "type": "institution",
+      "claims": "1215 年大憲章的日期、地點及現存條款的法律地位。"
+    },
+    {
+      "id": "opera-duomo",
+      "title": "Brunelleschi’s Dome",
+      "organization": "Opera di Santa Maria del Fiore",
+      "url": "https://duomo.firenze.it/en/40/dome",
+      "accessed": "2026-12-01",
+      "type": "museum",
+      "claims": "佛羅倫斯主教座堂圓頂的 1420–1436 年工期、設計及雙層結構。"
+    },
+    {
+      "id": "openstax-ottomans",
+      "title": "The Ottomans and the Mongols",
+      "organization": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/17-1-the-ottomans-and-the-mongols",
+      "accessed": "2026-12-01",
+      "type": "textbook",
+      "claims": "1453 年君士坦丁堡圍城、鄂圖曼取得城市及其重建。"
+    },
+    {
+      "id": "loc-theses",
+      "title": "Ninety-Five Theses",
+      "organization": "Library of Congress",
+      "url": "https://www.loc.gov/item/2021667736/",
+      "accessed": "2026-12-01",
+      "type": "archive",
+      "claims": "九十五條論綱的文本、1517 年印刷傳播及路德生平。",
+      "published": "1517"
+    },
+    {
+      "id": "unesco-wittenberg",
+      "title": "Luther Memorials in Eisleben and Wittenberg",
+      "organization": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/783/",
+      "accessed": "2026-12-01",
+      "type": "institution",
+      "claims": "路德在維滕貝格與艾斯萊本的活動地點及紀念遺址。"
+    },
+    {
+      "id": "ghdi-augsburg",
+      "title": "The Religious Peace of Augsburg (September 25, 1555)",
+      "organization": "German Historical Institute, Washington, DC",
+      "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/ghdi%3Adocument-4386",
+      "accessed": "2026-12-01",
+      "type": "primary",
+      "claims": "奧格斯堡宗教和約的適用教派、帝國等級、保留條款及臣民遷徙。",
+      "published": "1555-09-25"
+    },
+    {
+      "id": "unesco-lublin",
+      "title": "The Act of the Union of Lublin document",
+      "organization": "UNESCO Memory of the World",
+      "url": "https://www.unesco.org/en/memory-world/act-union-lublin-document",
+      "accessed": "2026-12-01",
+      "type": "archive",
+      "claims": "1569 年盧布林聯合法令締造波蘭與立陶宛的共同政治體制。"
+    },
+    {
+      "id": "poland-warsaw",
+      "title": "MFA statement on anniversary of signing Warsaw Confederation",
+      "organization": "Ministry of Foreign Affairs of Poland",
+      "url": "https://www.gov.pl/web/diplomacy/mfa-statement-on-anniversary-of-signing-warsaw-confederation",
+      "accessed": "2026-12-01",
+      "type": "institution",
+      "claims": "1573 年貴族同盟為不同信仰者約定宗教和平的背景。"
+    },
+    {
+      "id": "musee-thirty-years",
+      "title": "The Thirty Year War (1618–1648)",
+      "organization": "Musée protestant",
+      "url": "https://museeprotestant.org/en/notice/the-thirty-year-war-1618-1648/",
+      "accessed": "2026-12-01",
+      "type": "museum",
+      "claims": "布拉格事件、三十年戰爭的階段、外部參戰與戰後和約。"
+    },
+    {
+      "id": "ghdi-westphalia",
+      "title": "Peace Treaties of Westphalia (October 14/24, 1648)",
+      "organization": "German Historical Institute, Washington, DC",
+      "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/peace-treaties-of-westphalia-october-14-24-1648",
+      "accessed": "2026-12-01",
+      "type": "primary",
+      "claims": "奧斯納布呂克與明斯特條約節錄、正常年、教派平等、帝國憲制和割讓條款。",
+      "published": "1648-10-24"
+    },
+    {
+      "id": "osiander-westphalia",
+      "title": "Sovereignty, International Relations, and the Westphalian Myth",
+      "organization": "Andreas Osiander, International Organization",
+      "url": "https://www.cambridge.org/core/journals/international-organization/article/abs/sovereignty-international-relations-and-the-westphalian-myth/33B6B7773432BE494F31518952ABE881",
+      "accessed": "2026-12-01",
+      "type": "research",
+      "claims": "對「1648 年創造主權國家體系」這項國際關係學敘事的批判。",
+      "published": "2001"
+    },
+    {
+      "id": "openstax-french-revolution",
+      "title": "Revolutions: America, France, and Haiti",
+      "organization": "OpenStax, Rice University",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/7-3-revolutions-america-france-and-haiti",
+      "accessed": "2026-12-01",
+      "type": "textbook",
+      "claims": "革命的財政及社會背景、憲政轉變、法國共和與法屬加勒比殖民地。"
+    },
+    {
+      "id": "elysee-rights",
+      "title": "The Declaration of the Rights of Man and of the Citizen",
+      "organization": "Presidency of the French Republic",
+      "url": "https://www.elysee.fr/en/french-presidency/the-declaration-of-the-rights-of-man-and-of-the-citizen",
+      "accessed": "2026-12-01",
+      "type": "primary",
+      "claims": "1789 年宣言的背景與條文，包括自由、國民主權、法律及財產權。",
+      "published": "1789-08-26"
+    },
+    {
+      "id": "bnf-gouges",
+      "title": "Olympe de Gouges (1748–1793)",
+      "organization": "Bibliothèque nationale de France",
+      "url": "https://www.bnf.fr/fr/mediatheque/olympe-de-gouges-1748-1793",
+      "accessed": "2026-12-01",
+      "type": "archive",
+      "claims": "奧蘭普・德古熱生平及其 1791 年宣言。"
+    },
+    {
+      "id": "fondation-brumaire",
+      "title": "18 Brumaire: the context and course of a coup d’État",
+      "organization": "Fondation Napoléon",
+      "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/18-brumaire-the-context-and-course-of-a-coup-detat",
+      "accessed": "2026-12-01",
+      "type": "research",
+      "claims": "霧月政變的政治背景、1799 年 11 月 9–10 日的過程及執政府形成。"
+    },
+    {
+      "id": "fondation-revolution-end",
+      "title": "Did the French Revolution end with the coup d’état of 18 Brumaire?",
+      "organization": "Fondation Napoléon",
+      "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/did-the-french-revolution-end-with-the-coup-detat-of-18-brumaire-how-should-historians-approach-this-historical-event",
+      "accessed": "2026-12-01",
+      "type": "research",
+      "claims": "法國大革命結束日期的不同歷史解釋。"
+    },
+    {
+      "id": "austria-vienna",
+      "title": "The Congress of Vienna",
+      "organization": "Federal Chancellery of Austria",
+      "url": "https://www.bundeskanzleramt.gv.at/en/federal-chancellery/visit-us/history/the-congress-of-vienna.html",
+      "accessed": "2026-12-01",
+      "type": "institution",
+      "claims": "1814–1815 年維也納會議的背景、會議參與者及歐洲秩序重組。"
+    },
+    {
+      "id": "unesco-vienna",
+      "title": "Final Document of the Congress of Vienna 1815",
+      "organization": "Austrian Commission for UNESCO",
+      "url": "https://www.unesco.at/en/communication/documentary-heritage/memory-of-the-world-in-austria/final-document-of-the-congress-of-vienna-1815",
+      "accessed": "2026-12-01",
+      "type": "archive",
+      "claims": "1815 年最後議定書原件、日期及其部分具體條款。"
+    },
+    {
+      "id": "historic-england-rail",
+      "title": "A Brief Overview of the Stockton & Darlington Railway",
+      "organization": "Historic England",
+      "url": "https://historicengland.org.uk/whats-new/research/a-brief-overview-of-the-stockton-and-darlington-railway/",
+      "accessed": "2026-12-01",
+      "type": "institution",
+      "claims": "1825 年 9 月 27 日鐵路開通、蒸汽牽引及早期鐵路稱號的區別。"
+    },
+    {
+      "id": "sciencemuseum-stephenson",
+      "title": "George Stephenson",
+      "organization": "Science Museum Group",
+      "url": "https://collection.sciencemuseumgroup.org.uk/people/ap43/stephenson-george",
+      "accessed": "2026-12-01",
+      "type": "museum",
+      "claims": "喬治・史蒂芬生的生卒年與鐵路工程生涯。"
+    },
+    {
+      "id": "mendelu-mendel",
+      "title": "G. J. Mendel",
+      "organization": "Mendel University in Brno",
+      "url": "https://mendelzije.mendelu.cz/en/g-j-mendel",
+      "accessed": "2026-12-01",
+      "type": "institution",
+      "claims": "孟德爾的生平、布爾諾和豌豆雜交實驗。"
+    },
+    {
+      "id": "brno-mendel-manuscript",
+      "title": "About the Manuscript",
+      "organization": "Old Brno Abbey and the Mendel Manuscript project",
+      "url": "https://www.mendel-genetics.cz/en/about-the-manuscript/?lang=en",
+      "accessed": "2026-12-01",
+      "type": "archive",
+      "claims": "1865 年植物雜交論文手稿及 1866 年的出版。"
+    },
+    {
+      "id": "austria-sarajevo",
+      "title": "The Sarajevo assassination",
+      "organization": "Heeresgeschichtliches Museum",
+      "url": "https://www.hgm.at/en/visit-our-museums/museum-of-military-history/exhibitions/the-sarajevo-assassination",
+      "accessed": "2026-12-01",
+      "type": "museum",
+      "claims": "斐迪南大公與蘇菲遇刺的日期、地點及相關文物。"
+    },
+    {
+      "id": "eu-schuman",
+      "title": "Schuman Declaration May 1950",
+      "organization": "European Union",
+      "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59/schuman-declaration-may-1950_en",
+      "accessed": "2026-12-01",
+      "type": "primary",
+      "claims": "1950 年舒曼宣言的全文、共同煤鋼機構構想及六個創始國。",
+      "published": "1950-05-09"
+    },
+    {
+      "id": "eu-monnet",
+      "title": "Jean Monnet: the unifying force behind the birth of the European Union",
+      "organization": "European Union",
+      "url": "https://european-union.europa.eu/principles-countries-history/history-eu/eu-pioneers/jean-monnet_en",
+      "accessed": "2026-12-01",
+      "type": "institution",
+      "claims": "尚・莫內及其對戰後煤鋼整合的推動。"
+    },
+    {
+      "id": "eu-founding",
+      "title": "Founding agreements",
+      "organization": "European Union",
+      "url": "https://european-union.europa.eu/principles-countries-history/principles-and-values/founding-agreements_en",
+      "accessed": "2026-12-01",
+      "type": "institution",
+      "claims": "歐洲整合各條約的締約日、生效日與目的。"
+    },
+    {
+      "id": "berlin-opening",
+      "title": "Opening and fall of the Berlin Wall",
+      "organization": "State of Berlin",
+      "url": "https://www.berlin.de/en/history/8482274-8619314-opening-and-fall-of-the-berlin-wall.en.html",
+      "accessed": "2026-12-01",
+      "type": "institution",
+      "claims": "柏林圍牆與 1989 年 11 月 9 日口岸開放。"
+    },
+    {
+      "id": "us-berlin-wall",
+      "title": "The Rise and Fall of the Berlin Wall",
+      "organization": "National Museum of American Diplomacy",
+      "url": "https://diplomacy.state.gov/berlin-wall/",
+      "accessed": "2026-12-01",
+      "type": "museum",
+      "claims": "柏林圍牆形成、1989 年圍牆開放及其冷戰背景。"
+    },
+    {
+      "id": "lemo-schabowski-note",
+      "title": "Dokument: Original „Schabowski-Zettel“",
+      "organization": "Stiftung Haus der Geschichte der Bundesrepublik Deutschland",
+      "url": "https://www.hdg.de/lemo/bestand/objekt/dokument-notizzettel-schabowski.html",
+      "accessed": "2026-12-01",
+      "type": "primary",
+      "claims": "沙博夫斯基新聞發布會帶到現場的旅行規定備忘與同晚邊界開放。",
+      "published": "1989-11-09"
+    },
+    {
+      "id": "lemo-schabowski",
+      "title": "Günter Schabowski 1929–2015",
+      "organization": "Stiftung Haus der Geschichte der Bundesrepublik Deutschland",
+      "url": "https://www.hdg.de/lemo/biografie/guenter-schabowski",
+      "accessed": "2026-12-01",
+      "type": "museum",
+      "claims": "沙博夫斯基生卒年、在東德黨內的職務及記者會。"
+    },
+    {
+      "id": "un-german-settlement",
+      "title": "Treaty on the Final Settlement with Respect to Germany",
+      "organization": "United Nations Treaty Collection",
+      "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002800b8042",
+      "accessed": "2026-12-01",
+      "type": "primary",
+      "claims": "兩德與美、英、法、蘇六方簽署的最終解決條約，以及簽署地和日期。",
+      "published": "1990-09-12"
+    },
+    {
+      "id": "dutch-munster",
+      "title": "Eindelijk vrede (1648)",
+      "organization": "Nationaal Archief",
+      "url": "https://www.nationaalarchief.nl/beleven/onderwijs/bronnenbox/eindelijk-vrede-1648",
+      "type": "archive",
+      "claims": "明斯特西荷和約的原件、簽署與批准及承認荷蘭共和國。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "habsburg-ferdinand",
+      "title": "Ferdinand III",
+      "organization": "Schloß Schönbrunn Kultur- und Betriebsges.m.b.H.",
+      "url": "https://www.habsburger.net/en/persons/habsburg-emperor/ferdinand-iii",
+      "type": "institution",
+      "claims": "斐迪南三世的生卒年及統治時期。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "nationalmuseum-kristina",
+      "title": "Christina (1626–1689), Queen of Sweden, as Minerva, c. 1654",
+      "organization": "Nationalmuseum, Sweden",
+      "url": "https://collection.nationalmuseum.se/en/collection/item/40025/",
+      "type": "museum",
+      "claims": "瑞典克里斯蒂娜女王的姓名及生卒年。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "ghdi-empire",
+      "title": "The Holy Roman Empire, 1648–1815: Introduction",
+      "organization": "German Historical Institute, Washington, DC",
+      "url": "https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/introduction",
+      "type": "research",
+      "claims": "十七至十九世紀初帝國及其政治體制的變遷。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "rijksmuseum-republic",
+      "title": "The Republic",
+      "organization": "Rijksmuseum",
+      "url": "https://www.rijksmuseum.nl/en/collection/node/The-Republic--2447420802fc4934bd9db55c8c6cc003",
+      "type": "museum",
+      "claims": "荷蘭共和國的政治體系、財富、軍事與商業。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "versailles-louis",
+      "title": "Louis XVI",
+      "organization": "Château de Versailles",
+      "url": "https://www.chateauversailles.fr/decouvrir/histoire/grands-personnages/louis-xvi",
+      "type": "museum",
+      "claims": "路易十六的生卒年、王室駐地及 1789 年至 1793 年的事蹟。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "versailles-napoleon",
+      "title": "Napoleon I",
+      "organization": "Château de Versailles",
+      "url": "https://en.chateauversailles.fr/discover/history/great-characters/napoleon-i",
+      "type": "museum",
+      "claims": "拿破崙的生卒年、執政和任帝時期。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "eu-schuman-biography",
+      "title": "Robert Schuman: the architect of the European integration project",
+      "organization": "European Union",
+      "url": "https://european-union.europa.eu/principles-countries-history/history-eu/eu-pioneers/robert-schuman_en",
+      "type": "institution",
+      "claims": "舒曼的生平和推動戰後歐洲整合的事蹟。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "openuni-july-crisis",
+      "title": "The July Crisis: A chronology",
+      "organization": "The Open University",
+      "url": "https://www.open.edu/openlearn/history-the-arts/history/world-history/the-july-crisis-chronology",
+      "type": "institution",
+      "claims": "1914 年七月危機與各列強宣戰的外交時間順序。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "met-western-rome",
+      "title": "Italian Peninsula, 1–500 A.D.",
+      "organization": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/ht/05/eust",
+      "type": "museum",
+      "claims": "476 年西羅馬帝國結束的編年分期。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "dhm-empire",
+      "title": "Heiliges Römisches Reich Deutscher Nation: 962–1806",
+      "organization": "Deutsches Historisches Museum",
+      "url": "https://www.dhm.de/publikation/heiliges-roemisches-reich-deutscher-nation-962-1806/",
+      "type": "museum",
+      "claims": "神聖羅馬帝國的分期。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "loc-sweden-vasa",
+      "title": "On this Day in 1523: Gustav Vasa Elected King",
+      "organization": "Library of Congress",
+      "url": "https://blogs.loc.gov/law/2023/06/on-this-day-in-1523-gustav-vasa-elected-king-happy-500-sweden/",
+      "type": "archive",
+      "claims": "古斯塔夫・瓦薩 1523 年當選瑞典國王。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "swiss-old-confederacy",
+      "title": "The Old Swiss Confederacy",
+      "organization": "Swiss Federal Archives",
+      "url": "https://www.bar.admin.ch/en/the-old-swiss-confederacy",
+      "type": "archive",
+      "claims": "瑞士邦聯的早期歷史與 1291 年文書的定位。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "swiss-before-1798",
+      "title": "The Confederation before 1798: Switzers, Swiss and Helvetians",
+      "organization": "Swiss Federal Archives",
+      "url": "https://www.bar.admin.ch/en/the-confederation-before-1798",
+      "type": "archive",
+      "claims": "瑞士邦聯在 1798 年因海爾維第共和國成立而結束。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "austria-history",
+      "title": "History",
+      "organization": "Austrian Federal Ministry for European and International Affairs",
+      "url": "https://www.bmeia.gv.at/oev-wien/about-austria/history",
+      "type": "institution",
+      "claims": "奧匈帝國的建立與解體、奧地利近代的政治歷程。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "bundestag-bonn",
+      "title": "3. November 1949: Bonn setzt sich gegen Frankfurt durch",
+      "organization": "German Bundestag",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/1949-11-03-regierungssitz-bonn-337836",
+      "type": "archive",
+      "claims": "波昂被選為西德聯邦議會與政府所在地。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "berlin-wall-foundation",
+      "title": "The Berlin Wall",
+      "organization": "Berlin Wall Foundation",
+      "url": "https://www.stiftung-berliner-mauer.de/en/topics/berlin-wall",
+      "type": "museum",
+      "claims": "柏林圍牆的邊境管制、歷史時期及死亡案例。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "bundesarchiv-1989",
+      "title": "November 1989: Massendemonstration, Maueröffnung, Regierungswechsel und innere Krise des MfS",
+      "organization": "Bundesarchiv",
+      "url": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/storys/die-stasi-im-jahr-1989/november-1989/",
+      "type": "archive",
+      "claims": "11 月 4 日柏林大規模示威及 11 月 9 日邊界開放的官方檔案。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "fordham-einhard",
+      "title": "Einhard: The Life of Charlemagne",
+      "organization": "Fordham University, Internet Medieval Sourcebook",
+      "url": "https://sourcebooks.fordham.edu/basis/einhard.asp",
+      "type": "primary",
+      "claims": "艾因哈德敘述查理曼與教宗及西元 800 年羅馬加冕。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "unesco-aachen",
+      "title": "Aachen Cathedral",
+      "organization": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/00003/",
+      "type": "institution",
+      "claims": "亞琛宮廷禮拜堂與查理曼活動。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "ieu-christianization",
+      "title": "Christianization of Ukraine",
+      "organization": "Canadian Institute of Ukrainian Studies, University of Alberta",
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CC%5CH%5CChristianizationofUkraine.htm",
+      "type": "research",
+      "claims": "弗拉基米爾大公受洗、杜聶伯河洗禮及教會組織；事件年代存在分歧。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "ushmm-poland",
+      "title": "Invasion of Poland, Fall 1939",
+      "organization": "United States Holocaust Memorial Museum",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/invasion-of-poland-fall-1939",
+      "type": "museum",
+      "claims": "德軍入侵、英法宣戰、蘇聯入侵及波蘭遭占領。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "auschwitz-liberation",
+      "title": "Day of liberation",
+      "organization": "Auschwitz-Birkenau State Museum",
+      "url": "https://www.auschwitz.org/en/history/liberation/day-of-liberation/",
+      "type": "museum",
+      "claims": "奧斯威辛獲解放的日期、留下的囚犯以及解放後救援。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "us-archives-surrender",
+      "title": "Surrender of Germany (1945)",
+      "organization": "U.S. National Archives",
+      "url": "https://www.archives.gov/milestone-documents/surrender-of-germany",
+      "type": "primary",
+      "claims": "德國軍事投降文件、法國漢斯與柏林的簽署過程。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "lithuania-history",
+      "title": "History of Lithuania",
+      "organization": "Ministry of Foreign Affairs of Lithuania",
+      "url": "https://www.urm.lt/en/travel-and-residence/about-lithuania/history-of-lithuania/1339",
+      "type": "institution",
+      "claims": "1939 年秘密議定書、立陶宛恢復獨立、1991 年事件及國際承認。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "ieu-belavezha",
+      "title": "Belavezha Agreement",
+      "organization": "Canadian Institute of Ukrainian Studies, University of Alberta",
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CB%5CE%5CBelavezhaAgreement.htm",
+      "type": "research",
+      "claims": "白俄羅斯、俄羅斯和烏克蘭領袖締約，蘇聯解體與獨立國家國協成立。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "eu-enlargement-2004",
+      "title": "2004 enlargement: facts and figures",
+      "organization": "Council of the European Union",
+      "url": "https://www.consilium.europa.eu/en/infographics/2004-enlargement-facts-and-figures/",
+      "type": "institution",
+      "claims": "2004 年 5 月 1 日加入歐盟的十個國家與擴大規模。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "irish-cso-enlargement",
+      "title": "Timeline of Key Events: Ireland and the EU at 50",
+      "organization": "Central Statistics Office, Ireland",
+      "url": "https://www.cso.ie/en/releasesandpublications/ep/p-ieu50/irelandandtheeuat50/timelineofkeyevents/",
+      "type": "institution",
+      "claims": "2004 年輪值主席國愛爾蘭在都柏林鳳凰公園舉辦歐盟迎新活動。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "auschwitz-history",
+      "title": "History",
+      "organization": "Auschwitz-Birkenau State Museum",
+      "url": "https://www.auschwitz.org/en/history/",
+      "type": "museum",
+      "claims": "奧斯威辛設立年代、地理位置、強迫勞動和大規模殺害的歷史背景。",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "periods": [
+    {
+      "id": "antiquity",
+      "name": "古典古代",
+      "en": "Classical Antiquity",
+      "start": -800,
+      "end": 500
+    },
+    {
+      "id": "late-antiquity",
+      "name": "晚期古代",
+      "en": "Late Antiquity",
+      "start": 250,
+      "end": 750
+    },
+    {
+      "id": "middle-ages",
+      "name": "中世紀",
+      "en": "Middle Ages",
+      "start": 500,
+      "end": 1500
+    },
+    {
+      "id": "renaissance",
+      "name": "文藝復興",
+      "en": "Renaissance",
+      "start": 1300,
+      "end": 1600
+    },
+    {
+      "id": "early-modern",
+      "name": "近世歐洲",
+      "en": "Early Modern Europe",
+      "start": 1500,
+      "end": 1800
+    },
+    {
+      "id": "revolutions",
+      "name": "革命與工業化",
+      "en": "Revolutions and Industrialisation",
+      "start": 1750,
+      "end": 1914
+    },
+    {
+      "id": "world-wars",
+      "name": "世界大戰與戰間期",
+      "en": "World Wars and Interwar Period",
+      "start": 1914,
+      "end": 1945
+    },
+    {
+      "id": "cold-war",
+      "name": "冷戰",
+      "en": "Cold War",
+      "start": 1947,
+      "end": 1991
+    },
+    {
+      "id": "european-integration",
+      "name": "歐洲整合",
+      "en": "European Integration",
+      "start": 1950,
+      "end": 2026
+    }
+  ],
+  "polities": [
+    {
+      "id": "roman-empire",
+      "name": "羅馬帝國",
+      "en": "Roman Empire",
+      "start": -27,
+      "end": 476,
+      "color": "#a04c42",
+      "places": [
+        "rome"
+      ],
+      "sources": [
+        "met-augustan",
+        "met-byzantium",
+        "met-western-rome"
+      ],
+      "summary": "奧古斯都建立元首制。其後帝國治理及宮廷所在多次改變。這筆分期涵蓋元首制建立至西羅馬皇帝職位終結，東部的後續史另見東羅馬帝國。",
+      "summaryEn": "Augustus established the Principate. This entry runs from its establishment to the end of the western imperial office. The Byzantine Empire entry follows the later history of the eastern empire."
+    },
+    {
+      "id": "byzantine-empire",
+      "name": "東羅馬帝國",
+      "en": "Byzantine Empire",
+      "start": 330,
+      "end": 1453,
+      "color": "#8b5a77",
+      "places": [
+        "istanbul"
+      ],
+      "sources": [
+        "met-byzantium",
+        "openstax-ottomans"
+      ],
+      "summary": "君士坦丁堡成為東地中海的帝國政治中心。今日常稱拜占庭帝國，當時的臣民沿用羅馬人的身分。這裡以君士坦丁堡於 330 年落成作為分期起點。",
+      "summaryEn": "Constantinople became the political centre of the Eastern Roman Empire. The Byzantine label is a later convention; its inhabitants identified as Romans. This chronology begins with the dedication of Constantinople in 330."
+    },
+    {
+      "id": "holy-roman-empire",
+      "name": "神聖羅馬帝國",
+      "en": "Holy Roman Empire",
+      "start": 962,
+      "end": 1806,
+      "color": "#b2864f",
+      "places": [
+        "augsburg",
+        "prague",
+        "munster",
+        "osnabruck"
+      ],
+      "sources": [
+        "ghdi-augsburg",
+        "ghdi-westphalia",
+        "ghdi-empire",
+        "dhm-empire"
+      ],
+      "summary": "由皇帝與具有不同權利的諸侯、選侯、教會領主和城市共同構成。這裡採鄂圖一世加冕作為分期起點，至 1806 年帝國解體。",
+      "summaryEn": "The emperor shared authority with princes, electors, ecclesiastical lords and cities. The entry runs from the imperial coronation of Otto I to the dissolution of the empire in 1806."
+    },
+    {
+      "id": "kingdom-of-france",
+      "name": "法蘭西王國",
+      "en": "Kingdom of France",
+      "start": 987,
+      "end": 1792,
+      "color": "#506f9c",
+      "places": [
+        "paris",
+        "versailles"
+      ],
+      "sources": [
+        "ghdi-westphalia",
+        "versailles-louis",
+        "openstax-french-revolution"
+      ],
+      "summary": "卡佩王朝興起後的法國王國。此條目的截止年為革命中廢除王位的 1792 年。凡爾賽在波旁王朝晚期是王室宮廷駐地。",
+      "summaryEn": "This entry runs from the accession of the Capetian dynasty to the abolition of the monarchy in 1792. Versailles was the residence of the later Bourbon court."
+    },
+    {
+      "id": "sweden",
+      "name": "瑞典王國",
+      "en": "Kingdom of Sweden",
+      "start": 1523,
+      "end": 2026,
+      "color": "#477e81",
+      "places": [
+        "stockholm",
+        "osnabruck"
+      ],
+      "sources": [
+        "ghdi-westphalia",
+        "nationalmuseum-kristina",
+        "loc-sweden-vasa"
+      ],
+      "summary": "此條目採 1523 年建立瓦薩王朝為分期起點。十七世紀瑞典王室在波羅的海區域擴張，透過和約取得帝國北部若干封地。",
+      "summaryEn": "This entry uses the establishment of the Vasa dynasty in 1523 as its starting point. Seventeenth-century Sweden expanded around the Baltic and obtained several fiefs in the northern Holy Roman Empire."
+    },
+    {
+      "id": "dutch-republic",
+      "name": "尼德蘭聯省共和國",
+      "en": "Dutch Republic",
+      "start": 1588,
+      "end": 1795,
+      "color": "#ad6843",
+      "places": [
+        "the-hague",
+        "munster"
+      ],
+      "sources": [
+        "dutch-munster",
+        "rijksmuseum-republic"
+      ],
+      "summary": "北部諸省構成的共和國，中央事務由各省代表協商。西班牙於 1648 年正式承認共和國。",
+      "summaryEn": "A republic of northern provinces whose representatives negotiated common affairs. Spain formally recognised the republic in 1648."
+    },
+    {
+      "id": "swiss-confederacy",
+      "name": "舊瑞士邦聯",
+      "en": "Old Swiss Confederacy",
+      "start": 1291,
+      "end": 1798,
+      "color": "#8a684f",
+      "places": [],
+      "sources": [
+        "ghdi-westphalia",
+        "swiss-old-confederacy",
+        "swiss-before-1798"
+      ],
+      "summary": "由各邦及其盟友組成。1648 年和約承認其脫離帝國司法體系。條目採 1291 年聯盟文書至 1798 年制度轉變的分期。",
+      "summaryEn": "An alliance of cantons and their associates. In 1648, the settlement recognised its exemption from imperial jurisdiction. This entry covers the conventional period from the alliance charter of 1291 to the change of regime in 1798."
+    },
+    {
+      "id": "polish-lithuanian-commonwealth",
+      "name": "波蘭立陶宛聯邦",
+      "en": "Polish–Lithuanian Commonwealth",
+      "start": 1569,
+      "end": 1795,
+      "color": "#a45f6b",
+      "places": [
+        "lublin",
+        "warsaw"
+      ],
+      "sources": [
+        "unesco-lublin",
+        "poland-warsaw"
+      ],
+      "summary": "波蘭王國與立陶宛大公國透過盧布林聯合組成的聯邦，有共同君主和議會，兩個部分仍保留各自一些行政機構。",
+      "summaryEn": "The Kingdom of Poland and the Grand Duchy of Lithuania shared a monarch and parliament following the Union of Lublin, while retaining separate institutions in some areas."
+    },
+    {
+      "id": "ottoman-empire",
+      "name": "鄂圖曼帝國",
+      "en": "Ottoman Empire",
+      "start": 1299,
+      "end": 1922,
+      "color": "#5e7950",
+      "places": [
+        "istanbul"
+      ],
+      "sources": [
+        "openstax-ottomans"
+      ],
+      "summary": "由安那托利亞西北部興起的跨洲帝國，1453 年取得君士坦丁堡。此條目採常用的建國約年與蘇丹制廢除年。",
+      "summaryEn": "A transcontinental empire originating in north-western Anatolia. It took Constantinople in 1453. This entry uses the conventional foundation year and ends with the abolition of the sultanate."
+    },
+    {
+      "id": "french-first-republic",
+      "name": "法蘭西第一共和國",
+      "en": "French First Republic",
+      "start": 1792,
+      "end": 1804,
+      "color": "#5e73a2",
+      "places": [
+        "paris"
+      ],
+      "sources": [
+        "openstax-french-revolution",
+        "versailles-napoleon"
+      ],
+      "summary": "法國革命中廢除君主制後成立，共和期間歷經國民公會、督政府與執政府，至 1804 年改為帝國。",
+      "summaryEn": "Established after the monarchy was abolished. The republic went through the Convention, the Directory and the Consulate before the empire was proclaimed in 1804."
+    },
+    {
+      "id": "austria-hungary",
+      "name": "奧匈帝國",
+      "en": "Austria-Hungary",
+      "start": 1867,
+      "end": 1918,
+      "color": "#aa7658",
+      "places": [
+        "vienna",
+        "sarajevo"
+      ],
+      "sources": [
+        "austria-sarajevo",
+        "openuni-july-crisis",
+        "austria-history"
+      ],
+      "summary": "奧地利與匈牙利在共同君主之下的雙元國家。1914 年它管治波士尼亞與赫塞哥維納。",
+      "summaryEn": "A dual state linking Austria and Hungary under a shared monarch. In 1914 it administered Bosnia and Herzegovina."
+    },
+    {
+      "id": "east-germany",
+      "name": "德意志民主共和國",
+      "en": "German Democratic Republic",
+      "start": 1949,
+      "end": 1990,
+      "color": "#876282",
+      "places": [
+        "berlin"
+      ],
+      "sources": [
+        "us-berlin-wall",
+        "un-german-settlement"
+      ],
+      "summary": "東德。自蘇聯占領區建立，東柏林成為其政府所在地。1989 年邊界開放，統一程序在次年完成。",
+      "summaryEn": "East Germany was founded in the Soviet occupation zone and based its government in East Berlin. Its border opened in 1989, and the two German states were reunited the following year."
+    },
+    {
+      "id": "west-germany",
+      "name": "德意志聯邦共和國（統一前）",
+      "en": "Federal Republic of Germany (before reunification)",
+      "start": 1949,
+      "end": 1990,
+      "color": "#56799b",
+      "places": [
+        "bonn"
+      ],
+      "sources": [
+        "us-berlin-wall",
+        "un-german-settlement",
+        "bundestag-bonn"
+      ],
+      "summary": "通常稱西德，由西部占領區建立。條目呈現統一前時期。聯邦共和國在統一後延續。",
+      "summaryEn": "This entry covers the Federal Republic of Germany from its establishment in the western occupation zones through reunification in 1990. The Federal Republic continued as the reunified state."
+    }
+  ],
+  "places": [
+    {
+      "id": "athens",
+      "name": "雅典",
+      "en": "Athens",
+      "coord": [
+        23.726,
+        37.972
+      ],
+      "start": -447,
+      "summary": "地圖標記位於古典時期建築群所在的雅典衛城。",
+      "aliases": [
+        "Athína",
+        "Αθήνα",
+        "Acropolis",
+        "雅典衛城"
+      ],
+      "sources": [
+        "acropolis-museum",
+        "unesco-acropolis"
+      ]
+    },
+    {
+      "id": "rome",
+      "name": "羅馬",
+      "en": "Rome",
+      "coord": [
+        12.486,
+        41.894
+      ],
+      "start": -27,
+      "summary": "羅馬帝國早期的政治中心。元首制建立後，奧古斯都在首都推動大量公共建設。",
+      "aliases": [
+        "Roma",
+        "羅馬廣場"
+      ],
+      "sources": [
+        "met-augustan",
+        "fordham-einhard"
+      ]
+    },
+    {
+      "id": "istanbul",
+      "name": "伊斯坦堡",
+      "en": "Istanbul",
+      "coord": [
+        28.98,
+        41.009
+      ],
+      "start": 330,
+      "summary": "位在博斯普魯斯海峽南端的跨洲城市。歷史上曾是東羅馬和鄂圖曼帝國的首都。",
+      "aliases": [
+        "İstanbul",
+        "Constantinople",
+        "Konstantinoupolis",
+        "Byzantion",
+        "拜占庭",
+        "君士坦丁堡",
+        "伊斯坦布爾"
+      ],
+      "sources": [
+        "met-byzantium",
+        "openstax-ottomans"
+      ],
+      "names": [
+        {
+          "name": "君士坦丁堡",
+          "en": "Constantinople",
+          "start": 330,
+          "end": 1453
+        }
+      ]
+    },
+    {
+      "id": "lubeck",
+      "name": "呂貝克",
+      "en": "Lübeck",
+      "coord": [
+        10.686,
+        53.866
+      ],
+      "start": 1143,
+      "summary": "連接波羅的海與北歐市場的漢薩貿易城市。",
+      "aliases": [
+        "Luebeck",
+        "Lubeck",
+        "漢薩同盟"
+      ],
+      "sources": [
+        "unesco-lubeck",
+        "unesco-visby"
+      ]
+    },
+    {
+      "id": "visby",
+      "name": "維斯比",
+      "en": "Visby",
+      "coord": [
+        18.294,
+        57.64
+      ],
+      "start": 1161,
+      "summary": "哥特蘭島上的貿易港口，城牆、倉庫及商人住宅留存了中世紀貿易的痕跡。",
+      "aliases": [
+        "Gotland",
+        "哥特蘭"
+      ],
+      "sources": [
+        "unesco-visby"
+      ]
+    },
+    {
+      "id": "runnymede",
+      "name": "蘭尼米德",
+      "en": "Runnymede",
+      "coord": [
+        -0.566,
+        51.443
+      ],
+      "start": 1215,
+      "summary": "泰晤士河畔一帶，鄰近溫莎。1215 年約翰王與反對派貴族在此協商並同意大憲章。",
+      "aliases": [
+        "Runnymede Meadow",
+        "蘭尼米德草地"
+      ],
+      "sources": [
+        "national-archives-magna-carta",
+        "commons-magna-carta"
+      ]
+    },
+    {
+      "id": "florence",
+      "name": "佛羅倫斯",
+      "en": "Florence",
+      "coord": [
+        11.256,
+        43.773
+      ],
+      "start": 1420,
+      "summary": "阿諾河畔的托斯卡尼城市。標記位在文藝復興時期建成圓頂的聖母百花大教堂。",
+      "aliases": [
+        "Firenze",
+        "翡冷翠",
+        "Santa Maria del Fiore"
+      ],
+      "sources": [
+        "opera-duomo"
+      ]
+    },
+    {
+      "id": "wittenberg",
+      "name": "維滕貝格",
+      "en": "Wittenberg",
+      "coord": [
+        12.644,
+        51.866
+      ],
+      "start": 1517,
+      "summary": "薩克森的宗教改革中心之一。地圖標記位在城堡教堂附近。",
+      "aliases": [
+        "Lutherstadt Wittenberg",
+        "Vittenberg",
+        "威登堡"
+      ],
+      "sources": [
+        "loc-theses",
+        "unesco-wittenberg"
+      ]
+    },
+    {
+      "id": "augsburg",
+      "name": "奧格斯堡",
+      "en": "Augsburg",
+      "coord": [
+        10.899,
+        48.369
+      ],
+      "start": 1555,
+      "summary": "1555 年帝國議會召開之地，亦見於 1648 年特別規定教派平等的帝國城市名單。",
+      "aliases": [
+        "Augusta Vindelicorum"
+      ],
+      "sources": [
+        "ghdi-augsburg",
+        "ghdi-westphalia"
+      ]
+    },
+    {
+      "id": "lublin",
+      "name": "盧布林",
+      "en": "Lublin",
+      "coord": [
+        22.566,
+        51.249
+      ],
+      "start": 1569,
+      "summary": "1569 年議會在此協議波蘭王國與立陶宛大公國的聯合。",
+      "aliases": [
+        "Lublinas",
+        "Union of Lublin"
+      ],
+      "sources": [
+        "unesco-lublin"
+      ]
+    },
+    {
+      "id": "warsaw",
+      "name": "華沙",
+      "en": "Warsaw",
+      "coord": [
+        21.012,
+        52.233
+      ],
+      "start": 1573,
+      "summary": "1573 年華沙聯盟通過地。",
+      "aliases": [
+        "Warszawa",
+        "Varšuva"
+      ],
+      "sources": [
+        "poland-warsaw",
+        "ushmm-poland"
+      ]
+    },
+    {
+      "id": "prague",
+      "name": "布拉格",
+      "en": "Prague",
+      "coord": [
+        14.4,
+        50.091
+      ],
+      "start": 1618,
+      "summary": "波希米亞政治中心。標記位於 1618 年擲出窗外事件發生的布拉格城堡。",
+      "aliases": [
+        "Praha",
+        "Prag",
+        "布拉格城堡"
+      ],
+      "sources": [
+        "musee-thirty-years"
+      ]
+    },
+    {
+      "id": "munster",
+      "name": "明斯特",
+      "en": "Münster",
+      "coord": [
+        7.629,
+        51.962
+      ],
+      "start": 1648,
+      "summary": "威斯伐倫的外交會議城市。1648 年西班牙與聯省於此換文批准條約，同年法國與皇帝締約。",
+      "aliases": [
+        "Muenster",
+        "Munster",
+        "威斯伐倫明斯特"
+      ],
+      "sources": [
+        "dutch-munster",
+        "ghdi-westphalia"
+      ]
+    },
+    {
+      "id": "osnabruck",
+      "name": "奧斯納布呂克",
+      "en": "Osnabrück",
+      "coord": [
+        8.044,
+        52.278
+      ],
+      "start": 1648,
+      "summary": "1648 年皇帝、瑞典及各自盟友談定和約的城市之一。",
+      "aliases": [
+        "Osnabrueck",
+        "Osnabruck"
+      ],
+      "sources": [
+        "ghdi-westphalia"
+      ]
+    },
+    {
+      "id": "stockholm",
+      "name": "斯德哥爾摩",
+      "en": "Stockholm",
+      "coord": [
+        18.073,
+        59.325
+      ],
+      "start": 1648,
+      "summary": "瑞典王國的政治中心，與十七世紀瑞典在波羅的海的勢力擴張有關。",
+      "aliases": [
+        "Stockholms stad"
+      ],
+      "sources": [
+        "nationalmuseum-kristina",
+        "ghdi-westphalia"
+      ]
+    },
+    {
+      "id": "the-hague",
+      "name": "海牙",
+      "en": "The Hague",
+      "coord": [
+        4.311,
+        52.079
+      ],
+      "start": 1648,
+      "summary": "尼德蘭聯省共和國的重要政治中心。",
+      "aliases": [
+        "Den Haag",
+        "’s-Gravenhage"
+      ],
+      "sources": [
+        "dutch-munster",
+        "rijksmuseum-republic"
+      ]
+    },
+    {
+      "id": "versailles",
+      "name": "凡爾賽",
+      "en": "Versailles",
+      "coord": [
+        2.12,
+        48.805
+      ],
+      "start": 1789,
+      "summary": "法王宮廷駐地。1789 年三級會議的開幕及隨後的革命政治都與此地有關。",
+      "aliases": [
+        "Château de Versailles",
+        "凡爾賽宮"
+      ],
+      "sources": [
+        "versailles-louis"
+      ]
+    },
+    {
+      "id": "paris",
+      "name": "巴黎",
+      "en": "Paris",
+      "coord": [
+        2.352,
+        48.857
+      ],
+      "start": 1789,
+      "summary": "法國革命的政治中心之一。其後於戰後歐洲整合歷史中，多項談判與宣告也在巴黎進行。",
+      "aliases": [
+        "Lutetia",
+        "Paris, France"
+      ],
+      "sources": [
+        "openstax-french-revolution",
+        "eu-schuman"
+      ]
+    },
+    {
+      "id": "vienna",
+      "name": "維也納",
+      "en": "Vienna",
+      "coord": [
+        16.364,
+        48.208
+      ],
+      "start": 1637,
+      "summary": "哈布斯堡君主國的政治中心。1814 至 1815 年各方外交代表在此重訂歐洲秩序。",
+      "aliases": [
+        "Wien",
+        "Vindobona"
+      ],
+      "sources": [
+        "austria-vienna",
+        "unesco-vienna",
+        "habsburg-ferdinand"
+      ]
+    },
+    {
+      "id": "shildon",
+      "name": "希爾登",
+      "en": "Shildon",
+      "coord": [
+        -1.637,
+        54.626
+      ],
+      "start": 1825,
+      "summary": "斯托克頓與達靈頓鐵路早期車輛及工程設施的據點。",
+      "aliases": [
+        "Stockton and Darlington Railway",
+        "County Durham"
+      ],
+      "sources": [
+        "historic-england-rail"
+      ]
+    },
+    {
+      "id": "darlington",
+      "name": "達靈頓",
+      "en": "Darlington",
+      "coord": [
+        -1.556,
+        54.525
+      ],
+      "start": 1825,
+      "summary": "1825 年開通的斯托克頓與達靈頓鐵路沿線城鎮。",
+      "aliases": [
+        "County Durham"
+      ],
+      "sources": [
+        "historic-england-rail"
+      ]
+    },
+    {
+      "id": "brno",
+      "name": "布爾諾",
+      "en": "Brno",
+      "coord": [
+        16.593,
+        49.191
+      ],
+      "start": 1865,
+      "summary": "孟德爾在舊布爾諾修院展開植物雜交研究。標記位於修院一帶。",
+      "aliases": [
+        "Brünn",
+        "Bruenn",
+        "Altbrünn"
+      ],
+      "sources": [
+        "mendelu-mendel",
+        "brno-mendel-manuscript"
+      ],
+      "names": [
+        {
+          "name": "布爾諾／布呂恩",
+          "en": "Brno / Brünn",
+          "start": 1865,
+          "end": 1918
+        }
+      ]
+    },
+    {
+      "id": "sarajevo",
+      "name": "塞拉耶佛",
+      "en": "Sarajevo",
+      "coord": [
+        18.429,
+        43.858
+      ],
+      "start": 1914,
+      "summary": "1914 年奧匈皇位繼承人斐迪南大公與蘇菲遇刺所在城市。標記位於拉丁橋附近。",
+      "aliases": [
+        "Сарајево",
+        "沙拉耶佛",
+        "Latin Bridge"
+      ],
+      "sources": [
+        "austria-sarajevo"
+      ]
+    },
+    {
+      "id": "bonn",
+      "name": "波昂",
+      "en": "Bonn",
+      "coord": [
+        7.099,
+        50.735
+      ],
+      "start": 1949,
+      "summary": "冷戰時期德意志聯邦共和國的政府所在地。",
+      "aliases": [
+        "波恩"
+      ],
+      "sources": [
+        "us-berlin-wall",
+        "bundestag-bonn"
+      ]
+    },
+    {
+      "id": "berlin",
+      "name": "柏林",
+      "en": "Berlin",
+      "coord": [
+        13.394,
+        52.52
+      ],
+      "start": 1945,
+      "summary": "戰後依占領區分管。柏林圍牆切斷市內原有道路，1989 年口岸開放後才逐漸撤除。",
+      "aliases": [
+        "East Berlin",
+        "West Berlin",
+        "東柏林",
+        "西柏林"
+      ],
+      "sources": [
+        "berlin-opening",
+        "us-berlin-wall",
+        "us-archives-surrender"
+      ]
+    },
+    {
+      "id": "bornholmer-strasse",
+      "name": "博恩霍爾默街邊境站",
+      "en": "Bornholmer Straße crossing",
+      "coord": [
+        13.395,
+        52.555
+      ],
+      "start": 1961,
+      "summary": "1989 年 11 月 9 日晚最早開放的柏林圍牆口岸。",
+      "aliases": [
+        "Bornholmer Strasse",
+        "Bösebrücke",
+        "Berlin Wall"
+      ],
+      "sources": [
+        "berlin-opening",
+        "lemo-schabowski-note"
+      ]
+    },
+    {
+      "id": "moscow",
+      "name": "莫斯科",
+      "en": "Moscow",
+      "coord": [
+        37.622,
+        55.753
+      ],
+      "start": 1990,
+      "summary": "1990 年兩德與美、英、法、蘇代表在此簽署關於德國最終地位的六方條約。",
+      "aliases": [
+        "Moskva",
+        "Москва"
+      ],
+      "sources": [
+        "un-german-settlement"
+      ]
+    },
+    {
+      "id": "maastricht",
+      "name": "馬斯垂克",
+      "en": "Maastricht",
+      "coord": [
+        5.696,
+        50.851
+      ],
+      "start": 1992,
+      "summary": "位於默茲河畔的城市。以此地命名的《歐洲聯盟條約》於 1992 年簽署。",
+      "aliases": [
+        "Maestricht",
+        "馬斯特里赫特",
+        "Treaty on European Union"
+      ],
+      "sources": [
+        "eu-founding"
+      ]
+    },
+    {
+      "id": "aachen",
+      "name": "亞琛",
+      "en": "Aachen",
+      "coord": [
+        6.084,
+        50.775
+      ],
+      "start": 790,
+      "summary": "查理曼的重要王室宮廷所在。標記位於遺存的王室禮拜堂。",
+      "aliases": [
+        "Aix-la-Chapelle",
+        "Aken"
+      ],
+      "sources": [
+        "unesco-aachen"
+      ]
+    },
+    {
+      "id": "kyiv",
+      "name": "基輔",
+      "en": "Kyiv",
+      "coord": [
+        30.522,
+        50.456
+      ],
+      "start": 988,
+      "summary": "基輔羅斯的重要政治與宗教中心。城市位於第聶伯河沿岸。",
+      "aliases": [
+        "Київ",
+        "Kiev",
+        "Kyïv",
+        "基輔羅斯"
+      ],
+      "sources": [
+        "ieu-christianization"
+      ]
+    },
+    {
+      "id": "oswiecim",
+      "name": "奧斯威辛／奧斯維辛",
+      "en": "Auschwitz / Oświęcim",
+      "coord": [
+        19.204,
+        50.027
+      ],
+      "start": 1940,
+      "summary": "奧斯維辛為波蘭城市。二戰時，納粹德國在其附近建立稱為奧斯威辛的集中營與滅絕設施。地圖標記位於奧斯威辛一號營遺址。",
+      "aliases": [
+        "Auschwitz",
+        "Oswiecim",
+        "Oświęcim",
+        "Auschwitz-Birkenau"
+      ],
+      "sources": [
+        "auschwitz-liberation",
+        "auschwitz-history"
+      ]
+    },
+    {
+      "id": "reims",
+      "name": "漢斯",
+      "en": "Reims",
+      "coord": [
+        4.032,
+        49.264
+      ],
+      "start": 1945,
+      "summary": "1945 年 5 月 7 日德國代表在當地的盟軍最高司令部簽署投降書。",
+      "aliases": [
+        "Rheims",
+        "蘭斯",
+        "蘭斯城"
+      ],
+      "sources": [
+        "us-archives-surrender"
+      ]
+    },
+    {
+      "id": "vilnius",
+      "name": "維爾紐斯",
+      "en": "Vilnius",
+      "coord": [
+        25.263,
+        54.691
+      ],
+      "start": 1990,
+      "summary": "立陶宛首都。1990 年代表於此通過恢復獨立的宣告。標記在國會所在一帶。",
+      "aliases": [
+        "Wilno",
+        "Вільнюс",
+        "Vilna",
+        "維爾紐斯國會"
+      ],
+      "sources": [
+        "lithuania-history"
+      ]
+    },
+    {
+      "id": "viskuli",
+      "name": "維斯庫利",
+      "en": "Viskuli",
+      "coord": [
+        23.894,
+        52.582
+      ],
+      "start": 1991,
+      "summary": "位於今白俄羅斯境內的別洛韋日森林。1991 年白俄羅斯、俄羅斯與烏克蘭代表在此談定協議。",
+      "aliases": [
+        "Visculi",
+        "Viskuly",
+        "Беловежская пуща",
+        "Belavezha",
+        "別洛韋日森林"
+      ],
+      "sources": [
+        "ieu-belavezha"
+      ]
+    },
+    {
+      "id": "dublin",
+      "name": "都柏林",
+      "en": "Dublin",
+      "coord": [
+        -6.328,
+        53.356
+      ],
+      "start": 2004,
+      "summary": "2004 年愛爾蘭輪值主持歐盟理事會，十個新成員國加入時由愛爾蘭舉辦迎新活動。",
+      "aliases": [
+        "Baile Átha Cliath",
+        "Ireland",
+        "Phoenix Park",
+        "鳳凰公園"
+      ],
+      "sources": [
+        "irish-cso-enlargement"
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "augustus",
+      "name": "奧古斯都",
+      "en": "Augustus",
+      "born": -63,
+      "died": 14,
+      "places": [
+        "rome"
+      ],
+      "events": [
+        "augustan-rule"
+      ],
+      "sources": [
+        "met-augustan"
+      ],
+      "aliases": [
+        "Octavian",
+        "屋大維",
+        "Gaius Octavius"
+      ],
+      "summary": "奧古斯都原名蓋烏斯・屋大維。擊敗安東尼後在共和制度的部分外觀下集中權力，並以公共建築與藝術呈現新政體。",
+      "summaryEn": "Born Gaius Octavius, Augustus concentrated power after defeating Mark Antony and retained parts of the republican constitution. Public building and art helped express the new political order."
+    },
+    {
+      "id": "martin-luther",
+      "name": "馬丁・路德",
+      "en": "Martin Luther",
+      "born": 1483,
+      "died": 1546,
+      "places": [
+        "wittenberg"
+      ],
+      "events": [
+        "luther-ninety-five-theses"
+      ],
+      "sources": [
+        "loc-theses",
+        "unesco-wittenberg"
+      ],
+      "aliases": [
+        "Martin Luther",
+        "馬丁路德"
+      ],
+      "summary": "德語地區的神學家及宗教改革者。從反對贖罪券的論綱開始，其神學主張透過出版與辯論廣為傳播。",
+      "summaryEn": "A theologian and reformer in German-speaking Europe. He questioned the sale and promotion of indulgences; print and public debate spread his ideas widely."
+    },
+    {
+      "id": "ferdinand-iii",
+      "name": "斐迪南三世",
+      "en": "Ferdinand III",
+      "born": 1608,
+      "died": 1657,
+      "places": [
+        "vienna"
+      ],
+      "events": [
+        "thirty-years-war",
+        "peace-of-westphalia"
+      ],
+      "sources": [
+        "ghdi-westphalia",
+        "habsburg-ferdinand"
+      ],
+      "aliases": [
+        "Ferdinand III, Holy Roman Emperor",
+        "費迪南三世"
+      ],
+      "summary": "哈布斯堡王朝成員，1637 年起任神聖羅馬皇帝。三十年戰爭後期由其代表與瑞典和法國分別締結和約。",
+      "summaryEn": "A Habsburg who became Holy Roman Emperor in 1637. His representatives negotiated with Sweden and France in the closing years of the Thirty Years’ War."
+    },
+    {
+      "id": "christina-sweden",
+      "name": "克里斯蒂娜女王",
+      "en": "Christina of Sweden",
+      "born": 1626,
+      "died": 1689,
+      "places": [
+        "stockholm"
+      ],
+      "events": [
+        "thirty-years-war",
+        "peace-of-westphalia"
+      ],
+      "sources": [
+        "ghdi-westphalia",
+        "nationalmuseum-kristina"
+      ],
+      "aliases": [
+        "Queen Christina",
+        "Kristina av Sverige",
+        "克莉絲汀娜"
+      ],
+      "summary": "十七世紀瑞典君主。與皇帝簽訂的奧斯納布呂克條約以她的名義確立瑞典對若干帝國領地的權利。",
+      "summaryEn": "A seventeenth-century Swedish monarch. The Treaty of Osnabrück, concluded in her name, established Swedish rights to several territories within the Holy Roman Empire."
+    },
+    {
+      "id": "louis-xvi",
+      "name": "路易十六",
+      "en": "Louis XVI",
+      "born": 1754,
+      "died": 1793,
+      "places": [
+        "versailles",
+        "paris"
+      ],
+      "events": [
+        "french-revolution"
+      ],
+      "sources": [
+        "versailles-louis",
+        "openstax-french-revolution"
+      ],
+      "aliases": [
+        "Louis-Auguste"
+      ],
+      "summary": "法王。1789 年因政治財政危機召集三級會議，後在革命中失去王位，1793 年遭處決。",
+      "summaryEn": "King of France. He summoned the Estates-General in 1789 to address the fiscal crisis, lost the throne during the revolution and was executed in 1793."
+    },
+    {
+      "id": "olympe-de-gouges",
+      "name": "奧蘭普・德古熱",
+      "en": "Olympe de Gouges",
+      "born": 1748,
+      "died": 1793,
+      "places": [
+        "paris"
+      ],
+      "events": [
+        "french-revolution",
+        "declaration-of-rights"
+      ],
+      "sources": [
+        "bnf-gouges",
+        "openstax-french-revolution"
+      ],
+      "aliases": [
+        "Marie Gouze",
+        "奧蘭普・德古日"
+      ],
+      "summary": "劇作家與政治作者。1791 年發表《女權與女性公民權宣言》，針對女性被排除於政治生活提出批判。",
+      "summaryEn": "A playwright and political writer who challenged women’s exclusion from public life in the 1791 Declaration of the Rights of Woman and of the Female Citizen."
+    },
+    {
+      "id": "napoleon",
+      "name": "拿破崙・波拿巴",
+      "en": "Napoléon Bonaparte",
+      "born": 1769,
+      "died": 1821,
+      "places": [
+        "paris"
+      ],
+      "events": [
+        "french-revolution",
+        "coup-of-brumaire"
+      ],
+      "sources": [
+        "versailles-napoleon",
+        "fondation-brumaire"
+      ],
+      "aliases": [
+        "Napoleon Bonaparte",
+        "Napoleon I",
+        "拿破崙一世"
+      ],
+      "summary": "法國將領與政治人物。1799 年經霧月政變成為執政，1804 年成為法國皇帝。其戰事促成歐洲後續的外交重組。",
+      "summaryEn": "French general and political leader. He became consul after the coup of 1799 and emperor in 1804. His wars shaped the diplomatic reorganisation of Europe."
+    },
+    {
+      "id": "george-stephenson",
+      "name": "喬治・史蒂芬生",
+      "en": "George Stephenson",
+      "born": 1781,
+      "died": 1848,
+      "places": [
+        "shildon",
+        "darlington"
+      ],
+      "events": [
+        "stockton-darlington-railway"
+      ],
+      "sources": [
+        "historic-england-rail",
+        "sciencemuseum-stephenson"
+      ],
+      "aliases": [
+        "George Stephenson",
+        "喬治・史蒂文森"
+      ],
+      "summary": "英格蘭鐵路工程師。參與早期公共鐵路及蒸汽機車的研發和建設。",
+      "summaryEn": "An English railway engineer involved in the development and construction of early public railways and steam locomotives."
+    },
+    {
+      "id": "gregor-mendel",
+      "name": "格雷戈爾・孟德爾",
+      "en": "Gregor Johann Mendel",
+      "born": 1822,
+      "died": 1884,
+      "places": [
+        "brno"
+      ],
+      "events": [
+        "mendel-plant-hybridisation"
+      ],
+      "sources": [
+        "mendelu-mendel",
+        "brno-mendel-manuscript"
+      ],
+      "aliases": [
+        "Gregor Mendel",
+        "Johann Mendel",
+        "孟德爾"
+      ],
+      "summary": "奧古斯丁會修士。以豌豆等植物進行雜交實驗，記錄性狀在後代出現的比例，於 1865 年報告結果。",
+      "summaryEn": "An Augustinian friar who used peas and other plants to track inherited traits across generations. He presented his findings in Brno in 1865."
+    },
+    {
+      "id": "franz-ferdinand",
+      "name": "法蘭茲・斐迪南",
+      "en": "Franz Ferdinand of Austria",
+      "born": 1863,
+      "died": 1914,
+      "places": [
+        "vienna",
+        "sarajevo"
+      ],
+      "events": [
+        "sarajevo-assassination"
+      ],
+      "sources": [
+        "austria-sarajevo"
+      ],
+      "aliases": [
+        "Archduke Franz Ferdinand",
+        "斐迪南大公"
+      ],
+      "summary": "奧匈帝國皇位繼承人。1914 年在巡訪塞拉耶佛時與妻子蘇菲同遭槍擊身亡。",
+      "summaryEn": "The heir to the Austro-Hungarian throne. He and his wife Sophie were shot dead while visiting Sarajevo in 1914."
+    },
+    {
+      "id": "sophie-chotek",
+      "name": "蘇菲・紹泰克",
+      "en": "Sophie Chotek",
+      "born": 1868,
+      "died": 1914,
+      "places": [
+        "vienna",
+        "sarajevo"
+      ],
+      "events": [
+        "sarajevo-assassination"
+      ],
+      "sources": [
+        "austria-sarajevo"
+      ],
+      "aliases": [
+        "Sophie, Duchess of Hohenberg",
+        "Sophie von Hohenberg",
+        "霍恩貝格公爵夫人"
+      ],
+      "summary": "霍恩貝格公爵夫人，與丈夫斐迪南大公赴塞拉耶佛行程期間同遭槍擊身亡。",
+      "summaryEn": "Duchess of Hohenberg. She was assassinated alongside her husband, Archduke Franz Ferdinand, while visiting Sarajevo in 1914."
+    },
+    {
+      "id": "robert-schuman",
+      "name": "羅貝爾・舒曼",
+      "en": "Robert Schuman",
+      "born": 1886,
+      "died": 1963,
+      "places": [
+        "paris"
+      ],
+      "events": [
+        "schuman-declaration"
+      ],
+      "sources": [
+        "eu-schuman",
+        "eu-schuman-biography"
+      ],
+      "aliases": [
+        "羅伯特・舒曼"
+      ],
+      "summary": "法國政治人物。任外交部長時提出讓參與國超越國別共同管理煤鋼生產的構想。",
+      "summaryEn": "A French politician who, as foreign minister, proposed joint management of coal and steel production by participating countries."
+    },
+    {
+      "id": "jean-monnet",
+      "name": "尚・莫內",
+      "en": "Jean Monnet",
+      "born": 1888,
+      "died": 1979,
+      "places": [
+        "paris"
+      ],
+      "events": [
+        "schuman-declaration"
+      ],
+      "sources": [
+        "eu-monnet",
+        "eu-schuman"
+      ],
+      "aliases": [
+        "Jean Omer Marie Gabriel Monnet",
+        "讓・莫內"
+      ],
+      "summary": "法國規劃與外交工作者，參與舒曼計畫的構思，後任歐洲煤鋼共同體高等管理局首任主席。",
+      "summaryEn": "A French planner and diplomat who helped develop the Schuman Plan and became the first president of the European Coal and Steel Community’s High Authority."
+    },
+    {
+      "id": "gunter-schabowski",
+      "name": "君特・沙博夫斯基",
+      "en": "Günter Schabowski",
+      "born": 1929,
+      "died": 2015,
+      "places": [
+        "berlin"
+      ],
+      "events": [
+        "berlin-wall-fall"
+      ],
+      "sources": [
+        "lemo-schabowski",
+        "lemo-schabowski-note"
+      ],
+      "aliases": [
+        "Guenter Schabowski",
+        "Gunter Schabowski",
+        "舒伯夫斯基"
+      ],
+      "summary": "東德統一社會黨官員，在 1989 年 11 月 9 日記者會上宣布旅行規則變動。他對生效時間的回答經傳播後，民眾開始聚集到關卡。",
+      "summaryEn": "An East German party official who announced changes in travel regulations on 9 November 1989. The announcement that they would take effect immediately brought crowds to border crossings."
+    }
+  ],
+  "events": [
+    {
+      "id": "parthenon-construction",
+      "name": "帕德嫩神廟興建",
+      "en": "Construction of the Parthenon",
+      "start": -447,
+      "end": -432,
+      "tier": 3,
+      "category": "art",
+      "places": [
+        "athens"
+      ],
+      "people": [],
+      "polities": [],
+      "sources": [
+        "acropolis-museum",
+        "unesco-acropolis"
+      ],
+      "sections": [
+        {
+          "title": "衛城上的建築與雕塑",
+          "text": "雅典在波斯戰爭後重建衛城。帕德嫩神廟使用潘泰利克大理石，雕刻布置包括山牆、柱間平板與環繞內殿外側的飾帶。依衛城博物館的分期，工程開始後約十五年告成。神廟兼具祭祀及公共表述功能，其建築構件也見證了多種專業工藝的合作。",
+          "sources": [
+            "acropolis-museum",
+            "unesco-acropolis"
+          ]
+        }
+      ],
+      "related": [],
+      "aliases": [
+        "Parthenon",
+        "classical Athens",
+        "Athena",
+        "巴特農神廟"
+      ],
+      "summary": "雅典在西元前 447 年起於衛城興建供奉雅典娜的帕德嫩神廟。工程由建築師伊克提諾斯和卡利克拉特斯設計，雕塑家菲狄亞斯督造，展現古典雅典的建築、雕刻與宗教生活。",
+      "summaryEn": "Athens began building the Parthenon on the Acropolis in 447 BCE. Dedicated to Athena and decorated under the direction of Pheidias, the temple brought together architecture, sculpture and religious life in the classical city."
+    },
+    {
+      "id": "augustan-rule",
+      "name": "奧古斯都建立元首制",
+      "en": "Augustan Rule",
+      "start": -27,
+      "end": 14,
+      "tier": 2,
+      "category": "politics",
+      "places": [
+        "rome"
+      ],
+      "people": [
+        "augustus"
+      ],
+      "polities": [
+        "roman-empire"
+      ],
+      "sources": [
+        "met-augustan"
+      ],
+      "sections": [
+        {
+          "title": "從內戰到元首制",
+          "text": "凱撒遇刺後的權力競爭，使屋大維與其他軍政人物重組同盟。屋大維在西元前 31 年阿克提姆海戰後擊敗安東尼和克麗奧佩脫拉一方，埃及隨後落入羅馬控制。西元前 27 年，元老院授予他奧古斯都稱號。共和時代的元老院與官職依然存在，但屋大維掌握關鍵軍事與行政資源。史家用「元首制」（Principate）概括這種由個人集權與共和制度外觀並存的秩序。",
+          "sources": [
+            "met-augustan"
+          ]
+        },
+        {
+          "title": "首都建設與政治表述",
+          "text": "奧古斯都在羅馬整修或新建大量公共建築。公共建築、雕像和祭壇使新的政治秩序可以透過城市空間和各類圖像呈現。例如和平祭壇藉由宗教和家族圖像，把政權的公開形象與和平相連。道路、城市與地方治理仍立基於共和擴張的成果。因而西元前 27 年適合標記政體轉折，制度的形成則需要考察其前後數十年的戰爭、行政和政治安排。",
+          "sources": [
+            "met-augustan"
+          ]
+        }
+      ],
+      "related": [],
+      "aliases": [
+        "Octavian",
+        "Principate",
+        "Pax Romana",
+        "羅馬帝國",
+        "屋大維"
+      ],
+      "summary": "屋大維結束內戰後於西元前 27 年獲「奧古斯都」稱號，在既有共和官職中集中權力。其統治直到西元 14 年，常被用來標示共和末期走向帝國治理的轉折。",
+      "summaryEn": "After the Roman civil wars, Octavian received the title Augustus in 27 BCE. He concentrated power while retaining parts of the republican constitution. His reign until 14 CE marks the emergence of Roman imperial government."
+    },
+    {
+      "id": "charlemagne-coronation",
+      "name": "查理曼在羅馬加冕",
+      "en": "Imperial coronation of Charlemagne",
+      "start": 800,
+      "end": 800,
+      "tier": 3,
+      "category": "politics",
+      "places": [
+        "rome",
+        "aachen"
+      ],
+      "people": [],
+      "polities": [],
+      "sources": [
+        "fordham-einhard",
+        "unesco-aachen"
+      ],
+      "sections": [
+        {
+          "title": "法蘭克宮廷與羅馬",
+          "text": "查理曼帶領法蘭克王國擴張，並在亞琛建立宮廷，宮廷禮拜堂保留了王室營建痕跡。羅馬政治衝突使教宗良三世向他求援。艾因哈德的傳記記載，查理曼在 800 年最後一次赴羅馬時取得皇帝稱號。這份傳記出自與查理曼宮廷關係密切的作者，對於查理曼事前是否知道加冕計畫等細節宜依來源檢視。",
+          "sources": [
+            "fordham-einhard",
+            "unesco-aachen"
+          ]
+        }
+      ],
+      "related": [],
+      "aliases": [
+        "Charlemagne",
+        "Karl der Große",
+        "Carolus Magnus",
+        "查理大帝",
+        "法蘭克王國"
+      ],
+      "dateLabel": "800 年 12 月 25 日",
+      "dateLabelEn": "25 December 800",
+      "summary": "西元 800 年聖誕節，教宗良三世於羅馬為法蘭克君主查理曼加上皇帝頭銜。西歐的帝號、教宗權威與法蘭克宮廷由此形成新的政治聯繫。",
+      "summaryEn": "On Christmas Day 800, Pope Leo III conferred the imperial title on the Frankish ruler Charlemagne in Rome. The coronation created a new political connection among the imperial title in western Europe, the papacy and the Frankish court."
+    },
+    {
+      "id": "kyivan-rus-christianization",
+      "name": "基輔羅斯基督教化",
+      "en": "Christianisation of Kyivan Rus’",
+      "start": 988,
+      "end": 989,
+      "tier": 3,
+      "category": "religion",
+      "places": [
+        "kyiv",
+        "istanbul"
+      ],
+      "people": [],
+      "polities": [
+        "byzantine-empire"
+      ],
+      "sources": [
+        "ieu-christianization"
+      ],
+      "sections": [
+        {
+          "title": "洗禮、聯盟與制度",
+          "text": "部分基督徒早在統治者受洗前就在羅斯境內活動。弗拉基米爾推動的公共洗禮及教會建設，讓接受基督教成為宮廷及地方治理的持續過程。受洗的年份和主持者在文獻解讀中有不同看法。這裡用 988 至 989 年定位早期洗禮相關事件。信仰擴展到不同地區仍歷經較長時間。",
+          "sources": [
+            "ieu-christianization"
+          ]
+        }
+      ],
+      "related": [],
+      "aliases": [
+        "Kievan Rus’",
+        "Kyiv",
+        "Володимир Великий",
+        "Volodymyr",
+        "Vladimir the Great",
+        "弗拉基米爾大公",
+        "東正教"
+      ],
+      "summary": "基輔的統治者弗拉基米爾在十世紀末接納基督教，並在其治下推動洗禮和設立宗教機構。政治聯盟與拜占庭教會和文化的往來，促成基輔羅斯的制度變化。",
+      "summaryEn": "In the late tenth century, the ruler of Kyiv, Volodymyr, adopted Christianity and promoted baptism and church institutions. Political alliances and links with the Byzantine church played an important role in this long process."
+    },
+    {
+      "id": "visby-hanseatic-trade",
+      "name": "維斯比與漢薩貿易",
+      "en": "Visby and Hanseatic trade",
+      "start": 1161,
+      "end": 1360,
+      "tier": 3,
+      "category": "trade",
+      "places": [
+        "visby",
+        "lubeck"
+      ],
+      "people": [],
+      "polities": [],
+      "sources": [
+        "unesco-visby",
+        "unesco-lubeck"
+      ],
+      "sections": [
+        {
+          "title": "城鎮與貿易網絡",
+          "text": "漢薩是由商人、城鎮和地區性聯盟逐步構成的貿易網絡。維斯比的自然港灣及既有航運，使當地成為北歐商人聚集之地。十二世紀後，呂貝克及德語商人的擴張也改變了港口間的聯繫。此處的年代採聯合國教科文組織對維斯比遺產的主要商業階段分期。十四世紀後期，疫病、戰爭和航路變化影響其地位。",
+          "sources": [
+            "unesco-visby",
+            "unesco-lubeck"
+          ]
+        }
+      ],
+      "related": [],
+      "aliases": [
+        "Hanseatic League",
+        "Hansa",
+        "Gotland",
+        "漢薩同盟",
+        "哥特蘭"
+      ],
+      "summary": "中世紀的維斯比利用哥特蘭島在波羅的海的地理位置成為貿易重鎮。地方商人與進入波羅的海的德語商人逐漸形成貿易聯繫，城牆、倉庫與民居至今反映港口昔日的商業活動。",
+      "summaryEn": "The island of Gotland made Visby a focal point for Baltic trade. Local merchants built links with merchants from German-speaking cities. The walls, warehouses and homes of Visby preserve traces of that commercial network."
+    },
+    {
+      "id": "magna-carta",
+      "name": "英格蘭大憲章",
+      "en": "Magna Carta",
+      "start": 1215,
+      "end": 1215,
+      "tier": 3,
+      "category": "constitutional",
+      "places": [
+        "runnymede"
+      ],
+      "people": [],
+      "polities": [],
+      "sources": [
+        "national-archives-magna-carta",
+        "commons-magna-carta"
+      ],
+      "sections": [
+        {
+          "title": "條文如何延續",
+          "text": "大憲章規範王權行使的若干情況，也涵蓋寡婦財產、債權及商人等議題。1215 年和解很快失效，之後在亨利三世時期以修訂版本重頒。今天引用的現行條款來自較晚的 1297 年版本。這些後續版本及其解釋，使一份原先處理王室與貴族衝突的文書逐步取得更廣的法律意義。",
+          "sources": [
+            "national-archives-magna-carta",
+            "commons-magna-carta"
+          ]
+        }
+      ],
+      "related": [],
+      "aliases": [
+        "Great Charter",
+        "King John",
+        "大憲章"
+      ],
+      "dateLabel": "1215 年 6 月 15 日",
+      "dateLabelEn": "15 June 1215",
+      "summary": "1215 年英格蘭約翰王在蘭尼米德同意大憲章，以處理王權與反對派貴族之間的衝突。文書為王室行使若干權力加上程序限制，多次重頒後成為英格蘭法律史的重要文本。",
+      "summaryEn": "King John accepted Magna Carta at Runnymede in 1215 during a conflict with his barons. The charter set procedural limits on some royal powers. Later reissues gave it a lasting place in English legal history."
+    },
+    {
+      "id": "brunelleschi-dome",
+      "name": "佛羅倫斯主教座堂圓頂",
+      "en": "Brunelleschi’s Dome",
+      "start": 1420,
+      "end": 1436,
+      "tier": 3,
+      "category": "art",
+      "places": [
+        "florence"
+      ],
+      "people": [],
+      "polities": [],
+      "sources": [
+        "opera-duomo"
+      ],
+      "sections": [
+        {
+          "title": "圓頂的構造",
+          "text": "主教座堂早期的設計已為圓頂留下大型開口。布魯內列斯基採取由內外兩層結構組成的方案，並在施工中運用特殊的磚構配置、承重設計及起重設備。工程在圓頂下方不設傳統完整木支架的情況下推進。其完成說明文藝復興時期的建築革新如何結合工匠經驗、結構設計與城市公共工程。",
+          "sources": [
+            "opera-duomo"
+          ]
+        }
+      ],
+      "related": [],
+      "aliases": [
+        "Filippo Brunelleschi",
+        "Florence Cathedral",
+        "Duomo",
+        "百花大教堂"
+      ],
+      "summary": "佛羅倫斯聖母百花大教堂的圓頂於 1420 至 1436 年建造，由布魯內列斯基設計。雙層穹頂以及施工方式解決了大型跨度的建築問題，圓頂後來也成為城市的代表性地標。",
+      "summaryEn": "Filippo Brunelleschi designed the dome of Florence Cathedral, which was built between 1420 and 1436. The double shell and its construction methods addressed the challenges of a large span and produced a landmark of the city."
+    },
+    {
+      "id": "fall-of-constantinople",
+      "name": "君士坦丁堡陷落",
+      "en": "Fall of Constantinople",
+      "start": 1453,
+      "end": 1453,
+      "tier": 2,
+      "category": "war",
+      "places": [
+        "istanbul"
+      ],
+      "people": [],
+      "polities": [
+        "byzantine-empire",
+        "ottoman-empire"
+      ],
+      "sources": [
+        "openstax-ottomans",
+        "met-byzantium"
+      ],
+      "sections": [
+        {
+          "title": "帝國首都及鄂圖曼擴張",
+          "text": "君士坦丁堡位於黑海與地中海航路之間，也是東羅馬的皇權和宗教中心。十五世紀中葉，東羅馬的可控制領土已大幅縮小。鄂圖曼王朝則擴大對安那托利亞和巴爾幹的控制。在此局勢下，位於海峽要地的君士坦丁堡成為穆罕默德二世的重要目標。鄂圖曼軍從陸上和海上圍困城市，在 1453 年 5 月 29 日攻入城中。末代東羅馬皇帝君士坦丁十一世也於當天殞命。",
+          "sources": [
+            "openstax-ottomans",
+            "met-byzantium"
+          ]
+        },
+        {
+          "title": "首都轉移及其居民",
+          "text": "穆罕默德二世把首都遷至君士坦丁堡，推動人口回流及公共建設。聖索菲亞大教堂改作清真寺，而東正教牧首職位延續。商人、宗教領袖和工匠依新的政治條件維持或調整在城內的角色。1453 年是以君士坦丁堡為中心的東羅馬政權終點，某些以其制度自居的地區則另有歷史。例如黑海沿岸的特拉比松直到 1461 年才被鄂圖曼征服。",
+          "sources": [
+            "openstax-ottomans",
+            "met-byzantium"
+          ]
+        }
+      ],
+      "related": [],
+      "aliases": [
+        "1453",
+        "Constantinople",
+        "Mehmed II",
+        "穆罕默德二世",
+        "拜占庭"
+      ],
+      "dateLabel": "1453 年 5 月 29 日",
+      "dateLabelEn": "29 May 1453",
+      "summary": "1453 年，鄂圖曼蘇丹穆罕默德二世圍攻並取得君士坦丁堡，東羅馬帝國的皇帝在城陷時身亡。城市隨後成為鄂圖曼首都，政治與宗教機構經歷重組。",
+      "summaryEn": "In 1453 the Ottoman sultan Mehmed II captured Constantinople after a siege. The last Byzantine emperor died in the fighting. The city became the Ottoman capital and its political and religious institutions were reorganised."
+    },
+    {
+      "id": "luther-ninety-five-theses",
+      "name": "路德發表九十五條論綱",
+      "en": "Luther’s Ninety-Five Theses",
+      "start": 1517,
+      "end": 1517,
+      "tier": 3,
+      "category": "religion",
+      "places": [
+        "wittenberg"
+      ],
+      "people": [
+        "martin-luther"
+      ],
+      "polities": [
+        "holy-roman-empire"
+      ],
+      "sources": [
+        "loc-theses",
+        "unesco-wittenberg"
+      ],
+      "sections": [
+        {
+          "title": "由學術辯論進入公共辯論",
+          "text": "贖罪券牽涉依教會安排減免罪罰的問題。身為神學教師的路德批評其宣傳與銷售方式，提請學界辯論。論綱在 1517 年已有印本流傳，之後論爭逐步牽涉教宗權威、宗教教義和地方政權。把 1517 年視為宗教改革的節點，有助定位爭論的公開傳播。運動的範圍則隨不同城市與各地統治者的回應擴大。",
+          "sources": [
+            "loc-theses",
+            "unesco-wittenberg"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "peace-of-augsburg",
+          "type": "influence"
+        }
+      ],
+      "aliases": [
+        "Protestant Reformation",
+        "95 Theses",
+        "宗教改革",
+        "贖罪券"
+      ],
+      "summary": "馬丁・路德在維滕貝格就贖罪券的教義與實務提出九十五條論綱。印刷本在 1517 年已流通至其他城市，使原先由神學辯論提出的質疑迅速成為廣受關注的議題。",
+      "summaryEn": "Martin Luther circulated ninety-five propositions challenging the doctrine and promotion of indulgences. Printed editions had spread beyond Wittenberg by the end of 1517, carrying a theological debate to a wider public."
+    },
+    {
+      "id": "peace-of-augsburg",
+      "name": "奧格斯堡宗教和約",
+      "en": "Peace of Augsburg",
+      "start": 1555,
+      "end": 1555,
+      "tier": 2,
+      "category": "treaty",
+      "places": [
+        "augsburg"
+      ],
+      "people": [],
+      "polities": [
+        "holy-roman-empire"
+      ],
+      "sources": [
+        "ghdi-augsburg",
+        "ghdi-westphalia"
+      ],
+      "sections": [
+        {
+          "title": "處理帝國內部的教派分歧",
+          "text": "路德宗已在帝國多地獲得統治者支持，帝國議會需要找到處理共存的法律形式。和約保障天主教及遵從《奧格斯堡信綱》（Augsburg Confession）的帝國等級，使它們的宗教差異得以在既有政治架構內處理。臣民的選擇受到領地規定影響。拒絕接受領地所定宗教的臣民可在特定條件下遷出，教會領主改宗也涉及其職位及教產的保留條款。",
+          "sources": [
+            "ghdi-augsburg"
+          ]
+        },
+        {
+          "title": "和約的邊界及後續",
+          "text": "和約為特定教派和權利安排提供可援用的法源，改革宗則未一開始取得同等地位。涉及教產、改宗和臣民權利的解釋繼續引起爭議。三十年戰爭之後，1648 年奧斯納布呂克條約重申並調整奧格斯堡安排，以基準年份處理多種財產與權利爭議，也擴及改革宗。兩份文件連讀，可以看到帝國和平制度在長期宗教分歧下如何修補。",
+          "sources": [
+            "ghdi-augsburg",
+            "ghdi-westphalia"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "luther-ninety-five-theses",
+          "type": "context"
+        },
+        {
+          "id": "thirty-years-war",
+          "type": "context"
+        },
+        {
+          "id": "peace-of-westphalia",
+          "type": "aftermath"
+        }
+      ],
+      "aliases": [
+        "Religious Peace of Augsburg",
+        "Augsburger Religionsfrieden",
+        "奧格斯堡和約"
+      ],
+      "dateLabel": "1555 年 9 月 25 日",
+      "dateLabelEn": "25 September 1555",
+      "summary": "神聖羅馬帝國在宗教衝突與軍事對抗後，於奧格斯堡議會承認天主教和信奉《奧格斯堡信綱》的帝國等級可在帝國制度內共存。部分宗教團體及跨教派爭議仍缺乏同樣的保障。",
+      "summaryEn": "The imperial diet at Augsburg gave Catholic and Lutheran estates a legal basis for coexistence in the Holy Roman Empire. The agreement left important disputes unresolved and other confessions lacked the same standing."
+    },
+    {
+      "id": "union-of-lublin",
+      "name": "盧布林聯合",
+      "en": "Union of Lublin",
+      "start": 1569,
+      "end": 1569,
+      "tier": 3,
+      "category": "treaty",
+      "places": [
+        "lublin"
+      ],
+      "people": [],
+      "polities": [
+        "polish-lithuanian-commonwealth"
+      ],
+      "sources": [
+        "unesco-lublin",
+        "poland-warsaw"
+      ],
+      "sections": [
+        {
+          "title": "共同政治機構的形成",
+          "text": "先前波蘭和立陶宛已有共主等形式的聯結。盧布林法令加深制度結合，形成具有共同君主與共同議會的聯邦。後續如 1573 年的華沙聯盟，亦成為理解這個政治體制的文獻。當時政治參與的「公民」以具正式權利的身分群體為中心，閱讀當時的共和制度須考量這個範圍。",
+          "sources": [
+            "unesco-lublin",
+            "poland-warsaw"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "warsaw-confederation",
+          "type": "aftermath"
+        }
+      ],
+      "aliases": [
+        "Unia lubelska",
+        "Polish–Lithuanian Commonwealth",
+        "波蘭立陶宛聯邦"
+      ],
+      "summary": "波蘭王國與立陶宛大公國的代表在盧布林議會協商聯合法令，於 1569 年建立波蘭立陶宛聯邦。聯合改變東歐的政治組織，也擴大了由共同議會處理的事務。",
+      "summaryEn": "Delegates of the Kingdom of Poland and the Grand Duchy of Lithuania negotiated the act establishing their Commonwealth in 1569. The union reorganised political authority in eastern Europe and expanded the role of a shared parliament."
+    },
+    {
+      "id": "warsaw-confederation",
+      "name": "華沙聯盟",
+      "en": "Warsaw Confederation",
+      "start": 1573,
+      "end": 1573,
+      "tier": 3,
+      "category": "religion",
+      "places": [
+        "warsaw"
+      ],
+      "people": [],
+      "polities": [
+        "polish-lithuanian-commonwealth"
+      ],
+      "sources": [
+        "poland-warsaw",
+        "unesco-lublin"
+      ],
+      "sections": [
+        {
+          "title": "王位空缺時的宗教協議",
+          "text": "雅蓋隆王朝最後一位君主去世後，聯邦面對新君主的選舉與權力安排。信奉不同宗派的貴族在華沙透過協議限制以強制手段處理宗教爭議。這項信仰和平安排具有制度意義，具體保障的範圍仍須放回當時聯邦的等級與法律關係下理解。",
+          "sources": [
+            "poland-warsaw",
+            "unesco-lublin"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "union-of-lublin",
+          "type": "context"
+        }
+      ],
+      "aliases": [
+        "Konfederacja warszawska",
+        "Warsaw Compact"
+      ],
+      "dateLabel": "1573 年 1 月 28 日",
+      "dateLabelEn": "28 January 1573",
+      "summary": "波蘭立陶宛聯邦的代表在王位空缺期間簽訂華沙聯盟，承諾在信仰有差異的群體間維持和平。這項承諾後來與新君主就任的制度條件相連，是聯邦宗教秩序的重要文書。",
+      "summaryEn": "During a vacancy of the throne, representatives of the Polish–Lithuanian Commonwealth pledged to preserve religious peace. The pledge became connected to the terms on which a new monarch would take office."
+    },
+    {
+      "id": "thirty-years-war",
+      "name": "三十年戰爭",
+      "en": "Thirty Years’ War",
+      "start": 1618,
+      "end": 1648,
+      "tier": 2,
+      "category": "war",
+      "places": [
+        "prague",
+        "munster",
+        "osnabruck"
+      ],
+      "people": [
+        "ferdinand-iii",
+        "christina-sweden"
+      ],
+      "polities": [
+        "holy-roman-empire",
+        "kingdom-of-france",
+        "sweden"
+      ],
+      "sources": [
+        "musee-thirty-years",
+        "ghdi-augsburg",
+        "ghdi-westphalia"
+      ],
+      "sections": [
+        {
+          "title": "波希米亞的衝突",
+          "text": "神聖羅馬帝國內的宗教權利由帝國和地方層級的法律及政治安排共同決定。波希米亞的新教等級與哈布斯堡統治者對保障範圍發生衝突，1618 年在布拉格將皇帝官員擲出窗外。反抗方隨後改立君主。1620 年在白山戰役失敗後，哈布斯堡一方重掌波希米亞。戰爭卻繼續擴大，部分國家對帝國情勢與鄰國勢力消長愈發關切。",
+          "sources": [
+            "musee-thirty-years",
+            "ghdi-augsburg"
+          ]
+        },
+        {
+          "title": "戰事擴大與和約",
+          "text": "丹麥、瑞典先後介入。天主教法國以壓制哈布斯堡勢力為考量，後來也直接參戰。不同帝國等級和外部政權在戰爭中的目標及立場隨時局變動。軍事行動、供養駐軍、疾病及糧食不足對各地造成程度不同的損失。1648 年和約把宗教安排、帝國憲制及部分領地分配納入同一輪多方談判。這使持續數十年的軍事對抗轉入可以用條約處理的政治秩序。",
+          "sources": [
+            "musee-thirty-years",
+            "ghdi-westphalia"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "peace-of-augsburg",
+          "type": "context"
+        },
+        {
+          "id": "peace-of-westphalia",
+          "type": "aftermath"
+        }
+      ],
+      "aliases": [
+        "Thirty Years War",
+        "Dreißigjähriger Krieg",
+        "Defenestration of Prague",
+        "布拉格擲出窗外事件"
+      ],
+      "summary": "1618 年波希米亞叛亂引發神聖羅馬帝國內戰，戰事後因哈布斯堡王朝、瑞典和法國等勢力角逐而擴大。長期軍事行動重創多地，直至 1648 年威斯特伐利亞和約確立停戰及政治安排。",
+      "summaryEn": "The Bohemian revolt of 1618 opened a conflict within the Holy Roman Empire. Habsburg, Swedish, French and other interests brought wider European involvement. Prolonged fighting devastated many communities before the 1648 settlement."
+    },
+    {
+      "id": "peace-of-westphalia",
+      "name": "威斯特伐利亞和約",
+      "en": "Peace of Westphalia",
+      "start": 1648,
+      "end": 1648,
+      "tier": 1,
+      "category": "treaty",
+      "places": [
+        "munster",
+        "osnabruck"
+      ],
+      "people": [
+        "ferdinand-iii",
+        "christina-sweden"
+      ],
+      "polities": [
+        "holy-roman-empire",
+        "kingdom-of-france",
+        "sweden",
+        "swiss-confederacy",
+        "dutch-republic"
+      ],
+      "sources": [
+        "ghdi-westphalia",
+        "ghdi-augsburg",
+        "musee-thirty-years",
+        "osiander-westphalia",
+        "dutch-munster"
+      ],
+      "sections": [
+        {
+          "title": "事件概要",
+          "text": "1648 年 10 月 24 日（格里曆），神聖羅馬皇帝斐迪南三世（Ferdinand III）分別與瑞典王室及法國王室簽訂奧斯納布呂克條約（Instrumentum Pacis Osnabrugensis）和明斯特條約（Instrumentum Pacis Monasteriensis）。兩份條約涉及歐洲列強，也重新安排神聖羅馬帝國內的宗教、領土與憲制關係。西班牙與尼德蘭聯省另在同一系列談判中達成和平。",
+          "sources": [
+            "ghdi-westphalia",
+            "dutch-munster"
+          ]
+        },
+        {
+          "title": "長期背景",
+          "text": "十六世紀宗教改革改變了帝國內的宗教版圖。1555 年奧格斯堡宗教和約（Religious Peace of Augsburg）安排天主教和信奉《奧格斯堡信綱》的路德宗等級共存，但許多教會財產的歸屬受到爭議，改革宗也沒有取得同等法律地位。帝國政治由皇帝、選侯、諸侯及自由城市共同運作。領主改宗、教產轉移或地方宗教政策之爭，往往同時涉及統治權、稅收與臣民的生活。",
+          "sources": [
+            "ghdi-augsburg",
+            "ghdi-westphalia"
+          ]
+        },
+        {
+          "title": "從布拉格到跨國戰爭",
+          "text": "1618 年，波希米亞新教等級因宗教保障與王權衝突，將皇帝的官員從布拉格城堡窗中擲出，武裝叛亂隨後擴大。帝國內不同政權各有安全、宗教與政治考量。瑞典軍隊於 1630 年投入戰爭，讓皇帝一方在帝國北部承受新的壓力。天主教法國後來也直接參戰，與天主教的哈布斯堡王朝交鋒。這些聯盟反映出領土、安全與王朝競爭可以跨越教派。",
+          "sources": [
+            "musee-thirty-years"
+          ]
+        },
+        {
+          "title": "談判與參與者",
+          "text": "談判同時在明斯特（Münster）和奧斯納布呂克（Osnabrück）展開。斐迪南三世必須取得帝國等級的同意，諸侯則力圖確立戰後憲制與宗教權利。以克里斯蒂娜女王（Christina of Sweden）名義出席的瑞典代表與皇帝一方談定在帝國北部的補償。法國代表與皇帝一方談判萊茵一帶的權利。條約的締結需要使多組存在交集、卻各自有利益的締約方接受同一套安排。",
+          "sources": [
+            "ghdi-westphalia"
+          ]
+        },
+        {
+          "title": "宗教和平與帝國憲制",
+          "text": "條約以 1624 年 1 月 1 日作為處理多項教產和宗教權利爭議的基準，補訂 1555 年的安排並承認改革宗。若議題觸及宗教，帝國議會的教派協商機制限制了以簡單多數決定的做法。部分城市另有公職分配規則，某些臣民的私人禮拜也獲得保障。這些規定依臣民、地點和權利既有狀況而異，仍有許多限制。條約亦確認帝國等級可締結對外同盟，但不得危害皇帝、帝國、公共和平或這次和約。",
+          "sources": [
+            "ghdi-westphalia"
+          ]
+        },
+        {
+          "title": "領土及政治地位",
+          "text": "瑞典取得西波美拉尼亞、呂根島及其他部分帝國領地，並以帝國封地資格進入帝國議會。法國取得或獲確認包括梅斯、土爾、凡爾登與阿爾薩斯部分權利在內的安排。當時的管轄、財產與封建效忠可以重疊，各地條款具有不同法律效果。勃蘭登堡與巴伐利亞的戰後地位也在條約中調整。瑞士邦聯脫離帝國司法及憲制架構的地位獲確認。在明斯特另行達成的西班牙與聯省和約，則正式承認尼德蘭聯省的獨立。",
+          "sources": [
+            "ghdi-westphalia",
+            "dutch-munster"
+          ]
+        },
+        {
+          "title": "短期與長期影響",
+          "text": "這套安排終結三十年戰爭，為帝國等級處理宗教財產、參與議會及結盟爭議提供可援用的制度。和約約定赦免、恢復權利以及撤軍，此前戰爭造成的破壞及人口損失仍由地方承受。瑞典在北部帝國領地同時成為外國君主與帝國等級，說明新秩序容許多層政治關係延續。條約後來長期被援引為帝國憲制的一部分。",
+          "sources": [
+            "ghdi-westphalia"
+          ]
+        },
+        {
+          "title": "史學爭議",
+          "text": "國際關係學常以「威斯特伐利亞體系」（Westphalian system）指稱以領土和主權國家為基礎的國際秩序。安德烈亞斯・奧西安德（Andreas Osiander）認為，這種說法容易把十九、二十世紀對主權的關切投射到十七世紀。從條文考察，皇帝、帝國議會、帝國等級及各類封建權利依然存在，締約方主要在處理一場長期戰爭造成的具體問題。閱讀這個術語時，可留意它在後世學說中的用法與 1648 年條約的原始內容。",
+          "sources": [
+            "ghdi-westphalia",
+            "osiander-westphalia"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "thirty-years-war",
+          "type": "context"
+        },
+        {
+          "id": "peace-of-augsburg",
+          "type": "context"
+        }
+      ],
+      "aliases": [
+        "Westphalian treaties",
+        "Westphalian system",
+        "Westfälischer Friede",
+        "威斯伐倫和約",
+        "威斯特法利亞和約"
+      ],
+      "dateLabel": "1648 年 10 月 24 日",
+      "dateLabelEn": "24 October 1648",
+      "summary": "皇帝、帝國等級、瑞典與法國於威斯伐倫兩地談定和平，終結三十年戰爭。條約調整帝國內的宗教權利與領地安排，也為諸方此後處理爭端設下制度條件。",
+      "summaryEn": "The emperor, imperial estates, Sweden and France negotiated peace at two Westphalian cities, ending the Thirty Years’ War. The treaties redistributed rights and territories and established procedures for managing religious and political disputes."
+    },
+    {
+      "id": "french-revolution",
+      "name": "法國大革命",
+      "en": "French Revolution",
+      "start": 1789,
+      "end": 1799,
+      "tier": 1,
+      "category": "revolution",
+      "places": [
+        "versailles",
+        "paris"
+      ],
+      "people": [
+        "louis-xvi",
+        "olympe-de-gouges",
+        "napoleon"
+      ],
+      "polities": [
+        "kingdom-of-france",
+        "french-first-republic"
+      ],
+      "sources": [
+        "openstax-french-revolution",
+        "elysee-rights",
+        "bnf-gouges",
+        "fondation-brumaire",
+        "fondation-revolution-end",
+        "austria-vienna"
+      ],
+      "sections": [
+        {
+          "title": "事件概要",
+          "text": "法國大革命（French Revolution）始於 1789 年王室召集三級會議（Estates-General）後的代表權衝突。原由三個身分等級組成的會議瓦解，代表另組國民議會。此後十年間，君主立憲、共和、戰時緊急統治與督政府相繼出現。1799 年霧月政變（Coup of 18 Brumaire）是常用的分期終點。革命的憲政主張與殖民地、婦女及窮人實際享有的權利，在各階段存在差距。",
+          "sources": [
+            "openstax-french-revolution",
+            "fondation-revolution-end"
+          ]
+        },
+        {
+          "title": "舊制度與財政危機",
+          "text": "舊制度（Ancien Régime）讓教士、貴族和第三等級享有不同的法律與稅務地位。第三等級包括城鎮工人、農民和富裕商人，內部利益各異。王室負有沉重債務，參與北美獨立戰爭又增加支出；對部分特權者課稅的改革遭到抵抗。歉收與糧價使民生壓力在政治危機中加劇。啟蒙時代的自然權利和公共辯論提供了批評舊制度的語言，財政和糧食危機也使各種訴求匯流。",
+          "sources": [
+            "openstax-french-revolution"
+          ]
+        },
+        {
+          "title": "1789 年的制度斷裂",
+          "text": "路易十六（Louis XVI）在凡爾賽召開三級會議，希望取得處理財政危機的授權。代表爭論應由三級各投一票，或讓代表個人投票。第三等級代表與部分另兩級代表另組國民議會並宣誓共同制定憲法。7 月 14 日，巴黎群眾攻占巴士底獄。8 月國民議會採取廢除封建特權的措施，並公布《人權與公民權宣言》（Declaration of the Rights of Man and of the Citizen），以自由、法律平等及權力來自國民為制度原則。",
+          "sources": [
+            "openstax-french-revolution",
+            "elysee-rights"
+          ]
+        },
+        {
+          "title": "君主立憲、共和與戰爭",
+          "text": "1791 年憲法建立君主立憲。國王出走未遂後，對王室的信任進一步下降。1792 年的對外戰爭加劇了國內對王權與革命路向的衝突，國民公會同年廢除君主制。路易十六經公會審判，在 1793 年被處決。法國政治同時受國內反叛、經濟危機與對外戰爭影響。為了維持共和，公安委員會（Committee of Public Safety）在非常體制中取得廣泛權力。逮捕、審判與處決使「恐怖統治」（Reign of Terror）的合法性及代價成為日後爭議。1794 年，包括羅伯斯比（Maximilien Robespierre）在內的多名領導人遭推翻及處決。",
+          "sources": [
+            "openstax-french-revolution"
+          ]
+        },
+        {
+          "title": "權利的適用範圍",
+          "text": "奧蘭普・德古熱（Olympe de Gouges）1791 年發表《女權與女性公民權宣言》（Declaration of the Rights of Woman and of the Female Citizen），把革命的權利用語同樣用於女性，要求相應的政治與公民地位。在法屬聖多明哥（Saint-Domingue），自由有色人和遭奴役者也透過各自的鬥爭挑戰殖民制度。法國公會於 1794 年廢除殖民地奴隸制度，拿破崙執政時又恢復奴隸制政策。革命的權利原則及其執行，因法律身分、地域與政治變化呈現顯著差異。",
+          "sources": [
+            "elysee-rights",
+            "bnf-gouges",
+            "openstax-french-revolution"
+          ]
+        },
+        {
+          "title": "法律、市場與日常生活",
+          "text": "宣言要求稅賦依能力公平分擔，徵稅須取得公民或其代表同意，也主張國家機關應向公民交代。因此革命中的財政問題重新成為立法與政治參與的問題。宣言同時強調財產權，使制度改革仍須回應租佃、生計和資產分配等不同訴求。這些原則落實於國內生活的步驟依各地、各群體而異，並且隨不同政體更迭。",
+          "sources": [
+            "elysee-rights",
+            "openstax-french-revolution"
+          ]
+        },
+        {
+          "title": "霧月政變與政治結果",
+          "text": "恐怖統治結束後，督政府（Directory）執政期間仍有戰爭、民生困難與派系對立。1799 年拿破崙・波拿巴（Napoléon Bonaparte）及政治盟友透過政變推翻督政府，由三名臨時執政掌權。新憲政安排保留共和形式，權力逐步由第一執政集中。1799 年劃下的是一個方便辨識的制度轉折。若依平等權利、行政制度或法國對外戰爭來追蹤，革命開啟的變化在此後仍持續。",
+          "sources": [
+            "fondation-brumaire",
+            "fondation-revolution-end"
+          ]
+        },
+        {
+          "title": "歷史意義及閱讀線索",
+          "text": "革命使國民代表和公民資格成為政體合法性的關鍵，也使不同群體之間對「誰是公民」的競爭更加明顯。《人權與公民權宣言》適合用來比較國民主權、言論自由與平等的制度原則，女性和殖民地的經驗則提供檢驗原則如何實施的線索。革命與其後的戰爭改變歐洲權力分配，維也納會議所處理的局勢已包含拿破崙時代累積的多次領土與政權變動。",
+          "sources": [
+            "elysee-rights",
+            "openstax-french-revolution",
+            "austria-vienna"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "declaration-of-rights",
+          "type": "aftermath"
+        },
+        {
+          "id": "coup-of-brumaire",
+          "type": "aftermath"
+        }
+      ],
+      "aliases": [
+        "Révolution française",
+        "Estates-General",
+        "Bastille",
+        "三級會議",
+        "巴士底獄",
+        "恐怖統治"
+      ],
+      "summary": "財政危機和代表權爭議使法國三級會議演變為革命。從君主立憲到建立共和，法國重訂公民權與政治制度，戰爭、內部對立及殖民地變局也使革命經歷多次轉折。",
+      "summaryEn": "Fiscal crisis and disputes over political representation brought down the old order in France. Constitutional monarchy gave way to a republic, while war, division at home and upheaval in the colonies repeatedly changed the course of the revolution."
+    },
+    {
+      "id": "declaration-of-rights",
+      "name": "《人權與公民權宣言》通過",
+      "en": "Declaration of the Rights of Man and of the Citizen",
+      "start": 1789,
+      "end": 1789,
+      "tier": 3,
+      "category": "rights",
+      "places": [
+        "versailles",
+        "paris"
+      ],
+      "people": [
+        "olympe-de-gouges"
+      ],
+      "polities": [
+        "kingdom-of-france"
+      ],
+      "sources": [
+        "elysee-rights",
+        "bnf-gouges",
+        "openstax-french-revolution"
+      ],
+      "sections": [
+        {
+          "title": "權利與制定法律的權力",
+          "text": "宣言將國民視為主權來源，並主張法律應普遍適用。權利的實施取決於其後的憲法、政治身分及殖民地法制。1791 年奧蘭普・德古熱另寫《女權與女性公民權宣言》，指出女性也有同樣的自由與政治權利。兩份文本可作為比較原則與制度適用的依據。",
+          "sources": [
+            "elysee-rights",
+            "bnf-gouges",
+            "openstax-french-revolution"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "french-revolution",
+          "type": "context"
+        }
+      ],
+      "aliases": [
+        "Déclaration des droits de l’homme et du citoyen",
+        "DDHC",
+        "人權宣言"
+      ],
+      "dateLabel": "1789 年 8 月 26 日",
+      "dateLabelEn": "26 August 1789",
+      "summary": "法國國民議會於 1789 年通過宣言，將自由、法律平等、財產和國民主權列為原則。婦女及殖民地居民的公民參與仍受到限制，後續運動也援用宣言的語言提出新的主張。",
+      "summaryEn": "The National Assembly adopted liberty, legal equality, property and national sovereignty as principles in 1789. Women and inhabitants of France’s colonies faced limits on participation, and later campaigns drew on the language of the declaration."
+    },
+    {
+      "id": "coup-of-brumaire",
+      "name": "霧月政變",
+      "en": "Coup of 18 Brumaire",
+      "start": 1799,
+      "end": 1799,
+      "tier": 3,
+      "category": "politics",
+      "places": [
+        "paris"
+      ],
+      "people": [
+        "napoleon"
+      ],
+      "polities": [
+        "french-first-republic"
+      ],
+      "sources": [
+        "fondation-brumaire",
+        "fondation-revolution-end"
+      ],
+      "sections": [
+        {
+          "title": "從督政府到執政府",
+          "text": "軍事局勢和政治對立削弱督政府地位。拿破崙與西哀士等人推進政變，使立法機構移至聖克盧，並在數日內建立臨時執政府。政變後三名臨時執政推動新憲法。政權宣告革命已告一段落，此一宣告本身也反映新政府對其合法性的政治主張。",
+          "sources": [
+            "fondation-brumaire",
+            "fondation-revolution-end"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "french-revolution",
+          "type": "context"
+        },
+        {
+          "id": "congress-of-vienna",
+          "type": "influence"
+        }
+      ],
+      "aliases": [
+        "Coup d’État du 18 Brumaire",
+        "Saint-Cloud",
+        "拿破崙政變"
+      ],
+      "dateLabel": "1799 年 11 月 9–10 日",
+      "dateLabelEn": "9–10 November 1799",
+      "summary": "拿破崙・波拿巴與政治盟友在共和曆霧月十八至十九日推翻督政府，改設臨時執政府。這次政變常被史家用作法國大革命的結束點，法國政治則繼續受到前十年制度變化影響。",
+      "summaryEn": "Napoléon Bonaparte and his allies overthrew the Directory and installed a provisional Consulate on 18–19 Brumaire. Historians commonly use the coup to mark the end of the French Revolution."
+    },
+    {
+      "id": "congress-of-vienna",
+      "name": "維也納會議",
+      "en": "Congress of Vienna",
+      "start": 1814,
+      "end": 1815,
+      "tier": 2,
+      "category": "diplomacy",
+      "places": [
+        "vienna"
+      ],
+      "people": [],
+      "polities": [],
+      "sources": [
+        "austria-vienna",
+        "unesco-vienna",
+        "versailles-napoleon"
+      ],
+      "sections": [
+        {
+          "title": "多邊代表與列強談判",
+          "text": "1814 年拿破崙下台後，歐洲眾多君主和外交代表陸續前往維也納。會議由奧地利外交大臣梅特涅（Klemens von Metternich）主持協調。參與者的身分和談判權力有明顯差異，大國希望防止任何一國再支配歐洲，其間也為波蘭、薩克森與德意志地區的安排持不同立場。組織程序包含多個專門委員會及大量雙邊或小規模協商，避免所有決定都由單一全體會議作成。",
+          "sources": [
+            "austria-vienna",
+            "unesco-vienna"
+          ]
+        },
+        {
+          "title": "最後議定書與外交延續",
+          "text": "1815 年 6 月 9 日最後議定書收錄逾百條條款，涉及領土、共同航行規則以及瑞士地位。它也表達對販奴的譴責，具體廢止及施行則依各政權後續決定。維也納會議讓監督戰後秩序、協調衝突與維持均勢成為日後列強外交的持續議題。不同群體及地區承受的影響，仍須按各條領土及制度安排個別追蹤。",
+          "sources": [
+            "austria-vienna",
+            "unesco-vienna"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "coup-of-brumaire",
+          "type": "context"
+        }
+      ],
+      "aliases": [
+        "Wiener Kongress",
+        "Vienna Final Act",
+        "Metternich",
+        "梅特涅"
+      ],
+      "summary": "拿破崙戰爭後，多個歐洲政權派代表在維也納談判新的領土安排與權力平衡。1815 年的最後議定書彙整各方協議，也記錄跨境航行與瑞士中立等多項制度安排。",
+      "summaryEn": "After the Napoleonic wars, delegates negotiated new territorial arrangements and a balance of power. The Final Act of 1815 brought together agreements on issues including navigation of international rivers and the position of Switzerland."
+    },
+    {
+      "id": "stockton-darlington-railway",
+      "name": "斯托克頓與達靈頓鐵路開通",
+      "en": "Stockton and Darlington Railway opens",
+      "start": 1825,
+      "end": 1825,
+      "tier": 3,
+      "category": "technology",
+      "places": [
+        "shildon",
+        "darlington"
+      ],
+      "people": [
+        "george-stephenson"
+      ],
+      "polities": [],
+      "sources": [
+        "historic-england-rail",
+        "sciencemuseum-stephenson"
+      ],
+      "sections": [
+        {
+          "title": "煤運、蒸汽與公共服務",
+          "text": "初期鐵路依賴多種牽引方式。1825 年開通典禮使用蒸汽機車牽引旅客，是這條鐵路最有名的先例之一。此前英格蘭已有供公眾使用的載貨鐵路。歷史比較時，可查看路線是否對公眾開放、服務以何種貨物或旅客為主，以及蒸汽牽引有沒有成為日常營運方式。",
+          "sources": [
+            "historic-england-rail",
+            "sciencemuseum-stephenson"
+          ]
+        }
+      ],
+      "related": [],
+      "aliases": [
+        "S&DR",
+        "Locomotion No. 1",
+        "Railway Age",
+        "工業革命",
+        "蒸汽機車"
+      ],
+      "dateLabel": "1825 年 9 月 27 日",
+      "dateLabelEn": "27 September 1825",
+      "summary": "1825 年英格蘭東北部的鐵路開通，首日以蒸汽機車牽引載有旅客的列車。新路線原本著重煤炭運輸，日後也成為觀察運輸技術如何進入公共交通的案例。",
+      "summaryEn": "A steam locomotive hauled a train carrying passengers on the opening day of this railway in north-east England. The route was designed mainly for coal traffic and became an important episode in the development of public transport."
+    },
+    {
+      "id": "mendel-plant-hybridisation",
+      "name": "孟德爾發表植物雜交研究",
+      "en": "Mendel’s experiments on plant hybridisation",
+      "start": 1865,
+      "end": 1866,
+      "tier": 3,
+      "category": "science",
+      "places": [
+        "brno"
+      ],
+      "people": [
+        "gregor-mendel"
+      ],
+      "polities": [],
+      "sources": [
+        "mendelu-mendel",
+        "brno-mendel-manuscript"
+      ],
+      "sections": [
+        {
+          "title": "植物雜交的觀察與傳播",
+          "text": "孟德爾在修院栽培具不同可辨識性狀的豌豆，經有計畫的選種與交配，追蹤多代植物的性狀。這種觀察方式使他能用數量比例描述遺傳結果。他在布爾諾的自然科學學會宣讀研究，論文次年刊行。科學界在較晚時期才廣泛討論其研究，現代遺傳學也擴充了他所研究的簡單性狀模型。",
+          "sources": [
+            "mendelu-mendel",
+            "brno-mendel-manuscript"
+          ]
+        }
+      ],
+      "related": [],
+      "aliases": [
+        "Gregor Mendel",
+        "Versuche über Pflanzen-Hybriden",
+        "genetics",
+        "遺傳學",
+        "豌豆"
+      ],
+      "summary": "格雷戈爾・孟德爾整理多年豌豆雜交觀察，於 1865 年在布爾諾報告，隔年刊行。研究以量化方式追蹤各代性狀的出現比例，後來成為遺傳學的重要基礎。",
+      "summaryEn": "Gregor Mendel presented years of observations on pea hybridisation in Brno in 1865, publishing the results the following year. He quantified the occurrence of traits across generations, laying part of the groundwork for genetics."
+    },
+    {
+      "id": "sarajevo-assassination",
+      "name": "塞拉耶佛刺殺與七月危機",
+      "en": "Sarajevo assassination and the July Crisis",
+      "start": 1914,
+      "end": 1914,
+      "tier": 2,
+      "category": "diplomacy",
+      "places": [
+        "sarajevo",
+        "vienna"
+      ],
+      "people": [
+        "franz-ferdinand",
+        "sophie-chotek"
+      ],
+      "polities": [
+        "austria-hungary"
+      ],
+      "sources": [
+        "austria-sarajevo",
+        "openuni-july-crisis"
+      ],
+      "sections": [
+        {
+          "title": "刺殺及政治背景",
+          "text": "塞拉耶佛當時是奧匈帝國治下的波士尼亞區域首府。1914 年 6 月 28 日，斐迪南大公在完成軍事視察後與妻子蘇菲赴城內訪問。當天有兩次突襲企圖，兩人最終遭加夫里洛・普林西普（Gavrilo Princip）槍擊身亡。刺殺事件加劇奧匈帝國與塞爾維亞之間既有的領土與民族政治衝突。其後的外交危機中，各國對責任、地區安全與盟友支持的判斷並不一致。",
+          "sources": [
+            "austria-sarajevo",
+            "openuni-july-crisis"
+          ]
+        },
+        {
+          "title": "數週內的外交升高",
+          "text": "奧匈在獲得德國支持後向塞爾維亞提交最後通牒。塞爾維亞同意多項要求，對部分涉及主權的要求有所保留。7 月 28 日奧匈對塞爾維亞宣戰，俄國及其他大國接連動員或參戰。德軍進入比利時後，英國對德宣戰。從遇刺到列強開戰之間仍有多次可以辨識的政治決定。逐一檢視最後通牒、動員表與宣戰時間，才能解釋區域危機如何擴及歐洲。",
+          "sources": [
+            "austria-sarajevo",
+            "openuni-july-crisis"
+          ]
+        }
+      ],
+      "related": [],
+      "aliases": [
+        "Sarajevo incident",
+        "Franz Ferdinand",
+        "July Crisis",
+        "First World War",
+        "第一次世界大戰",
+        "薩拉熱窩事件"
+      ],
+      "dateLabel": "1914 年 6 月 28 日至 8 月初",
+      "dateLabelEn": "28 June to early August 1914",
+      "summary": "奧匈帝國皇位繼承人斐迪南大公與妻子蘇菲在塞拉耶佛遇刺。隨後數週，奧匈、塞爾維亞及主要歐洲列強的外交與軍事決定，使區域危機升高為第一次世界大戰。",
+      "summaryEn": "Archduke Franz Ferdinand and Sophie Chotek were assassinated in Sarajevo. Over the following weeks, the diplomatic and military decisions of Austria-Hungary, Serbia and other European powers escalated the regional crisis into a world war."
+    },
+    {
+      "id": "invasion-of-poland",
+      "name": "德國與蘇聯入侵波蘭",
+      "en": "Invasion of Poland",
+      "start": 1939,
+      "end": 1939,
+      "tier": 3,
+      "category": "war",
+      "places": [
+        "warsaw"
+      ],
+      "people": [],
+      "polities": [],
+      "sources": [
+        "ushmm-poland"
+      ],
+      "sections": [
+        {
+          "title": "由外交協議到占領",
+          "text": "德國與蘇聯在開戰前簽署互不侵犯條約，秘密議定書劃定東歐的利益範圍。9 月 1 日德國進攻波蘭，英、法於 9 月 3 日宣戰。蘇聯在 9 月 17 日由東側出兵，華沙在德軍圍攻後投降。波蘭的國家領土受到占領，政府人員後續在海外維持流亡政府。",
+          "sources": [
+            "ushmm-poland"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "auschwitz-liberation",
+          "type": "context"
+        },
+        {
+          "id": "german-surrender-1945",
+          "type": "aftermath"
+        }
+      ],
+      "aliases": [
+        "WWII",
+        "Second World War",
+        "World War II",
+        "Molotov–Ribbentrop Pact",
+        "二戰",
+        "德蘇互不侵犯條約"
+      ],
+      "dateLabel": "1939 年 9 月至 10 月初",
+      "dateLabelEn": "September to early October 1939",
+      "summary": "1939 年 9 月德國自西方入侵波蘭，英、法隨後對德宣戰。蘇聯也在月中由東側入侵。波蘭遭兩國分區占領，這一系列事件標示歐洲戰場進入第二次世界大戰。",
+      "summaryEn": "German forces invaded Poland in September 1939, and Britain and France declared war on Germany. The Soviet Union entered from the east later that month. Germany and the Soviet Union occupied and partitioned Poland."
+    },
+    {
+      "id": "auschwitz-liberation",
+      "name": "奧斯威辛集中營獲解放",
+      "en": "Liberation of Auschwitz",
+      "start": 1945,
+      "end": 1945,
+      "tier": 3,
+      "category": "rights",
+      "places": [
+        "oswiecim"
+      ],
+      "people": [],
+      "polities": [],
+      "sources": [
+        "auschwitz-liberation"
+      ],
+      "sections": [
+        {
+          "title": "解放當日與救援",
+          "text": "蘇軍抵達前，納粹已將許多囚犯趕離營區，撤離途中有大量死傷。解放當天，蘇軍在主營、比克瑙及莫諾維茲等地找到約七千名囚犯，附近子營也陸續獲解放。營區構成包括拘禁、強迫勞動和大規模殺害的場所。解放後留下的醫療、調查及倖存者證言，是重建歷史的材料。",
+          "sources": [
+            "auschwitz-liberation"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "invasion-of-poland",
+          "type": "context"
+        },
+        {
+          "id": "german-surrender-1945",
+          "type": "context"
+        }
+      ],
+      "aliases": [
+        "Auschwitz",
+        "Oświęcim",
+        "Holocaust",
+        "納粹大屠殺",
+        "猶太大屠殺",
+        "比克瑙"
+      ],
+      "dateLabel": "1945 年 1 月 27 日",
+      "dateLabelEn": "27 January 1945",
+      "summary": "1945 年 1 月 27 日，蘇聯紅軍抵達納粹德國在波蘭占領區建立的奧斯威辛集中營系統，解放數千名仍在營內的囚犯。倖存者需要緊急醫療與持續照護。",
+      "summaryEn": "On 27 January 1945, the Soviet Red Army reached the Auschwitz concentration camp complex in German-occupied Poland and liberated thousands of prisoners left there. Survivors urgently needed medical treatment and long-term care."
+    },
+    {
+      "id": "german-surrender-1945",
+      "name": "德國軍事投降",
+      "en": "German military surrender",
+      "start": 1945,
+      "end": 1945,
+      "tier": 3,
+      "category": "war",
+      "places": [
+        "reims",
+        "berlin"
+      ],
+      "people": [],
+      "polities": [],
+      "sources": [
+        "us-archives-surrender"
+      ],
+      "sections": [
+        {
+          "title": "文件的簽署與生效",
+          "text": "德國軍事代表 5 月 7 日在盟軍總部簽署投降書。因蘇聯希望在柏林由各方確認，德國代表又在柏林簽署文件。停戰安排採歐洲中部時間，東歐及蘇聯紀念日受到時差與簽署程序影響。此次軍事投降結束歐洲戰事，第二次世界大戰在其他戰區仍延續數月。",
+          "sources": [
+            "us-archives-surrender"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "invasion-of-poland",
+          "type": "context"
+        }
+      ],
+      "aliases": [
+        "Victory in Europe",
+        "VE Day",
+        "V-E Day",
+        "Reims",
+        "歐洲勝利日",
+        "納粹投降"
+      ],
+      "dateLabel": "1945 年 5 月 7–8 日",
+      "dateLabelEn": "7–8 May 1945",
+      "summary": "1945 年 5 月，德國代表在法國漢斯簽署無條件投降書，隨後在柏林重簽確認。德軍在歐洲有組織的作戰結束。盟國對簽署程序及生效時間各有重要紀錄。",
+      "summaryEn": "Representatives of the German armed forces signed an unconditional surrender at Reims and later confirmed it at Berlin. These acts ended organised German military operations in Europe."
+    },
+    {
+      "id": "schuman-declaration",
+      "name": "舒曼宣言",
+      "en": "Schuman Declaration",
+      "start": 1950,
+      "end": 1950,
+      "tier": 2,
+      "category": "diplomacy",
+      "places": [
+        "paris"
+      ],
+      "people": [
+        "robert-schuman",
+        "jean-monnet"
+      ],
+      "polities": [
+        "west-germany"
+      ],
+      "sources": [
+        "eu-schuman",
+        "eu-monnet",
+        "eu-founding"
+      ],
+      "sections": [
+        {
+          "title": "戰後重建與提案",
+          "text": "煤與鋼是戰後重建、工業生產與軍備都需要的資源。法國外交部長舒曼採納尚・莫內等人推動的構想，提出應把法國和西德的煤鋼生產交由共同的高等管理局，並向其他歐洲國家開放。這份設計希望透過一套可執行的共同制度，使地區夥伴能一起掌握和管理重要的經濟部門，也使工業重建的利益與歐洲和平連結。",
+          "sources": [
+            "eu-schuman",
+            "eu-monnet"
+          ]
+        },
+        {
+          "title": "巴黎條約與後續影響",
+          "text": "法國、西德、義大利、比利時、荷蘭和盧森堡於 1951 年簽署巴黎條約，歐洲煤鋼共同體於 1952 年生效。管理共同煤鋼市場的制度提供各國進一步整合的實際經驗。從舒曼宣言到四十多年後的馬斯垂克條約，各國先後成立不同權限和成員的共同機構。這些先後安排可由各條約的締約日期、生效日期和政策範圍加以追蹤。",
+          "sources": [
+            "eu-schuman",
+            "eu-founding"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "maastricht-treaty",
+          "type": "influence"
+        }
+      ],
+      "aliases": [
+        "Déclaration Schuman",
+        "ECSC",
+        "European Coal and Steel Community",
+        "歐洲煤鋼共同體"
+      ],
+      "dateLabel": "1950 年 5 月 9 日",
+      "dateLabelEn": "9 May 1950",
+      "summary": "法國外交部長羅貝爾・舒曼提議由共同機構管理參與國的煤與鋼生產，以降低法德再度開戰的風險。次年的巴黎條約落實為歐洲煤鋼共同體，由六國共同參與。",
+      "summaryEn": "French foreign minister Robert Schuman proposed that participating countries pool coal and steel production under a common authority. Six countries put the plan into effect through the treaty establishing the European Coal and Steel Community."
+    },
+    {
+      "id": "berlin-wall-construction",
+      "name": "柏林圍牆開始封鎖邊界",
+      "en": "Berlin Wall construction begins",
+      "start": 1961,
+      "end": 1961,
+      "tier": 3,
+      "category": "migration",
+      "places": [
+        "berlin",
+        "bornholmer-strasse"
+      ],
+      "people": [],
+      "polities": [
+        "east-germany",
+        "west-germany"
+      ],
+      "sources": [
+        "us-berlin-wall",
+        "berlin-opening",
+        "berlin-wall-foundation"
+      ],
+      "sections": [
+        {
+          "title": "邊境管制如何建立",
+          "text": "柏林分區後，通過城市前往西方的居民使東德面臨移民與政治壓力。1961 年 8 月 13 日，東德開始限制跨區通行。初期的鐵絲網後來增設圍牆、崗哨和其他設施，並持續改建。圍牆由多重設施組成，影響依地點、身分與可用的過境許可而異。",
+          "sources": [
+            "us-berlin-wall",
+            "berlin-opening",
+            "berlin-wall-foundation"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "berlin-wall-fall",
+          "type": "context"
+        }
+      ],
+      "aliases": [
+        "Berliner Mauer",
+        "Berlin Wall",
+        "Berlin border"
+      ],
+      "dateLabel": "1961 年 8 月 13 日",
+      "dateLabelEn": "13 August 1961",
+      "summary": "東德在 1961 年 8 月封鎖通往西柏林的道路，開始架設鐵絲網與障礙。此後隔離設施逐步改建為更嚴密的邊境地帶，改變柏林市民的通勤、家庭聯繫與移動方式。",
+      "summaryEn": "East Germany sealed routes into West Berlin in August 1961 and erected fences and barriers. The increasingly fortified border reshaped work, family contacts and movement across the city."
+    },
+    {
+      "id": "berlin-wall-fall",
+      "name": "柏林圍牆開放",
+      "en": "Fall of the Berlin Wall",
+      "start": 1989,
+      "end": 1989,
+      "tier": 1,
+      "category": "rights",
+      "places": [
+        "bornholmer-strasse",
+        "berlin"
+      ],
+      "people": [
+        "gunter-schabowski"
+      ],
+      "polities": [
+        "east-germany",
+        "west-germany"
+      ],
+      "sources": [
+        "berlin-opening",
+        "us-berlin-wall",
+        "lemo-schabowski-note",
+        "un-german-settlement",
+        "bundesarchiv-1989"
+      ],
+      "sections": [
+        {
+          "title": "事件概要",
+          "text": "1989 年 11 月 9 日晚，德意志民主共和國（German Democratic Republic，以下稱東德）官員君特・沙博夫斯基（Günter Schabowski）在記者會上宣布放寬旅行。消息播出後，柏林居民逐漸聚集到管制站。博恩霍爾默街（Bornholmer Straße）的邊境人員先打開通道，其他口岸隨後開放。後世以「柏林圍牆開放」指這一晚原本受到強制管制的城市邊界失去封鎖作用。",
+          "sources": [
+            "berlin-opening",
+            "lemo-schabowski-note"
+          ]
+        },
+        {
+          "title": "戰後城市的分割",
+          "text": "第二次世界大戰後，美國、英國、法國與蘇聯分區占領德國，柏林本身也分區管理。東德與德意志聯邦共和國均於 1949 年成立。西柏林位於東德所環繞的地理空間，但維持特殊的占領與行政安排。兩邊的政治體制、經濟條件與移動權利各異。東德於 1961 年封鎖跨區交通，並逐步把鐵絲網發展為有監視與巡邏的多層邊境設施。邊界直接影響工作、探親和移居，越境者面臨逮捕乃至死亡風險。",
+          "sources": [
+            "us-berlin-wall",
+            "berlin-opening"
+          ]
+        },
+        {
+          "title": "1989 年的移民及改革壓力",
+          "text": "1989 年，東德居民經鄰近各國尋求離境，不少人利用捷克斯洛伐克的通道。萊比錫、柏林及其他城市的示威者要求旅行自由與政治改革。11 月 6 日公開的旅行法草案未能滿足民眾期待，領導層試圖以新的出境規則紓解人潮，並降低境外轉道造成的壓力。其決策同時面對想永久移民者與要求短期旅行權利者，兩類行動關切相近，對規則的需求則有差別。",
+          "sources": [
+            "berlin-opening",
+            "us-berlin-wall"
+          ]
+        },
+        {
+          "title": "記者會與邊界現場",
+          "text": "11 月 9 日晚間，沙博夫斯基手上有部長會議決議稿及提示筆記。記者追問新規則何時生效，他回答印象中即刻生效。依原本的公布安排，規則應待次日再實施。新聞傳開後，民眾到邊境口岸要求通行，第一線守衛難以從上級取得可執行的指示。博恩霍爾默街口岸在晚間開放，其他口岸跟進。記者會新聞與人群行動的先後次序解釋了消息為何迅速轉變成現場的通行要求。",
+          "sources": [
+            "berlin-opening",
+            "lemo-schabowski-note"
+          ]
+        },
+        {
+          "title": "當晚之後",
+          "text": "此後柏林逐步新增跨界通道，布蘭登堡門於同年 12 月開放。市區圍牆的物理拆除主要在 1990 年進行。邊境開放、圍牆拆除與國家統一是不同的過程，各有可辨識的日期。1990 年，兩德及美、英、法、蘇仍須透過國內政治程序和國際談判處理統一條件。9 月 12 日，六方在莫斯科簽署《關於最終解決德國問題的條約》（Treaty on the Final Settlement with Respect to Germany）。",
+          "sources": [
+            "berlin-opening",
+            "un-german-settlement"
+          ]
+        },
+        {
+          "title": "歷史意義及史料",
+          "text": "圍牆所代表的分隔依賴一套可以實際控制人群的行政與邊境制度。當政府公開訊息與管制程序失去協調，且居民集體要求通行，從事管制的人員作出的決定改變了城市的地理生活。博物館收藏的沙博夫斯基筆記能說明記者會發言的材料來源，卻只能照亮整段過程的一部分。搭配抗議、移民與邊境開放的時間紀錄，才可看到政治和社會壓力如何與那一晚的程序失序交會。",
+          "sources": [
+            "lemo-schabowski-note",
+            "us-berlin-wall",
+            "berlin-opening"
+          ]
+        },
+        {
+          "title": "抗議者及邊境人員的紀錄",
+          "text": "11 月 4 日，數以十萬計的人在柏林市中心遊行和集會。檔案保存參與者對新聞自由、示威權及國家安全機關的異議。11 月 9 日晚約九點二十分，博恩霍爾默街的守衛為紓緩壓力，先放少數人過境，但部分通過者的護照被作廢。約十一點半，口岸才全面放行。這兩次放行的差別顯示，從記者會宣布規則改變到實際終止管制，其間曾試用其他處理辦法。東柏林的安全機關和口岸人員留下的材料，與目擊者對秩序和等待時間的回憶各有重點。用兩類紀錄互相核對，可以區別國家機關何時知道消息、何時實際放行及居民當時親歷的情況。",
+          "sources": [
+            "berlin-opening",
+            "bundesarchiv-1989"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "berlin-wall-construction",
+          "type": "context"
+        },
+        {
+          "id": "german-final-settlement",
+          "type": "aftermath"
+        }
+      ],
+      "aliases": [
+        "Mauerfall",
+        "Berliner Mauer",
+        "Bornholmer Straße",
+        "柏林圍牆倒塌",
+        "柏林圍牆倒下"
+      ],
+      "dateLabel": "1989 年 11 月 9 日",
+      "dateLabelEn": "9 November 1989",
+      "summary": "東德官員在記者會上稱旅行新規立即生效，柏林民眾隨即湧向邊境站。11 月 9 日晚間，博恩霍爾默街口岸率先開放，兩德國界及柏林圍牆的管制隨之瓦解。",
+      "summaryEn": "An East German official announced that new travel rules would take effect immediately. Berliners gathered at checkpoints on 9 November 1989. Guards opened the Bornholmer Straße crossing first, and other crossings followed."
+    },
+    {
+      "id": "german-final-settlement",
+      "name": "兩加四條約簽署",
+      "en": "Treaty on the Final Settlement with Respect to Germany",
+      "start": 1990,
+      "end": 1990,
+      "tier": 3,
+      "category": "treaty",
+      "places": [
+        "moscow",
+        "berlin"
+      ],
+      "people": [],
+      "polities": [
+        "east-germany",
+        "west-germany"
+      ],
+      "sources": [
+        "un-german-settlement",
+        "berlin-opening"
+      ],
+      "sections": [
+        {
+          "title": "兩德與四方占領國",
+          "text": "兩德代表和四個二戰占領國所談成的「兩加四」條約，處理統一與占領權終止牽涉的國際議題。條約於 1990 年 9 月簽署，次年完成生效程序。1990 年 10 月德國統一的國內實施另有統一條約與相關程序。",
+          "sources": [
+            "un-german-settlement",
+            "berlin-opening"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "berlin-wall-fall",
+          "type": "context"
+        }
+      ],
+      "aliases": [
+        "Two Plus Four Agreement",
+        "Zwei-plus-Vier-Vertrag",
+        "兩加四條約",
+        "德國統一"
+      ],
+      "dateLabel": "1990 年 9 月 12 日",
+      "dateLabelEn": "12 September 1990",
+      "summary": "德意志聯邦共和國、德意志民主共和國與美、英、法、蘇六方在莫斯科簽署條約，整理戰後德國的對外地位、領土和軍事框架，為統一後的國際法律安排建立依據。",
+      "summaryEn": "The two German states and the four wartime Allied powers signed a treaty in Moscow that addressed Germany’s international status, territorial borders and military obligations in preparation for reunification."
+    },
+    {
+      "id": "lithuania-restores-independence",
+      "name": "立陶宛宣布恢復獨立",
+      "en": "Restoration of Lithuania’s Independence",
+      "start": 1990,
+      "end": 1990,
+      "tier": 3,
+      "category": "constitutional",
+      "places": [
+        "vilnius"
+      ],
+      "people": [],
+      "polities": [],
+      "sources": [
+        "lithuania-history"
+      ],
+      "sections": [
+        {
+          "title": "恢復而非新設國家",
+          "text": "立陶宛的獨立運動以二戰前的國家延續性為立場。1980 年代末改革運動擴大，並在 1989 年參與串聯三個波羅的海國家的「波羅的海之路」人鏈。立陶宛政治代表次年宣告恢復獨立。蘇聯透過封鎖與武力施壓，1991 年維爾紐斯等地仍出現傷亡。1991 年國際承認的擴大，改變其獨立政府的對外地位。",
+          "sources": [
+            "lithuania-history"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "belavezha-agreement",
+          "type": "context"
+        },
+        {
+          "id": "eu-enlargement-2004",
+          "type": "aftermath"
+        }
+      ],
+      "aliases": [
+        "Lithuania",
+        "Lietuva",
+        "Sąjūdis",
+        "Baltic Way",
+        "波羅的海之路"
+      ],
+      "dateLabel": "1990 年 3 月 11 日",
+      "dateLabelEn": "11 March 1990",
+      "summary": "立陶宛民選代表於 1990 年 3 月 11 日宣告恢復國家獨立，援用二戰前的國家法統。此決議遭蘇聯政府反對，經社會動員與國際承認後，立陶宛於隔年進入新的政治階段。",
+      "summaryEn": "On 11 March 1990, Lithuania’s elected representatives declared the restoration of the independent state. Soviet authorities resisted the decision, while popular mobilisation and international recognition helped consolidate independence in 1991."
+    },
+    {
+      "id": "belavezha-agreement",
+      "name": "別洛韋日協議",
+      "en": "Belavezha Agreement",
+      "start": 1991,
+      "end": 1991,
+      "tier": 3,
+      "category": "treaty",
+      "places": [
+        "viskuli",
+        "kyiv",
+        "moscow"
+      ],
+      "people": [],
+      "polities": [],
+      "sources": [
+        "ieu-belavezha"
+      ],
+      "sections": [
+        {
+          "title": "聯盟重訂與共和國行動",
+          "text": "蘇聯總統戈巴契夫曾試圖重訂聯盟條約，使部分權力由中央下放。烏克蘭選民在 1991 年 12 月 1 日公民投票中支持獨立後，新聯盟條約失去重要支持者。三方領袖在維斯庫利談定協議，次數週內其他共和國參與新的協商。別洛韋日是蘇聯解體的主要節點之一，先前各地的主權宣告與後續中央機關的解散也各有時間。",
+          "sources": [
+            "ieu-belavezha"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "lithuania-restores-independence",
+          "type": "context"
+        }
+      ],
+      "aliases": [
+        "Białowieża Agreement",
+        "Belovezh Accords",
+        "USSR",
+        "CIS",
+        "蘇聯解體",
+        "獨立國家國協"
+      ],
+      "dateLabel": "1991 年 12 月 8 日",
+      "dateLabelEn": "8 December 1991",
+      "summary": "白俄羅斯、俄羅斯及烏克蘭領袖於 1991 年 12 月簽署協議，宣布蘇聯終止存續，並提出建立獨立國家國協。此後其他共和國的決議與莫斯科政府機構的變動推進了解體。",
+      "summaryEn": "The leaders of Belarus, Russia and Ukraine signed an agreement declaring that the Soviet Union had ceased to exist and proposing a Commonwealth of Independent States. Further decisions in other republics and in Moscow completed the dissolution."
+    },
+    {
+      "id": "maastricht-treaty",
+      "name": "馬斯垂克條約",
+      "en": "Maastricht Treaty",
+      "start": 1992,
+      "end": 1993,
+      "tier": 3,
+      "category": "treaty",
+      "places": [
+        "maastricht"
+      ],
+      "people": [],
+      "polities": [],
+      "sources": [
+        "eu-founding"
+      ],
+      "sections": [
+        {
+          "title": "制度的擴展",
+          "text": "馬斯垂克條約在既有歐洲共同體以外安排共同外交與安全政策等領域的合作，並確立經濟與貨幣聯盟的進程。歐盟公民身分依附於成員國國籍，提供包括在其他成員國居住時參與地方選舉等權利。條約簽署和生效有不同的日期，政策實施也透過其後的多個階段推進。",
+          "sources": [
+            "eu-founding"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "schuman-declaration",
+          "type": "context"
+        }
+      ],
+      "aliases": [
+        "Treaty on European Union",
+        "EU",
+        "TEU",
+        "European Union",
+        "歐盟",
+        "歐洲聯盟",
+        "馬斯垂克條約"
+      ],
+      "dateLabel": "1992 年 2 月 7 日簽署，1993 年 11 月 1 日生效",
+      "dateLabelEn": "Signed 7 February 1992, in force 1 November 1993",
+      "summary": "《歐洲聯盟條約》於 1992 年簽署，翌年生效並建立歐洲聯盟。它在既有共同體的基礎上推進經濟及貨幣聯盟、歐盟公民身分與新的政策合作方式。",
+      "summaryEn": "The Treaty on European Union was signed in 1992 and entered into force in 1993. It established the European Union, advanced economic and monetary union and introduced EU citizenship and new forms of policy cooperation."
+    },
+    {
+      "id": "eu-enlargement-2004",
+      "name": "歐洲聯盟擴大至二十五國",
+      "en": "European Union enlargement of 2004",
+      "start": 2004,
+      "end": 2004,
+      "tier": 3,
+      "category": "integration",
+      "places": [
+        "dublin",
+        "vilnius",
+        "prague",
+        "warsaw"
+      ],
+      "people": [],
+      "polities": [],
+      "sources": [
+        "eu-enlargement-2004",
+        "eu-founding"
+      ],
+      "sections": [
+        {
+          "title": "擴大如何改變歐洲聯盟",
+          "text": "十個新成員國加入後，歐盟共同市場與法律制度的適用範圍擴展。這批成員來自波羅的海、中東歐及地中海，並各有不同的政治歷程。對多個中東歐國家，這是冷戰結束後長期的國內改革、對外協商及區域整合的一個節點。歐盟理事會的回顧列出各國名單，並估計擴大為歐盟增加逾七千四百萬人口。",
+          "sources": [
+            "eu-enlargement-2004",
+            "eu-founding"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "maastricht-treaty",
+          "type": "context"
+        },
+        {
+          "id": "lithuania-restores-independence",
+          "type": "context"
+        }
+      ],
+      "aliases": [
+        "2004 enlargement",
+        "EU25",
+        "European Union",
+        "歐盟東擴"
+      ],
+      "dateLabel": "2004 年 5 月 1 日",
+      "dateLabelEn": "1 May 2004",
+      "summary": "2004 年 5 月 1 日，捷克、愛沙尼亞、賽普勒斯、拉脫維亞、立陶宛、匈牙利、馬爾他、波蘭、斯洛維尼亞及斯洛伐克加入歐盟，會員國總數由十五增加到二十五。",
+      "summaryEn": "On 1 May 2004, Cyprus, Czechia, Estonia, Hungary, Latvia, Lithuania, Malta, Poland, Slovakia and Slovenia joined the European Union. Membership grew from fifteen countries to twenty-five."
+    }
+  ]
+}

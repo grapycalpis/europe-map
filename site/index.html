@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5ec">
+  <meta name="description" content="以互動歷史地圖與時間軸探索歐洲，閱讀有來源的歷史事件、人物和城市。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="歐洲時序 · Chronicles of Europe">
+  <meta property="og:url" content="https://grapycalpis.github.io/europe-map/">
+  <meta property="og:description" content="以互動歷史地圖與時間軸探索歐洲。">
+  <link rel="canonical" href="https://grapycalpis.github.io/europe-map/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://grapycalpis.github.io/europe-map/">
+  <link rel="alternate" hreflang="en" href="https://grapycalpis.github.io/europe-map/?lang=en">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./atlas.css">
+  <script type="module" src="./atlas.js"></script>
+  <title>歐洲時序 · Chronicles of Europe</title>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="./">
+        <img src="./favicon.svg" width="42" height="42" alt="">
+        <span><strong>歐洲時序</strong><small>Chronicles of Europe</small></span>
+      </a>
+      <div class="search-wrap">
+        <form id="search-form" role="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m15.5 15.5 4 4"/></svg>
+          <input type="search" id="search" aria-label="史料搜尋" placeholder="搜尋事件、城市、人物或政權" autocomplete="off" aria-controls="search-results" aria-expanded="false">
+          <kbd>/</kbd>
+        </form>
+        <div id="search-results" class="search-results" hidden></div>
+      </div>
+      <nav class="main-nav" aria-label="主選單" data-label="nav">
+        <a class="nav-current" href="./" data-home-link aria-current="page" data-text="map">地圖</a>
+        <a href="./topics/" data-text="topics">歷史專題</a>
+        <button class="language" type="button" id="language" lang="en">EN</button>
+      </nav>
+    </div>
+  </header>
+  <main class="workspace">
+    <section class="atlas-frame" aria-labelledby="atlas-title">
+      <div class="atlas-heading">
+        <div><h1 id="atlas-title" data-text="title">歐洲歷史地圖</h1><p data-text="subtitle">跟著年代探索事件、城市與政權的變遷</p></div>
+        <div class="atlas-actions">
+          <details class="layer-menu" id="layers">
+            <summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5"/></svg><span data-text="layers">圖層</span></summary>
+            <div id="layer-options" class="layer-options">
+              <label><input type="checkbox" data-layer="territory" checked> <span data-text="historical">歷史疆域</span></label>
+              <label><input type="checkbox" data-layer="borders"> <span data-text="modern">現代國界</span></label>
+              <label><input type="checkbox" data-layer="relief" checked> <span data-text="relief">山脈與高地</span></label>
+              <label><input type="checkbox" data-layer="water" checked> <span data-text="water">河流與湖泊</span></label>
+              <label><input type="checkbox" data-layer="places" checked> <span data-text="places">歷史地點</span></label>
+              <label><input type="checkbox" data-layer="events" checked> <span data-text="events">歷史事件</span></label>
+              <label class="compare-label"><span data-text="compare">比較疆域年份</span> <select id="compare" aria-label="比較疆域年份" data-label="compare"></select></label>
+              <a id="export" hidden download data-text="export">下載疆域 GeoJSON</a>
+            </div>
+          </details>
+          <button id="share" class="share" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 15V3m-4 4 4-4 4 4M7 9H5v12h14V9h-2"/></svg><span data-text="share">分享</span></button>
+          <span id="share-status" class="share-status" role="status"></span>
+        </div>
+      </div>
+      <div class="atlas-body">
+        <div class="map-pane">
+          <svg id="map" class="map" viewBox="0 0 1000 650" aria-label="互動歐洲歷史地圖" data-label="mapLabel" tabindex="0">
+            <g id="grid" class="graticule" aria-hidden="true"></g>
+            <g id="land" class="land" aria-hidden="true"></g>
+            <g id="relief" class="relief" aria-hidden="true"></g>
+            <g id="territory" class="territories"></g>
+            <g id="water" class="water" aria-hidden="true"></g>
+            <g id="compare-layer" class="compare-layer" aria-hidden="true"></g>
+            <g id="borders" class="borders" aria-hidden="true"></g>
+            <g id="map-labels" class="map-labels" aria-hidden="true"></g>
+            <g id="place-layer" class="map-places"></g>
+            <g id="event-layer" class="map-events"></g>
+          </svg>
+          <div class="map-controls" role="group" aria-label="地圖控制" data-label="mapControls">
+            <button id="zoom-in" type="button" aria-label="放大" data-label="zoomIn">+</button>
+            <button id="zoom-out" type="button" aria-label="縮小" data-label="zoomOut">−</button>
+            <button id="reset-map" type="button" aria-label="重設地圖視角" data-label="resetMap">⌖</button>
+            <button class="scale-view" id="scale-view" type="button" aria-label="查看較廣區域" data-label="wideMap">◎</button>
+          </div>
+          <div class="map-key" aria-hidden="true">
+            <span><i class="event-symbol"></i><span data-text="event">事件</span></span>
+            <span><i class="place-symbol"></i><span data-text="place">地點</span></span>
+          </div>
+          <a class="map-credit" href="./sources/">Natural Earth · <span data-text="data">資料來源</span></a>
+          <span id="map-message" class="map-message" role="status" hidden></span>
+        </div>
+        <aside id="atlas-sidebar" class="sidebar" aria-label="年代與歷史內容" data-label="sideLabel">
+          <section id="year-panel" class="year-panel">
+            <div class="year-overview">
+              <p id="active-period" class="period-name" aria-live="polite"></p>
+              <div class="year-heading"><h2 id="active-year">1648</h2><span id="active-era">西元</span></div>
+              <p id="coverage" class="coverage" role="status">載入歷史資料中…</p>
+            </div>
+            <div class="side-body">
+              <section class="year-events"><div class="section-heading"><h3 data-text="yearEvents">這一年的事件</h3><span id="event-count"></span></div><div id="year-events"></div></section>
+              <section class="territory-key"><div class="section-heading"><h3 data-text="legend">疆域圖例</h3><span id="legend-count"></span></div><div id="legend"></div></section>
+            </div>
+          </section>
+          <section id="detail-panel" class="detail-panel" tabindex="-1" hidden>
+            <div class="detail-controls"><button type="button" id="back-to-year" data-text="back">返回年代概覽</button><button type="button" id="locate" data-text="locate">地圖定位</button></div>
+            <div id="detail-content"></div>
+          </section>
+        </aside>
+      </div>
+      <section class="timeline" aria-label="時間軸" data-label="timeline">
+        <div class="timeline-top">
+          <div class="timeline-title"><h2 data-text="timeline">時間軸</h2><label for="period" class="sr-only" data-text="period">歷史時期</label><select id="period"></select></div>
+          <div class="timeline-tools">
+            <button type="button" id="play" aria-label="播放時間軸" data-label="play">▶</button>
+            <button type="button" id="prev" aria-label="上一個資料節點" data-label="previous">‹</button>
+            <button type="button" id="next" aria-label="下一個資料節點" data-label="next">›</button>
+            <form id="year-form">
+              <label class="sr-only" for="year-input" data-text="yearPrompt">輸入年份，負數為西元前</label>
+              <input id="year-input" type="number" inputmode="text" min="-800" max="2026" value="1648" required>
+              <button type="submit" data-text="go">前往</button>
+            </form>
+            <button type="button" id="timeline-in" aria-label="縮小年份範圍" data-label="timelineIn">+</button>
+            <button type="button" id="timeline-out" aria-label="擴大年份範圍" data-label="timelineOut">−</button>
+          </div>
+        </div>
+        <div class="timeline-plot">
+          <div class="timeline-track">
+            <div id="timeline-pins" class="timeline-pins"></div>
+            <label for="year-range" class="sr-only" data-text="chooseYear">選擇年份</label>
+            <input id="year-range" type="range" min="0" max="2825" value="2447" step="1">
+          </div>
+          <div id="timeline-labels" class="timeline-labels" aria-hidden="true"></div>
+        </div>
+      </section>
+    </section>
+    <noscript><p>互動地圖需要 JavaScript。你也可以閱覽<a href="./topics/">靜態歷史專題</a>。</p></noscript>
+  </main>
+  <footer class="site-footer"><span>歐洲時序 · Chronicles of Europe</span><div><a href="./sources/" data-text="sources">資料與授權</a><a href="https://github.com/grapycalpis/europe-map" data-text="sourceCode">原始碼</a><a href="https://github.com/DeanChensj/jiangshan-map">Jiangshan Atlas</a><a id="site-version" href="./version.json">v0.1.0</a></div></footer>
+</body>
+</html>

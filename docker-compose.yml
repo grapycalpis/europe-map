@@ -1,11 +1,10 @@
 services:
-  jiangshan-map:
+  europe-map:
     build:
       context: .
       dockerfile: Dockerfile
     pull_policy: build
-    image: jiangshan-map:latest
-    container_name: jiangshan-map
+    image: europe-map:latest
     ports:
       - "8008:80"
     restart: unless-stopped

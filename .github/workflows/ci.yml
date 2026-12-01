@@ -1,10 +1,10 @@
-name: Atlas Integrity CI
+name: Legacy Atlas Integrity CI
 
 on:
-  push:
-    branches: [main]
-  pull_request:
-    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   validate:

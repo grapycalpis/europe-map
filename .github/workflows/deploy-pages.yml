@@ -3,90 +3,109 @@ name: Deploy GitHub Pages
 on:
   push:
     branches: [main]
-    paths-ignore:
-      - '**.md'
-      - 'docs/**'
-      - 'skills/**'
-      - 'workers/**'
-      - 'scripts/tests/**'
-      - 'scripts/search-pinyin/**'
-      - 'data/atlas/**'
-      - '.github/ISSUE_TEMPLATE/**'
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: pages
+  group: europe-pages-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
   build:
-    name: Stage Runtime Static Bundle
+    name: Build and verify the atlas
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          node-version: '20'
+          persist-credentials: false
 
-      - name: Build static SEO topic pages
-        run: node scripts/build_seo_topics.js --html-only
+      - name: Set up Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
 
-      - name: Stage runtime static files
+      - name: Validate data and build the static site
+        run: node scripts/europe/build.mjs
+
+      - name: Run atlas regression tests
+        run: node --test scripts/europe/*.test.mjs
+
+      - name: Smoke test the GitHub Pages project path
         run: |
-          mkdir -p _site
-          rsync -a \
-            --exclude='.git/' \
-            --exclude='.github/' \
-            --exclude='_site/' \
-            --exclude='data/' \
-            --exclude='docs/' \
-            --exclude='scripts/' \
-            --exclude='skills/' \
-            --exclude='workers/' \
-            --exclude='geojson/demo.html' \
-            --exclude='assets/hero_demo_*.webp' \
-            --exclude='assets/preview_*.webp' \
-            --exclude='/*.md' \
-            --exclude='/Dockerfile' \
-            --exclude='/docker-compose.yml' \
-            --exclude='/.dockerignore' \
-            --exclude='/.gitignore' \
-            --exclude='/.gitattributes' \
-            --exclude='.DS_Store' \
-            ./ _site/
-          test -f _site/topics/index.html
-          test -f _site/topics/ming.html
-          du -sh _site
-          echo "Staged file count: $(find _site -type f | wc -l)"
+          preview_root=$(mktemp -d)
+          ln -s "$GITHUB_WORKSPACE/_site" "$preview_root/europe-map"
+          python3 -m http.server 4173 --bind 127.0.0.1 --directory "$preview_root" &
+          preview_pid=$!
+          trap 'kill "$preview_pid" 2>/dev/null || true; rm -rf "$preview_root"' EXIT
+          preview_url=http://127.0.0.1:4173/europe-map/
+          curl --fail --silent --show-error --max-time 5 --retry 10 --retry-connrefused --retry-delay 1 --output /dev/null "$preview_url"
+          node scripts/europe/smoke.mjs "$preview_url" "$GITHUB_SHA"
 
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v4
+        if: github.repository == 'grapycalpis/europe-map' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: _site
+          include-hidden-files: true
 
   deploy:
-    name: Deploy to GitHub Pages
+    name: Deploy and verify GitHub Pages
+    if: github.repository == 'grapycalpis/europe-map' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: build
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - name: Configure GitHub Pages
+        id: pages
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+
+      - name: Verify Pages deployment target
+        env:
+          PAGES_BASE_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          if [[ "${PAGES_BASE_URL%/}" != 'https://grapycalpis.github.io/europe-map' ]]; then
+            printf 'Unexpected GitHub Pages target %s\n' "$PAGES_BASE_URL" >&2
+            exit 1
+          fi
+
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+      - name: Checkout smoke tests
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          timeout: 1200000
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+
+      - name: Verify published assets and commit
+        env:
+          PUBLISHED_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          for attempt in {1..10}; do
+            if node scripts/europe/smoke.mjs "$PUBLISHED_URL" "$GITHUB_SHA"; then
+              printf 'Verified [%s](%s) at `%s`.\n' "$PUBLISHED_URL" "$PUBLISHED_URL" "$GITHUB_SHA" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            if [[ "$attempt" -lt 10 ]]; then sleep 10; fi
+          done
+          exit 1

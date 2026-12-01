@@ -1,0 +1,14 @@
+{
+  "name": "歐洲時序 · Chronicles of Europe",
+  "short_name": "歐洲時序",
+  "description": "歐洲歷史互動地圖",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f5ec",
+  "theme_color": "#f8f5ec",
+  "icons": [
+    {"src":"./favicon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}
+  ]
+}

@@ -11,3 +11,7 @@ _snap_skill_tmp_*.html
 
 # Generated static SEO topic pages (built by scripts/build_seo_topics.js)
 /topics/*.html
+
+# Chronicles of Europe static build
+/_site/
+/_site-build-*/

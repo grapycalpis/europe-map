@@ -1,0 +1,150 @@
+[
+  {
+    "year": 117,
+    "coverage": "Selected powers around the Mediterranean, Black Sea, and Near East. The Roman boundary represents a continental-scale reconstruction around the end of Trajan’s reign, including short-lived claims in Mesopotamia.",
+    "coverageZh": "收錄地中海、黑海與近東的部分政權。羅馬疆界為圖拉真統治末期的區域尺度重建，含美索不達米亞短期宣稱控制的區域。",
+    "features": [
+      ["Roman Empire", "roman-empire", "羅馬帝國", "sovereign"],
+      ["Cimmerian Bosporus", "bosporan-kingdom", "博斯普魯斯王國", "vassal", "Bosporan Kingdom"],
+      ["Parthian Empire", "parthian-empire", "帕提亞帝國", "sovereign"]
+    ]
+  },
+  {
+    "year": 800,
+    "coverage": "Selected powers in Iberia, the Frankish realms, the eastern Mediterranean, the Balkans, and the Black Sea. Cyprus is shown as an area of shared administration.",
+    "coverageZh": "收錄伊比利半島、法蘭克領域、東地中海、巴爾幹與黑海的部分政權。賽普勒斯以共管區表示。",
+    "features": [
+      ["(Carolingian Empire)", "carolingian-empire", "加洛林帝國", "composite"],
+      ["Byzantine Empire", "byzantine-empire", "東羅馬帝國", "sovereign"],
+      ["Emirate of Córdoba", "emirate-of-cordoba", "哥多華埃米爾國", "sovereign"],
+      ["First Bulgarian Empire", "first-bulgarian-empire", "保加利亞第一帝國", "sovereign"],
+      ["Avar Khaganate", "avar-khaganate", "阿瓦爾汗國", "sovereign"],
+      ["Khazaria", "khazar-khaganate", "可薩汗國", "sovereign", "Khazar Khaganate"],
+      ["Cyprus Condominium", "cyprus-condominium", "賽普勒斯共管區", "condominium"]
+    ]
+  },
+  {
+    "year": 1517,
+    "coverage": "Selected European and eastern Mediterranean powers near the outset of the Reformation. The imperial grouping represents only the Holy Roman Empire’s minor states selected by the source. Sweden is mapped under its separate regency.",
+    "coverageZh": "收錄宗教改革初期歐洲與東地中海的部分政權。神聖羅馬帝國圖形僅含來源所列的若干邦國。瑞典依當時的攝政體制單獨表示。",
+    "features": [
+      ["(Kingdom of France)", "kingdom-of-france", "法蘭西王國", "composite"],
+      ["Holy Roman Empire Minor States", "holy-roman-empire", "神聖羅馬帝國部分邦國", "composite", "Selected Holy Roman states"],
+      ["(Kalmar Union)", "kalmar-union", "卡爾馬聯盟", "personal-union"],
+      ["Kingdom of Sweden", "sweden", "瑞典王國", "sovereign"],
+      ["Ottoman Empire", "ottoman-empire", "鄂圖曼帝國", "sovereign"],
+      ["Electorate of Saxony", "electorate-of-saxony", "薩克森選侯國", "composite"],
+      ["Duchy of Bavaria", "duchy-of-bavaria", "巴伐利亞公國", "composite"],
+      ["Kingdom of Portugal", "kingdom-of-portugal", "葡萄牙王國", "sovereign"],
+      ["Republic of Venice", "republic-of-venice", "威尼斯共和國", "sovereign"],
+      ["Swiss Confederation", "swiss-confederacy", "瑞士邦聯", "composite"],
+      ["Kingdom of England", "kingdom-of-england", "英格蘭王國", "sovereign"],
+      ["Kingdom of Scotland", "kingdom-of-scotland", "蘇格蘭王國", "sovereign"],
+      ["Kingdom of Spain", "kingdom-of-spain", "西班牙王國", "composite"],
+      ["Grand Principality of Moscow", "grand-principality-of-moscow", "莫斯科大公國", "sovereign"]
+    ]
+  },
+  {
+    "year": 1648,
+    "coverage": "Selected territories around the Peace of Westphalia. The imperial grouping represents only source-selected minor states, and political relationships are simplified. The source does not resolve city enclaves such as Strasbourg.",
+    "coverageZh": "收錄威斯特伐利亞和約前後的部分疆域。神聖羅馬帝國圖形僅含來源所列的若干邦國，政治關係亦經簡化。來源圖形無法細辨史特拉斯堡等個別城市飛地。",
+    "features": [
+      ["Holy Roman Empire Minor States", "holy-roman-empire", "神聖羅馬帝國部分邦國", "composite", "Selected Holy Roman states"],
+      ["Kingdom of France", "kingdom-of-france", "法蘭西王國", "sovereign"],
+      ["Swedish Empire", "sweden", "瑞典帝國", "sovereign"],
+      ["Dutch Republic", "dutch-republic", "荷蘭共和國", "composite"],
+      ["Swiss Confederation", "swiss-confederacy", "瑞士邦聯", "composite"],
+      ["Polish-Lithuanian Commonwealth", "polish-lithuanian-commonwealth", "波蘭立陶宛聯邦", "composite"],
+      ["Ottoman Empire", "ottoman-empire", "鄂圖曼帝國", "sovereign"],
+      ["Tsardom of Russia", "tsardom-of-russia", "俄羅斯沙皇國", "sovereign"],
+      ["Republic of Venice", "republic-of-venice", "威尼斯共和國", "sovereign"],
+      ["Principality of Moldavia", "principality-of-moldavia", "摩爾達維亞公國", "vassal"],
+      ["Principality of Wallachia", "principality-of-wallachia", "瓦拉幾亞公國", "vassal"],
+      ["Principality of Transylvania", "principality-of-transylvania", "特蘭西瓦尼亞公國", "vassal"],
+      ["Brandenburg-Prussia", "brandenburg-prussia", "布蘭登堡－普魯士", "personal-union"],
+      ["Denmark-Norway", "denmark-norway", "丹麥－挪威", "personal-union"],
+      ["Kingdom of Portugal", "kingdom-of-portugal", "葡萄牙王國", "sovereign"],
+      ["Kingdom of Spain", "kingdom-of-spain", "西班牙王國", "composite"],
+      ["Habsburg Monarchy", "habsburg-monarchy", "哈布斯堡君主國", "composite"]
+    ]
+  },
+  {
+    "year": 1815,
+    "coverage": "Selected polities around the Congress of Vienna. The source’s German Confederation grouping omits some territories, including most of Prussia in this rendering.",
+    "coverageZh": "收錄維也納會議前後的部分政權。資料所示德意志邦聯缺少若干疆域，包括普魯士大部分地區。",
+    "features": [
+      ["Bourbon Kingdom of France", "bourbon-france", "波旁復辟時期的法蘭西王國", "sovereign"],
+      ["Austrian Empire", "austrian-empire", "奧地利帝國", "composite"],
+      ["German Confederation", "german-confederation", "德意志邦聯部分邦國", "composite", "Selected German Confederation states"],
+      ["Russian Empire", "russian-empire", "俄羅斯帝國", "sovereign"],
+      ["Ottoman Empire", "ottoman-empire", "鄂圖曼帝國", "sovereign"],
+      ["United Kingdoms of Sweden and Norway", "sweden-norway", "瑞典－挪威聯合王國", "personal-union"],
+      ["United Kingdom", "united-kingdom", "聯合王國", "sovereign"],
+      ["Denmark", "denmark", "丹麥王國", "sovereign"],
+      ["Kingdom of Spain", "kingdom-of-spain", "西班牙王國", "sovereign"],
+      ["Swiss Confederation", "swiss-confederacy", "瑞士邦聯", "composite"],
+      ["Netherlands", "united-kingdom-of-the-netherlands", "尼德蘭聯合王國", "sovereign", "United Kingdom of the Netherlands"],
+      ["Kingdom of Portugal", "kingdom-of-portugal", "葡萄牙王國", "sovereign"],
+      ["Papal States", "papal-states", "教宗國", "sovereign"],
+      ["Kingdom of Sardinia", "kingdom-of-sardinia", "薩丁尼亞王國", "sovereign"]
+    ]
+  },
+  {
+    "year": 1914,
+    "coverage": "Selected European powers at the opening of the First World War. The layer represents political territories at annual resolution and leaves out battlefield occupations and military fronts.",
+    "coverageZh": "收錄第一次世界大戰開戰時的部分歐洲政權。圖形以年為單位描繪政治疆域，未涵蓋軍事佔領或戰線。",
+    "features": [
+      ["Austria-Hungary", "austria-hungary", "奧匈帝國", "composite"],
+      ["German Empire", "german-empire", "德意志帝國", "sovereign"],
+      ["Russian Empire", "russian-empire", "俄羅斯帝國", "sovereign"],
+      ["French Third Republic", "french-third-republic", "法蘭西第三共和國", "sovereign"],
+      ["Ottoman Empire", "ottoman-empire", "鄂圖曼帝國", "sovereign"],
+      ["United Kingdom", "united-kingdom", "聯合王國", "sovereign"],
+      ["Kingdom of Norway", "norway", "挪威王國", "sovereign"],
+      ["Kingdom of Sweden", "sweden", "瑞典王國", "sovereign"],
+      ["Denmark", "denmark", "丹麥王國", "sovereign"],
+      ["Kingdom of Serbia", "kingdom-of-serbia", "塞爾維亞王國", "sovereign"],
+      ["Kingdom of Greece", "kingdom-of-greece", "希臘王國", "sovereign"],
+      ["Kingdom of Italy", "kingdom-of-italy", "義大利王國", "sovereign"],
+      ["Kingdom of Bulgaria", "kingdom-of-bulgaria", "保加利亞王國", "sovereign"],
+      ["Kingdom of Romania", "kingdom-of-romania", "羅馬尼亞王國", "sovereign"],
+      ["Kingdom of Belgium", "belgium", "比利時王國", "sovereign"],
+      ["Netherlands", "netherlands", "荷蘭王國", "sovereign"],
+      ["Albania", "principality-of-albania", "阿爾巴尼亞公國", "sovereign", "Principality of Albania"],
+      ["Kingdom of Montenegro", "kingdom-of-montenegro", "蒙特內哥羅王國", "sovereign"],
+      ["Swiss Confederation", "swiss-confederacy", "瑞士邦聯", "composite"],
+      ["Kingdom of Spain", "kingdom-of-spain", "西班牙王國", "sovereign"],
+      ["Portuguese Republic", "first-portuguese-republic", "葡萄牙第一共和國", "sovereign"]
+    ]
+  },
+  {
+    "year": 1989,
+    "coverage": "Selected late Cold War European states, including East and West Germany. Berlin’s special four-power status is omitted. Soviet and Czechoslovak boundaries are omitted because the source mistakenly combines their territories in one geometry.",
+    "coverageZh": "收錄冷戰末期的部分歐洲國家，包括東德與西德。圖形省略柏林的四國特殊地位。來源將蘇聯及捷克斯洛伐克的部分疆域誤併，因此省略兩國疆界。",
+    "features": [
+      ["Federal Republic of Germany", "west-germany", "西德（德意志聯邦共和國）", "sovereign"],
+      ["German Democratic Republic", "east-germany", "東德（德意志民主共和國）", "sovereign"],
+      ["Socialist Federal Republic of Yugoslavia", "yugoslavia", "南斯拉夫社會主義聯邦共和國", "composite"],
+      ["French Fifth Republic", "french-fifth-republic", "法蘭西第五共和國", "sovereign"],
+      ["Kingdom of Norway", "norway", "挪威王國", "sovereign"],
+      ["Kingdom of Sweden", "sweden", "瑞典王國", "sovereign"],
+      ["Republic of Finland", "finland", "芬蘭共和國", "sovereign"],
+      ["United Kingdom", "united-kingdom", "聯合王國", "sovereign"],
+      ["Republic of Poland", "republic-of-poland", "波蘭共和國", "sovereign"],
+      ["Republic of Turkey", "turkey", "土耳其共和國", "sovereign"],
+      ["Denmark", "denmark", "丹麥王國", "sovereign"],
+      ["Kingdom of Spain", "kingdom-of-spain", "西班牙王國", "sovereign"],
+      ["Portugal", "portuguese-republic", "葡萄牙共和國", "sovereign"],
+      ["Socialist Republic of Romania", "socialist-republic-of-romania", "羅馬尼亞社會主義共和國", "sovereign"],
+      ["Hungarian People's Republic", "hungarian-peoples-republic", "匈牙利人民共和國", "sovereign"],
+      ["People's Republic of Bulgaria", "peoples-republic-of-bulgaria", "保加利亞人民共和國", "sovereign"],
+      ["People's Socialist Republic of Albania", "peoples-socialist-republic-of-albania", "阿爾巴尼亞人民社會主義共和國", "sovereign"],
+      ["Third Hellenic Republic", "third-hellenic-republic", "希臘第三共和國", "sovereign"],
+      ["Republic of Italy", "italian-republic", "義大利共和國", "sovereign"],
+      ["Netherlands", "netherlands", "荷蘭王國", "sovereign"],
+      ["Kingdom of Belgium", "belgium", "比利時王國", "sovereign"],
+      ["Second Republic of Austria", "second-republic-of-austria", "奧地利第二共和國", "sovereign"],
+      ["Swiss Confederation", "swiss-confederacy", "瑞士邦聯", "composite"]
+    ]
+  }
+]
