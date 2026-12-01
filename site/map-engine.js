@@ -88,8 +88,8 @@ export class MapCamera {
   reflow() {
     const bounds = this.svg.getBoundingClientRect();
     const aspect = bounds.width / Math.max(1, bounds.height);
-    const [left, top] = this.projector.toScreen(this.wide ? -34 : -16, this.wide ? 74 : 69);
-    const [right, bottom] = this.projector.toScreen(this.wide ? 64 : 44, this.wide ? 25 : 32);
+    const [left, top] = this.projector.toScreen(this.wide ? -34 : -13, this.wide ? 74 : 66);
+    const [right, bottom] = this.projector.toScreen(this.wide ? 64 : 44, this.wide ? 25 : 35);
     const mapWidth = right - left;
     const mapHeight = bottom - top;
     // Keep the western and eastern shores in view on portrait displays.

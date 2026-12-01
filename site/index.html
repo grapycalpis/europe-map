@@ -66,6 +66,15 @@
       <div class="atlas-body">
         <div class="map-pane">
           <svg id="map" class="map" viewBox="0 0 1000 650" aria-label="互動歐洲歷史地圖" data-label="mapLabel" tabindex="0">
+            <defs aria-hidden="true">
+              <pattern id="no-coverage-pattern" width="7" height="7" patternUnits="userSpaceOnUse">
+                <rect width="7" height="7" fill="#eee9dd"/>
+                <path d="M-1 1 1-1 M0 7 7 0 M6 8 8 6" stroke="#b7af9d" stroke-width="1" fill="none"/>
+              </pattern>
+              <pattern id="disputed-pattern" width="7" height="7" patternUnits="userSpaceOnUse">
+                <path d="M-1 1 1-1 M0 7 7 0 M6 8 8 6" stroke="#652633" stroke-width="1.2" fill="none"/>
+              </pattern>
+            </defs>
             <g id="grid" class="graticule" aria-hidden="true"></g>
             <g id="land" class="land" aria-hidden="true"></g>
             <g id="relief" class="relief" aria-hidden="true"></g>
@@ -73,9 +82,12 @@
             <g id="water" class="water" aria-hidden="true"></g>
             <g id="compare-layer" class="compare-layer" aria-hidden="true"></g>
             <g id="borders" class="borders" aria-hidden="true"></g>
+            <g id="territory-boundaries" aria-hidden="true"></g>
+            <g id="territory-selection" aria-hidden="true"></g>
             <g id="map-labels" class="map-labels" aria-hidden="true"></g>
             <g id="place-layer" class="map-places"></g>
             <g id="event-layer" class="map-events"></g>
+            <g id="polity-labels" class="polity-labels" aria-hidden="true"></g>
           </svg>
           <div class="map-controls" role="group" aria-label="地圖控制" data-label="mapControls">
             <button id="zoom-in" type="button" aria-label="放大" data-label="zoomIn">+</button>
@@ -83,19 +95,28 @@
             <button id="reset-map" type="button" aria-label="重設地圖視角" data-label="resetMap">⌖</button>
             <button class="scale-view" id="scale-view" type="button" aria-label="查看較廣區域" data-label="wideMap">◎</button>
           </div>
-          <div class="map-key" aria-hidden="true">
+          <div id="map-inspection" class="map-inspection" hidden>
+            <div role="status"><strong id="map-inspection-name"></strong><p id="map-inspection-meta"></p></div>
+            <div class="inspection-actions">
+              <a id="map-inspection-source" href="./sources/" data-text="data">資料來源</a>
+              <button id="map-inspection-details" type="button" data-text="details">詳情</button>
+            </div>
+          </div>
+          <div class="map-key">
+            <span id="coverage-key" hidden><i class="coverage-symbol"></i><span data-text="unmappedShort">未涵蓋</span></span>
             <span><i class="event-symbol"></i><span data-text="event">事件</span></span>
             <span><i class="place-symbol"></i><span data-text="place">地點</span></span>
           </div>
-          <a class="map-credit" href="./sources/">Natural Earth · <span data-text="data">資料來源</span></a>
+          <a class="map-credit" href="./sources/"><span class="map-credit-provider">Natural Earth · </span><span data-text="data">資料來源</span></a>
           <span id="map-message" class="map-message" role="status" hidden></span>
         </div>
         <aside id="atlas-sidebar" class="sidebar" aria-label="年代與歷史內容" data-label="sideLabel">
           <section id="year-panel" class="year-panel">
             <div class="year-overview">
               <p id="active-period" class="period-name" aria-live="polite"></p>
-              <div class="year-heading"><h2 id="active-year">1648</h2><span id="active-era">西元</span></div>
+              <div class="year-heading"><h2 id="active-year">1914</h2><span id="active-era">西元</span></div>
               <p id="coverage" class="coverage" role="status">載入歷史資料中…</p>
+              <ul id="boundary-key" class="boundary-key" aria-label="地圖符號" data-label="mapSymbols" hidden></ul>
             </div>
             <div class="side-body">
               <section class="year-events"><div class="section-heading"><h3 data-text="yearEvents">這一年的事件</h3><span id="event-count"></span></div><div id="year-events"></div></section>
@@ -117,7 +138,7 @@
             <button type="button" id="next" aria-label="下一個資料節點" data-label="next">›</button>
             <form id="year-form">
               <label class="sr-only" for="year-input" data-text="yearPrompt">輸入年份，負數為西元前</label>
-              <input id="year-input" type="number" inputmode="text" min="-800" max="2026" value="1648" required>
+              <input id="year-input" type="number" inputmode="text" min="-800" max="2026" value="1914" required>
               <button type="submit" data-text="go">前往</button>
             </form>
             <button type="button" id="timeline-in" aria-label="縮小年份範圍" data-label="timelineIn">+</button>
@@ -128,7 +149,7 @@
           <div class="timeline-track">
             <div id="timeline-pins" class="timeline-pins"></div>
             <label for="year-range" class="sr-only" data-text="chooseYear">選擇年份</label>
-            <input id="year-range" type="range" min="0" max="2825" value="2447" step="1">
+            <input id="year-range" type="range" min="0" max="2825" value="2713" step="1">
           </div>
           <div id="timeline-labels" class="timeline-labels" aria-hidden="true"></div>
         </div>

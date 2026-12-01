@@ -1,6 +1,6 @@
 export const MIN_YEAR = -800;
 export const MAX_YEAR = 2026;
-export const START_YEAR = 1648;
+export const START_YEAR = 1914;
 
 export const categories = {
   politics: ['政治', 'Politics'], war: ['戰爭', 'War'], diplomacy: ['外交', 'Diplomacy'],

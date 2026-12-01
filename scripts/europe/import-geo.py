@@ -9,6 +9,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+from math import dist
 from tempfile import TemporaryDirectory
 from urllib.request import urlretrieve
 from zipfile import ZipFile
@@ -38,8 +39,8 @@ ROUND_TO = 4
 # It belongs to neither French national territory nor a national German polygon.
 BERLIN_FRENCH_SECTOR = Point(13.33, 52.57)
 PALETTE = (
-    "#b77c65", "#738a90", "#a99259", "#728b78", "#9b849f", "#ba9265",
-    "#7d8ab1", "#9c9573", "#b48296", "#5b9291", "#a3a86a", "#b58a78",
+    "#e4a44f", "#7bb7a5", "#d88c88", "#9aaee0", "#bb9aca", "#9eb66f",
+    "#f2cf76", "#74acd0", "#dfaa82", "#a993d2", "#d6a2bd", "#b3cda1",
 )
 NATURAL_LAYERS = {
     "land": (
@@ -214,6 +215,36 @@ def read_selections():
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def oklab(color):
+    rgb = [int(color[index:index + 2], 16) / 255 for index in (1, 3, 5)]
+    r, g, b = [value / 12.92 if value <= 0.04045 else ((value + 0.055) / 1.055) ** 2.4
+               for value in rgb]
+    l = (0.4122214708 * r + 0.5363325363 * g + 0.0514459929 * b) ** (1 / 3)
+    m = (0.2119034982 * r + 0.6806995451 * g + 0.1073969566 * b) ** (1 / 3)
+    s = (0.0883024619 * r + 0.2817188376 * g + 0.6299787005 * b) ** (1 / 3)
+    return (0.2104542553 * l + 0.7936177850 * m - 0.0040720468 * s,
+            1.9779984951 * l - 2.4285922050 * m + 0.4505937099 * s,
+            0.0259040371 * l + 0.7827717662 * m - 0.8086757660 * s)
+
+
+def color_territories(features):
+    # Include small gaps left by independent source reconstructions and simplification.
+    labs = {color: oklab(color) for color in PALETTE}
+    distance = {(a, b): dist(labs[a], labs[b])
+                for a in PALETTE for b in PALETTE}
+    geometry = [(feature, shape(feature["geometry"])) for feature in features]
+    assigned = []
+    for feature, polygon in sorted(geometry, key=lambda item: -item[1].area):
+        neighbors = [color for other, color in assigned if polygon.distance(other) <= 0.18]
+        used = [color for _, color in assigned]
+        available = [color for color in PALETTE if color not in neighbors] or PALETTE
+        color = max(available, key=lambda candidate:
+                    min((distance[candidate, neighbor] for neighbor in neighbors), default=1)
+                    - 0.015 * used.count(candidate))
+        feature["properties"]["color"] = color
+        assigned.append((polygon, color))
+
+
 def historic_feature(selection, feature, year):
     name, polity_id, name_zh, role, *other = selection
     source = feature["geometry"]
@@ -228,13 +259,11 @@ def historic_feature(selection, feature, year):
         raise ValueError(f"{year}: {name} is outside the atlas extent")
     point = shape(geometry).representative_point()
     original = feature["properties"]
-    color_index = int(hashlib.sha256(polity_id.encode()).hexdigest()[:8], 16) % len(PALETTE)
     props = {
         "id": f"{polity_id}-{year}",
         "polityId": polity_id,
         "name": other[0] if other else name.strip("()"),
         "nameZh": name_zh,
-        "color": PALETTE[color_index],
         "role": role,
         "sourceId": "cliopatria",
         "precision": "approximate",
@@ -272,6 +301,7 @@ def import_cliopatria(cache, output):
         if missing:
             raise ValueError(f"{year}: missing pinned source features: {', '.join(sorted(missing))}")
         features = [selected[year][name] for name in wanted[year]]
+        color_territories(features)
         entry = {
             "year": year,
             "path": f"{year}.geojson",

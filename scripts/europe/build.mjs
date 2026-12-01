@@ -4,7 +4,7 @@ import {dirname, join} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {gzipSync} from 'node:zlib';
 import assert from 'node:assert/strict';
-import {categories, formatSpan, formatYear, makeLink, makeSearchIndex} from '../../site/model.js';
+import {categories, formatSpan, formatYear, makeLink, makeSearchIndex, START_YEAR} from '../../site/model.js';
 import {baseLayers, validateFeatureCollection, validateHistory, validateSnapshots, validateSources} from './schema.mjs';
 
 const repository = fileURLToPath(new URL('../../', import.meta.url));
@@ -215,7 +215,7 @@ try {
   const filePaths = readdirSync(stage, {recursive: true}).filter(file => statSync(join(stage, file)).isFile());
   const total = filePaths.reduce((sum, file) => sum + statSync(join(stage, file)).size, 0);
   const core = filePaths.filter(file => (file.startsWith('data/') && !file.startsWith('data/geo/snapshots/') && !file.startsWith('data/articles/')) ||
-    ['data/geo/snapshots/index.json', 'data/geo/snapshots/1648.geojson', 'index.html', 'version.json'].includes(file) ||
+    ['data/geo/snapshots/index.json', `data/geo/snapshots/${START_YEAR}.geojson`, 'index.html', 'version.json'].includes(file) ||
     file.endsWith('.js') || file.endsWith('.css'));
   const initialGzip = core.reduce((sum, file) => sum + gzipSync(readFileSync(join(stage, file))).length, 0);
   assert(total < 3_000_000, `Release size budget exceeded (${total} bytes)`);

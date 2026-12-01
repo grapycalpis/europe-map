@@ -24,6 +24,7 @@
 
 - `site/index.html` 與 `site/atlas.css` 提供地圖、閱讀欄、搜尋及年表。瀏覽器僅載入同源靜態資源。
 - `site/map-engine.js` 是純地理投影與相機控制。SVG 地圖渲染和標記在 `site/map-view.js`。資料與 UI 狀態由 `site/atlas.js` 綁定。
+- 歷史疆域面、邊界輪廓、選取輪廓和政權標籤使用同一快照幾何。選取時以政權 ID 為單位繪出該年的所有圖形分部。標籤以地圖比例與可用空間決定顯示順序，常用短名及代表點在 `site/territory-labels.js` 維護。現代國界仍是獨立的預設關閉圖層。
 - `site/model.js` 處理紀年、篩選、搜尋索引及深層連結。政權可在同一時期共存。各記錄用 ID 關聯，文章內因果類型與單純共時分開表示。
 - `data/europe/history.json` 存放歷史記錄。GIS 來源與快照存放於 `data/europe/geo/`，可由 `scripts/europe/import-geo.py` 重現。
 - `scripts/europe/schema.mjs` 實作資料合約與參照檢查。`build.mjs` 建立文章頁、搜尋索引、版本及發布產物。歷史疆域逐年請求，文章正文於詳細閱讀時按事件請求。首次載入的歷史目錄保留雙語摘要、索引和來源書目，已載入的資料在瀏覽器工作階段重用。發布的樣式、模組及 JSON 請求帶有同一版 Git 提交標記，讓升版後的瀏覽器載入同一個版本的相依資源。

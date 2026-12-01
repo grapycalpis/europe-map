@@ -1,5 +1,6 @@
 import {MapView} from './map-view.js';
-import {roles, strings} from './labels.js';
+import {svgNode} from './map-engine.js';
+import {roles, strings, territoryRelations} from './labels.js';
 import {
   categories, entityKinds, entityName, formatSpan, formatYear, fromIndex, inYear, makeLink, MAX_YEAR,
   MIN_YEAR, readLink, relationshipLabels, releaseUrl, searchIndex, START_YEAR, supportedYear, toIndex,
@@ -44,6 +45,14 @@ function button(text, parent, callback, className) {
   node.type = 'button';
   node.addEventListener('click', callback);
   return node;
+}
+
+function boundarySwatch(parent, role, color, lineOnly = false) {
+  const svg = svgNode('svg', {viewBox: '0 0 24 14', 'aria-hidden': 'true'}, parent);
+  const d = lineOnly ? 'M1 7H23' : 'M1 1H23V13H1Z';
+  if (color) svgNode('path', {d, fill: color}, svg);
+  if (role === 'disputed' || role === 'occupation') svgNode('path', {d, fill: 'url(#disputed-pattern)'}, svg);
+  if (role) svgNode('path', {d, class: `territory-boundary map-swatch-${role}`, 'data-role': role}, svg);
 }
 
 class EuropeAtlas {
@@ -295,7 +304,24 @@ class EuropeAtlas {
     if (metadata) get('export').href = releaseUrl(new URL(`snapshots/${metadata.path}`, geoRoot)).href;
     const compareEntry = this.snapshots.get(compare);
     const compared = compare === year ? null : this.comparison;
-    this.map.drawTerritories(this.current, compared, this.lang, selection, role => this.role(role));
+    this.map.drawTerritories(this.current, compared, this.lang, selection, role => this.role(role), territoryEnabled);
+    const showKey = territoryEnabled && Boolean(this.current);
+    get('coverage-key').hidden = !showKey;
+    const boundaryKey = get('boundary-key');
+    boundaryKey.replaceChildren();
+    boundaryKey.hidden = !showKey;
+    if (showKey) {
+      const present = new Set(this.current.features.map(({properties}) => properties.role));
+      for (const role of Object.keys(roles)) {
+        if (!['sovereign', 'vassal', 'personal-union', 'disputed'].includes(role) && !present.has(role)) continue;
+        const item = element('li', null, boundaryKey);
+        boundarySwatch(item, role, '#ecdfcb');
+        item.append(this.role(role));
+      }
+      const modern = element('li', null, boundaryKey);
+      boundarySwatch(modern, 'modern', null, true);
+      modern.append(this.t('modern'));
+    }
     if (metadata) {
       const description = this.lang === 'en' ? metadata.coverage : metadata.coverageZh || metadata.coverage;
       coverage.textContent = `${this.t('approximate')} · ${description}`;
@@ -304,6 +330,7 @@ class EuropeAtlas {
         coverage.append(document.createTextNode(' '));
         link(source.id === 'cliopatria' ? 'Cliopatria' : source.organization, './sources/#' + source.id, coverage);
       }
+      if (showKey) coverage.append(document.createElement('br'), this.t('unmapped'));
     } else {
       coverage.textContent = this.t('noMap');
       const nearest = [...this.snapshots.keys()].sort((a, b) => Math.abs(a - year) - Math.abs(b - year))[0];
@@ -322,8 +349,7 @@ class EuropeAtlas {
           .localeCompare(b.properties[this.lang === 'en' ? 'name' : 'nameZh'] ?? b.properties.name, this.lang));
       for (const {properties} of ordered) {
         const row = button(null, legend, () => this.select('territory', properties.id), 'legend-entry');
-        const swatch = element('i', null, row);
-        swatch.style.background = properties.color;
+        boundarySwatch(row, properties.role, properties.color);
         const name = this.lang === 'en' ? properties.name : properties.nameZh || properties.name;
         row.append(`${name} · ${this.role(properties.role)}`);
       }
@@ -348,6 +374,7 @@ class EuropeAtlas {
   renderDetail() {
     const selected = this.selectedRecord();
     const panel = get('detail-panel');
+    this.renderMapInspection(selected);
     get('year-panel').hidden = Boolean(selected);
     panel.hidden = !selected;
     if (!selected) {
@@ -366,7 +393,8 @@ class EuropeAtlas {
     get('locate').hidden = !this.coordinates(kind, record);
     const dates = kind === 'event' || kind === 'polity'
       ? (this.lang === 'en' ? record.dateLabelEn : record.dateLabel) || formatSpan(record.start, record.end, this.lang)
-      : kind === 'person' ? formatSpan(record.born, record.died, this.lang) : '';
+      : kind === 'person' ? formatSpan(record.born, record.died, this.lang)
+      : kind === 'territory' ? `${this.format(this.state.year)} · ${this.t('snapshotYear')}` : '';
     const description = kind === 'event'
       ? `${this.word(categories[record.category]) ?? record.category} · ${this.tier(record)}`
       : kind === 'territory' ? this.role(record.role) : this.t(kind);
@@ -378,6 +406,8 @@ class EuropeAtlas {
       translation.lang = this.lang === 'en' ? 'zh-Hant' : 'en';
     }
     const summary = this.summary(record) || (profile && this.summary(profile));
+    const relation = kind === 'territory' && this.word(territoryRelations[record.polityId]);
+    if (relation) element('p', relation, target, 'detail-summary');
     if (summary) {
       const paragraph = element('p', summary, target, 'detail-summary');
       if (this.lang === 'en' && !(profile ?? record).summaryEn) paragraph.lang = 'zh-Hant';
@@ -412,6 +442,20 @@ class EuropeAtlas {
     this.relatedList(this.t('aboutEntity'), related, target);
     this.relatedList(this.t('related'), (record.related ?? []).map(entry => ({...entry, kind: 'event'})), target);
     this.sourceList(sourceIds, target);
+  }
+
+  renderMapInspection(selected) {
+    const panel = get('map-inspection');
+    const territoryEnabled = document.querySelector('[data-layer="territory"]').checked;
+    panel.hidden = selected?.kind !== 'territory' || !territoryEnabled;
+    if (panel.hidden) return;
+    const {record} = selected;
+    get('map-inspection-name').textContent = this.name(record);
+    get('map-inspection-meta').textContent = `${this.format(this.state.year)} · ${this.role(record.role)}`;
+    const source = this.sources.get(record.sourceId);
+    const sourceLink = get('map-inspection-source');
+    sourceLink.textContent = source ? `${this.t('data')} · ${source.id === 'cliopatria' ? 'Cliopatria' : source.organization}` : this.t('data');
+    sourceLink.href = source ? `./sources/#${source.id}` : './sources/';
   }
 
 
@@ -626,6 +670,11 @@ class EuropeAtlas {
     get('reset-map').addEventListener('click', () => this.map.camera.reset());
     get('scale-view').addEventListener('click', () => this.map.camera.reset(!this.map.camera.wide));
     get('locate').addEventListener('click', () => this.locateSelected());
+    get('map-inspection-details').addEventListener('click', () => {
+      const panel = get('detail-panel');
+      panel.focus({preventScroll: true});
+      panel.scrollIntoView({block: 'nearest'});
+    });
     get('back-to-year').addEventListener('click', () => {
       this.stop();
       this.state.selection = null;
@@ -690,7 +739,10 @@ class EuropeAtlas {
       const {layer} = event.target.dataset;
       if (!layer) return;
       this.map.setLayer(layer, event.target.checked);
-      if (layer === 'territory') this.updateTerritories();
+      if (layer === 'territory') {
+        this.updateTerritories();
+        this.renderMapInspection(this.selectedRecord());
+      }
     });
     this.map.setLayer('borders', false);
     get('compare').addEventListener('change', event => {

@@ -28,6 +28,7 @@ node scripts/europe/browser-check.mjs http://127.0.0.1:4173/europe-map/
 ```
 
 瀏覽器測試需要 Playwright 1.62.1 與 Chromium。若採用已安裝的工具，可用 `PLAYWRIGHT_MODULE` 及 `CHROMIUM_EXECUTABLE` 指定模組及瀏覽器路徑。
+地圖回歸使用 1280px 桌面及 390px 觸控視窗，涵蓋預設 1914 年、政權標籤語言、現代國界切換、鍵盤選取、縮放後點選小型政權，以及切換至 1648 年和 1815 年。
 
 也可選用 `docker compose up --build`，再開啟 `http://127.0.0.1:8008/`。
 
