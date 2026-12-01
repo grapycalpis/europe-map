@@ -75,7 +75,7 @@ kbd { color: var(--muted); background: var(--surface); border: 1px solid var(--l
 .share-status:not(:empty) { padding: .45rem .65rem; background: var(--surface); border-radius: .4rem; border: 1px solid var(--line); }
 .atlas-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(19rem, 24%); height: clamp(30rem, 61vh, 48rem); border-block: 1px solid var(--line); }
 .map-pane { position: relative; min-width: 0; background: var(--sea); overflow: hidden; }
-.map { width: 100%; height: 100%; display: block; cursor: grab; touch-action: none; outline-offset: -3px !important; user-select: none; }
+.map { width: 100%; height: 100%; display: block; cursor: grab; touch-action: none; outline-offset: -3px !important; user-select: none; -webkit-tap-highlight-color: transparent; }
 .map.is-panning { cursor: grabbing; }
 .map [role="button"] { cursor: pointer; }
 .graticule { fill: none; stroke: #698783; stroke-opacity: .24; stroke-width: .65; }
@@ -96,7 +96,10 @@ kbd { color: var(--muted); background: var(--surface); border: 1px solid var(--l
 .territory-boundary[data-role="personal-union"] { stroke-dasharray: 6 2 1 2; }
 .territory-boundary[data-role="condominium"] { stroke-dasharray: 1 2.6; }
 .territory-boundary[data-role="disputed"], .territory-boundary[data-role="occupation"] { stroke: #762d40; stroke-width: 1.75; stroke-dasharray: 2 2.8; }
-.territories path:hover, .territories path:focus-visible { stroke: #fff6d7; stroke-width: 5; outline: none; }
+.territories path:focus-visible { stroke: #fff6d7; stroke-width: 5; outline: none; }
+@media (hover: hover) and (pointer: fine) {
+  .territories path:hover { stroke: #fff6d7; stroke-width: 3.25; }
+}
 .territories .active { filter: brightness(1.12) saturate(1.15); }
 .selection-halo { fill: none; stroke: #fff9dd; stroke-width: 5; stroke-linejoin: round; }
 .territory-boundary.selection-edge { stroke: #281c2b; stroke-width: 2.65; }
