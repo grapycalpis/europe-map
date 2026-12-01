@@ -19,9 +19,13 @@ Open [localhost:8000](http://localhost:8000/). The built site is fully static. F
 - Use the timeline or type a signed year. Negative years are BCE. The civil calendar skips year zero.
 - Search in Traditional Chinese, English or available aliases and jump to a place or an event. Select the territory or a marker to open its record.
 - Use **Layers** to compare published territory years, display modern borders or download a snapshot as GeoJSON.
-- Use **Share** to copy the selected year and entry. Standalone articles link back to the same point on the timeline.
+- Use **Share** to copy the selected year and entry. Standalone articles link back to the same point on the timeline. The geography quiz links each answer to its event and map location.
 
 Explore the [architecture](docs/ARCHITECTURE.md), [development progress](docs/PROGRESS.md) and [editorial guide](docs/HISTORICAL_STYLE_GUIDE.md). The legacy Jiangshan project is kept as reference and covered by opt-in legacy validation. Serve the `_site` build output to preview the Europe edition.
+
+## Optional local MCP
+
+Run `node scripts/europe/mcp-server.mjs` as a standard-input and standard-output command in an MCP client. Configure the script with an absolute path to this checkout. It can search the catalogue, read full event articles with sources, list events for a year, and report territory snapshot availability and GeoJSON links. It reads the local dataset and needs no API token.
 
 ## Credits and licence
 

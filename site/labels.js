@@ -1,5 +1,5 @@
 const zh = {
-  nav: '主選單', map: '地圖', topics: '歷史專題', title: '歐洲歷史地圖',
+  nav: '主選單', map: '地圖', topics: '歷史專題', quiz: '測驗', title: '歐洲歷史地圖',
   subtitle: '跟著年代探索事件、城市與政權的變遷', layers: '圖層', historical: '歷史疆域',
   modern: '現代國界', water: '河流與湖泊', relief: '山脈與高地', places: '歷史地點', events: '歷史事件',
   compare: '比較疆域年份', export: '下載疆域 GeoJSON', share: '分享', copied: '連結已複製',
@@ -18,11 +18,12 @@ const zh = {
   endonym: '歷史名稱', major: '重大事件', significant: '重要事件', supporting: '時間軸補充',
   polarity: '政治關係', hiddenTerritory: '歷史疆域圖層已關閉。',
   compareKey: '虛線為比較年份', dataLoadError: '部分地圖資料載入失敗。', fatal: '無法載入歷史資料。請重新整理頁面。',
+  articleLoading: '載入文章中…', articleError: '文章暫時無法載入。', tryAgain: '重新載入',
   primaryContent: '部分條目的完整內容提供繁體中文。', sharePrompt: '複製這個連結',
   invalidYear: '請輸入 −800 至 2026 的年份。西元紀年沒有 0 年。',
 };
 const en = {
-  nav: 'Main menu', map: 'Map', topics: 'Articles', title: 'Historical Atlas of Europe',
+  nav: 'Main menu', map: 'Map', topics: 'Articles', quiz: 'Quiz', title: 'Historical Atlas of Europe',
   subtitle: 'Explore events, cities and polities through time', layers: 'Layers', historical: 'Historical territories',
   modern: 'Modern borders', water: 'Rivers and lakes', relief: 'Mountain areas', places: 'Historical places', events: 'Historical events',
   compare: 'Compare snapshot year', export: 'Download territory GeoJSON', share: 'Share', copied: 'Link copied',
@@ -41,6 +42,7 @@ const en = {
   endonym: 'Historical names', major: 'Major event', significant: 'Significant event', supporting: 'Supporting event',
   polarity: 'Political relationship', hiddenTerritory: 'The historical territory layer is off.',
   compareKey: 'Dashed outlines show comparison year', dataLoadError: 'Some map data could not be loaded.', fatal: 'Unable to load historical records. Reload the page to try again.',
+  articleLoading: 'Loading article…', articleError: 'The article could not be loaded.', tryAgain: 'Try again',
   primaryContent: 'Full text for some records is available in Traditional Chinese.', sharePrompt: 'Copy this link',
   invalidYear: 'Enter a year from −800 through 2026. Civil years have no year zero.',
 };

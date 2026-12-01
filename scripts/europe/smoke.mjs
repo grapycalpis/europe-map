@@ -29,7 +29,7 @@ const [home, deepLink, index, about, version, manifest, snapshots, events, searc
 ]);
 assert.equal(deepLink, home);
 assert.match(home, /href="https:\/\/grapycalpis\.github\.io\/europe-map\/"|<title>歐洲時序/);
-assert.match(home, /src="\.\/atlas\.js"/);
+assert.match(home, /src="\.\/atlas\.js\?v=[0-9a-f]+"/);
 assert.match(index, /events\/peace-of-westphalia\//);
 assert.match(about, /Cliopatria/);
 assert.equal(manifest.scope, './');
@@ -40,7 +40,8 @@ if (expectedCommit) assert.equal(version.commit, expectedCommit, 'Expected deplo
 assert(search.some(record => record.kind === 'event' && record.id === 'peace-of-westphalia'));
 assert.match(sitemap, /https:\/\/grapycalpis\.github\.io\/europe-map\/topics\/events\/peace-of-westphalia\//);
 
-const core = ['atlas.js', 'atlas.css', 'favicon.svg', 'labels.js', 'map-engine.js', 'map-view.js', 'model.js',
+await checkHTML('topics/quiz/');
+const core = ['quiz.js', 'atlas.js', 'atlas.css', 'favicon.svg', 'labels.js', 'map-engine.js', 'map-view.js', 'model.js',
   'data/geo/land.geojson', 'data/geo/borders.geojson', 'data/geo/rivers.geojson',
   'data/geo/lakes.geojson', 'data/geo/relief.geojson', 'data/geo/sources.json', 'LICENSE', 'llms.txt', 'robots.txt', '404.html'];
 for (const asset of core) {
@@ -62,6 +63,10 @@ const articles = await Promise.all(events.events.map(async event => {
   assert(article.includes(`https://grapycalpis.github.io/europe-map/${path}`));
   assert(article.includes('在地圖開啟這個事件'));
   assert(article.includes('參考資料'));
+  assert.equal(event.sections, undefined, 'The first load should omit the long article');
+  const detail = await (await load(`data/articles/${event.id}.json`)).json();
+  assert.equal(detail.id, event.id);
+  assert(detail.sections.length > 0);
   assert.match(article, /href="#section-1"/);
   return path;
 }));

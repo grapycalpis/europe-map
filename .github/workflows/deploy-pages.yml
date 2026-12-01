@@ -37,7 +37,12 @@ jobs:
       - name: Run atlas regression tests
         run: node --test scripts/europe/*.test.mjs
 
-      - name: Smoke test the GitHub Pages project path
+      - name: Install Chromium for browser regression checks
+        run: |
+          npm install --prefix "$RUNNER_TEMP/atlas-qa" --ignore-scripts --no-audit --no-fund --save-exact playwright@1.62.1
+          node "$RUNNER_TEMP/atlas-qa/node_modules/playwright/cli.js" install --with-deps --only-shell chromium
+
+      - name: Test the GitHub Pages project path and desktop and mobile flows
         run: |
           preview_root=$(mktemp -d)
           ln -s "$GITHUB_WORKSPACE/_site" "$preview_root/europe-map"
@@ -47,6 +52,8 @@ jobs:
           preview_url=http://127.0.0.1:4173/europe-map/
           curl --fail --silent --show-error --max-time 5 --retry 10 --retry-connrefused --retry-delay 1 --output /dev/null "$preview_url"
           node scripts/europe/smoke.mjs "$preview_url" "$GITHUB_SHA"
+          PLAYWRIGHT_MODULE="$RUNNER_TEMP/atlas-qa/node_modules/playwright/index.mjs" \
+            node scripts/europe/browser-check.mjs "$preview_url"
 
       - name: Upload Pages artifact
         if: github.repository == 'grapycalpis/europe-map' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'

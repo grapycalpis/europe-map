@@ -220,3 +220,19 @@ kbd { color: var(--muted); background: var(--surface); border: 1px solid var(--l
 .relief path { fill: #866846; fill-opacity: .14; pointer-events: none; }
 .map-labels .water-name { font-size: 1.08em; }
 .map-places .marker text { font-weight: 540; }
+
+.quiz-choices, .quiz-after { display: flex; gap: .6rem; flex-wrap: wrap; margin-block: .8rem; }
+.quiz-choices { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(10rem, 100%), 1fr)); }
+#quiz button { background: var(--surface); border: 1px solid var(--line); border-radius: .4rem; padding: .6rem .85rem; }
+#quiz button:not([aria-disabled]):hover { background: var(--soft); }
+#quiz [aria-disabled="true"] { cursor: default; }
+#quiz .quiz-correct { background: #e2ecdc; border-color: #446642; }
+#quiz .quiz-incorrect { background: var(--accent-soft); border-color: var(--accent); }
+.quiz-after { align-items: center; }
+.quiz-result { font-weight: 650; }
+@media (max-width: 365px) {
+  .main-nav { gap: .45rem; }
+  .main-nav .nav-current { display: none; }
+  .brand { gap: .38rem; }
+  .brand small { letter-spacing: 0; }
+}

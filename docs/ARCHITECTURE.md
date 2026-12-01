@@ -16,7 +16,7 @@
 | 文章 | `scripts/build_seo_topics.js` 使用 `scripts/topics/` 與 `data/topics/` 產生朝代、故事、人物及地點頁，同步中國版首頁、sitemap、llms.txt。歐洲版沿用建置期模板與純靜態文章、相對深層連結及跳轉地圖模式。 |
 | 來源 | `js/milestone_sources.js` 與 `data/sources/` 維護里程碑書目、人物、行跡及稽核基準。歐洲版將逐節引用放進史料，GIS 有獨立授權目錄。 |
 | 測試 | `scripts/validate_atlas.js`、`scripts/tests/` 測試來源、拓撲、搜尋、API、相容性與互動。另有 pinyin、效能、SEO、版面及 Worker 稽核。舊測試仍可重跑，歐洲版 CI 執行對應驗證。 |
-| API、音訊與測驗 | `atlas_api.js`、`scripts/mcp_server.js` 提供面向原版的查詢。原版亦有語音導覽與找圖測驗。首版提供本地瀏覽器 API、瀏覽器摘要朗讀、資料與搜尋索引。 |
+| API、音訊與測驗 | `atlas_api.js`、`scripts/mcp_server.js` 提供面向原版的查詢。原版亦有語音導覽與找圖測驗。首版提供本地瀏覽器 API、瀏覽器摘要朗讀、資料與搜尋索引，另提供地理測驗與選用的本地 MCP。 |
 | SEO、PWA 與部署 | 原版 `index.html`、`manifest.webmanifest`、`llms.txt`、`robots.txt`、`sitemap.xml` 深度依賴 `deanchen.me/jiangshan-map`。原 Pages 工作流程會打包大量原版資產，Docker 則用 Node 產生文章後以 Nginx 提供。歐洲版以明確的檔案清單建置、重建標準網址與索引、以相對路徑支援 GitHub Pages 和本地部署。 |
 | 外部服務與版權 | `atlas_track.js`、`atlas_feedback.js`、`workers/` 帶有原站端點。CHGIS 地區邊界受獨立條款約束，DataV 省界亦另有條款。歐洲版產物排除這些服務、圖層與其他原版歷史資產，保留作者及原版連結。 |
 
@@ -26,6 +26,8 @@
 - `site/map-engine.js` 是純地理投影與相機控制。SVG 地圖渲染和標記在 `site/map-view.js`。資料與 UI 狀態由 `site/atlas.js` 綁定。
 - `site/model.js` 處理紀年、篩選、搜尋索引及深層連結。政權可在同一時期共存。各記錄用 ID 關聯，文章內因果類型與單純共時分開表示。
 - `data/europe/history.json` 存放歷史記錄。GIS 來源與快照存放於 `data/europe/geo/`，可由 `scripts/europe/import-geo.py` 重現。
-- `scripts/europe/schema.mjs` 實作資料合約與參照檢查。`build.mjs` 建立文章頁、搜尋索引、版本及發布產物。低頻使用的歷史疆域逐年請求，已載入的資料在瀏覽器工作階段重用。
-- `window.atlasAPI` 提供 `getYear()`、`setYear(year)`、`search(query)`、`eventsAt(year)`、`snapshots()` 及非同步 `snapshot(year)`。未收錄年份的快照回傳 `null`。
+- `scripts/europe/schema.mjs` 實作資料合約與參照檢查。`build.mjs` 建立文章頁、搜尋索引、版本及發布產物。歷史疆域逐年請求，文章正文於詳細閱讀時按事件請求。首次載入的歷史目錄保留雙語摘要、索引和來源書目，已載入的資料在瀏覽器工作階段重用。發布的樣式、模組及 JSON 請求帶有同一版 Git 提交標記，讓升版後的瀏覽器載入同一個版本的相依資源。
+- `window.atlasAPI` 提供 `getYear()`、`setYear(year)`、`search(query)`、`eventsAt(year)`、`snapshots()` 及非同步 `snapshot(year)` 和 `article(id)`。未收錄年份的快照回傳 `null`。
 - 深層連結使用 `?year=1648&event=peace-of-westphalia` 形式。可選 `place`、`person`、`polity` 或快照內的 `territory`，並透過 `lang=en`、`compare=1815` 指定介面和比較年份。靜態文章使用實際目錄。
+
+- `scripts/europe/mcp-server.mjs` 提供唯讀 stdio MCP 查詢。使用版本 2025-06-18 的協定，從本機工作樹讀取文章與書目。

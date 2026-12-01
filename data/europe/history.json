@@ -611,6 +611,246 @@
       "type": "museum",
       "claims": "奧斯威辛設立年代、地理位置、強迫勞動和大規模殺害的歷史背景。",
       "accessed": "2026-12-01"
+    },
+    {
+      "id": "unesco-olympia",
+      "title": "Archaeological Site of Olympia",
+      "organization": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/517/",
+      "type": "institution",
+      "claims": "奧林匹亞的宙斯聖域、體育建築遺址和傳統紀年。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "ioc-ancient-olympics",
+      "title": "Olympic Games of Antiquity",
+      "organization": "International Olympic Committee",
+      "url": "https://stillmed.olympics.com/media/Documents/Olympic-Games/Factsheets/The-Olympic-Games-of-the-Antiquity.pdf",
+      "type": "institution",
+      "claims": "西元前 776 年的傳統紀年、賽會週期與競技項目。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "ieu-olbia",
+      "title": "Olbia",
+      "organization": "Canadian Institute of Ukrainian Studies, University of Alberta",
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pagesO%5CL%5COlbia",
+      "type": "research",
+      "claims": "黑海北岸城邦奧爾比亞的建立約期、居民來源、生產和貿易活動。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "levantine-olbia",
+      "title": "Olbia Pontica",
+      "organization": "Levantine Ceramics Project",
+      "url": "https://www.levantineceramics.org/sites/2642-olbia-pontica",
+      "type": "research",
+      "claims": "奧爾比亞遺址座標、考古分期及相關陶器。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "nationalmuseum-jelling",
+      "title": "The Jelling Stone",
+      "organization": "National Museum of Denmark",
+      "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/",
+      "type": "museum",
+      "claims": "大符文石約於 965 年立起、碑文親屬及政績敘述與基督圖像。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "unesco-jelling",
+      "title": "Jelling Mounds, Runic Stones and Church",
+      "organization": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/697/",
+      "type": "institution",
+      "claims": "耶靈的墓丘、符文石及教堂，及王權與宗教變遷背景。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "dubrovnik-plague-research",
+      "title": "Expelling the Plague: The Health Office and the Implementation of Quarantine in Dubrovnik, 1377–1533",
+      "organization": "Zlata Blažina Tomić and Vesna Blažina, McGill-Queen’s University Press",
+      "url": "https://www.jstor.org/stable/j.ctt14jxt9r",
+      "type": "research",
+      "claims": "1377 年杜布羅夫尼克檢疫法、1390 年衛生機構及後續檔案所見的執行。",
+      "accessed": "2026-12-01",
+      "published": "2015"
+    },
+    {
+      "id": "eid-dubrovnik-port",
+      "title": "The Old Port of Dubrovnik",
+      "organization": "Emerging Infectious Diseases, U.S. Centers for Disease Control and Prevention",
+      "url": "https://wwwnc.cdc.gov/eid/article/8/1/AC-0801_article",
+      "type": "research",
+      "claims": "1377 年 7 月 27 日決議、《綠冊》卷次、先實施 30 天隔離與後來的檢疫場所。",
+      "accessed": "2026-12-01",
+      "published": "2002-01"
+    },
+    {
+      "id": "unesco-dubrovnik",
+      "title": "Old City of Dubrovnik",
+      "organization": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/95/",
+      "type": "institution",
+      "claims": "杜布羅夫尼克的亞得里亞海港口位置、海上貿易及城市歷史。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "historiska-kalmar",
+      "title": "Queen Margaret and the Union of Kalmar",
+      "organization": "Swedish History Museum",
+      "url": "https://historiska.se/en/explore-history/history-hub/queen-margaret-and-the-union-of-kalmar/",
+      "type": "museum",
+      "claims": "卡爾馬會議、三個王國的共主、瑪格麗特一世的政治角色與瑞典後來退出。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "skbl-margareta",
+      "title": "Margareta, drottning",
+      "organization": "Svenskt kvinnobiografiskt lexikon, University of Gothenburg",
+      "url": "https://www.skbl.se/en/article/MargaretaValdemarsdotter",
+      "type": "research",
+      "claims": "瑪格麗特一世的生卒年、王位安排、盟友及北歐攝政。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "unesco-mostar",
+      "title": "Old Bridge Area of the Old City of Mostar",
+      "organization": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/946/",
+      "type": "institution",
+      "claims": "莫斯塔爾老橋與鄂圖曼時期的城市遺產、二十世紀毀損與後續重建。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "unesco-mostar-reconstruction",
+      "title": "Creating Reconciliation: Mostar Bridge",
+      "organization": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/activities/1299",
+      "type": "institution",
+      "claims": "老橋於 1566 年建成、1993 年毀壞、2004 年重建及重建的文化遺產背景。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "finland-suffrage",
+      "title": "When everyone in Finland got the vote",
+      "organization": "thisisFINLAND, Ministry for Foreign Affairs of Finland",
+      "url": "https://finland.fi/life-society/when-everyone-got-the-vote/",
+      "type": "institution",
+      "claims": "1906 年普遍選舉權、候選資格、議會改革及 1907 年首次選舉。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "finland-miina",
+      "title": "Real bridge-builder became Finland’s first female government minister",
+      "organization": "thisisFINLAND, Ministry for Foreign Affairs of Finland",
+      "url": "https://finland.fi/life-society/real-bridge-builder-became-finlands-first-female-government-minister/",
+      "type": "institution",
+      "claims": "米娜・西蘭派的生卒年、女工組織、1907 年當選及出任部長。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "unesco-solidarity-demands",
+      "title": "Twenty-One Demands, Gdañsk, August 1980. The birth of the SOLIDARITY trades union",
+      "organization": "UNESCO Memory of the World",
+      "url": "https://www.unesco.org/en/memory-world/twenty-one-demands-gdansk-august-1980-birth-solidarity-trades-union-massive-social-movement",
+      "type": "archive",
+      "claims": "二十一項訴求文獻、獨立工會要求及經濟、社會與政治訴求。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "ecs-solidarity-1980",
+      "title": "How Did Solidarność (Solidarity) Come To Be?",
+      "organization": "European Solidarity Centre",
+      "url": "https://ecs.gda.pl/en/how-did-solidarnosc-solidarity-come-to-be/",
+      "type": "museum",
+      "claims": "格但斯克造船廠罷工、多企業罷工委員會、協議簽署及工會成立過程。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "dzieje-walentynowicz",
+      "title": "Anna Walentynowicz (1929–2010)",
+      "organization": "Dzieje.pl, Polish Press Agency and Museum of Polish History",
+      "url": "https://dzieje.pl/aktualnosci/anna-walentynowicz-1929-2010",
+      "type": "institution",
+      "claims": "安娜・瓦倫蒂諾維奇生卒年、在造船廠工作與工會行動。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "osce-dayton",
+      "title": "Dayton Peace Agreement",
+      "organization": "Organization for Security and Co-operation in Europe, Mission to Bosnia and Herzegovina",
+      "url": "https://bih.osce.org/bih/126173",
+      "type": "archive",
+      "claims": "1995 年在代頓談定、巴黎正式簽署的日期及協議文本。",
+      "accessed": "2026-12-01",
+      "published": "1995-12-14"
+    },
+    {
+      "id": "osce-dayton-annex",
+      "title": "The General Framework Agreement for Peace in Bosnia and Herzegovina",
+      "organization": "Organization for Security and Co-operation in Europe, Mission to Bosnia and Herzegovina",
+      "url": "https://bih.osce.org/sites/default/files/f/documents/e/0/126173.pdf",
+      "type": "primary",
+      "claims": "和平協議及軍事安排、難民與流離失所者、國家憲法等附件。",
+      "accessed": "2026-12-01",
+      "published": "1995-12-14"
+    },
+    {
+      "id": "pace-dayton",
+      "title": "Honouring of membership obligations to the Council of Europe by Bosnia and Herzegovina",
+      "organization": "Parliamentary Assembly of the Council of Europe",
+      "url": "https://assembly.coe.int/nw/xml/XRef/Xref-XML2HTML-en.asp?fileid=33735&lang=en",
+      "type": "institution",
+      "claims": "代頓協議、波士尼亞與赫塞哥維納的國家延續及憲政安排。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "ec-croatia-accession",
+      "title": "Croatia",
+      "organization": "European Commission, Directorate-General for Enlargement and Eastern Neighbourhood",
+      "url": "https://enlargement.ec.europa.eu/croatia_en",
+      "type": "institution",
+      "claims": "克羅埃西亞入盟的申請、談判、條約與會員生效日期。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "croatia-accession-mfa",
+      "title": "Negotiation Process",
+      "organization": "Ministry of Foreign and European Affairs of the Republic of Croatia",
+      "url": "https://mvep.gov.hr/services-for-citizens/access-to-information/croatia-and-the-european-union-245129/negotiation-process/245134",
+      "type": "institution",
+      "claims": "加入歐盟談判、條約批准及 2013 年生效。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "ec-zagreb-accession",
+      "title": "Accession of Croatia to the EU, Zagreb, 30/06–01/07/2013",
+      "organization": "European Commission Audiovisual Service",
+      "url": "https://audiovisual.ec.europa.eu/en/media/video/I-080246",
+      "type": "archive",
+      "claims": "克羅埃西亞入盟時在札格瑞布舉行的活動。",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "council-schengen-romania-bulgaria",
+      "title": "Schengen: Council decides to lift land border controls with Bulgaria and Romania",
+      "organization": "Council of the European Union",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2024/12/12/schengen-council-decides-to-lift-land-border-controls-with-bulgaria-and-romania/",
+      "type": "institution",
+      "claims": "空海邊境在 2024 年 3 月先撤除例行人員檢查，內部陸地邊境於 2025 年 1 月再取消。",
+      "accessed": "2026-12-01",
+      "published": "2024-12-12"
+    },
+    {
+      "id": "romania-border-schengen",
+      "title": "One month since Romania’s full accession to the Schengen area",
+      "organization": "Romanian Border Police",
+      "url": "https://www.politiadefrontiera.ro/en/main/i-one-month-since-romanias-full-accession-to-the-schengen-area-9057.html",
+      "type": "institution",
+      "claims": "2025 年羅馬尼亞與匈牙利和保加利亞邊境措施，以及例行查驗撤除後的抽查。",
+      "accessed": "2026-12-01",
+      "published": "2025-02-02"
     }
   ],
   "periods": [
@@ -912,6 +1152,29 @@
       ],
       "summary": "通常稱西德，由西部占領區建立。條目呈現統一前時期。聯邦共和國在統一後延續。",
       "summaryEn": "This entry covers the Federal Republic of Germany from its establishment in the western occupation zones through reunification in 1990. The Federal Republic continued as the reunified state."
+    },
+    {
+      "id": "kalmar-union",
+      "name": "卡爾馬聯盟",
+      "en": "Kalmar Union",
+      "start": 1397,
+      "end": 1523,
+      "color": "#527582",
+      "summary": "丹麥、挪威、瑞典維持各自的政治機構，由同一位君主統治。瑞典國內數次反抗或與聯盟分離，1523 年古斯塔夫・瓦薩當選瑞典國王，聯盟解體。",
+      "summaryEn": "Denmark, Norway and Sweden retained separate institutions under a common crown. Sweden challenged or left the union at various points, and the election of Gustav Vasa in 1523 brought it to an end.",
+      "aliases": [
+        "Kalmarunionen",
+        "Union of Kalmar",
+        "卡爾馬聯合"
+      ],
+      "places": [
+        "kalmar"
+      ],
+      "sources": [
+        "historiska-kalmar",
+        "skbl-margareta",
+        "loc-sweden-vasa"
+      ]
     }
   ],
   "places": [
@@ -1606,6 +1869,239 @@
       "sources": [
         "irish-cso-enlargement"
       ]
+    },
+    {
+      "id": "olympia",
+      "name": "奧林匹亞",
+      "en": "Olympia",
+      "coord": [
+        21.631,
+        37.638
+      ],
+      "start": -776,
+      "summary": "伯羅奔尼撒半島西部的宙斯聖域，保有古代賽會的體育場及祭祀建築遺址。",
+      "summaryEn": "A sanctuary of Zeus in the western Peloponnese, with remains of the ancient stadium and religious buildings.",
+      "aliases": [
+        "Olympia Archaeological Site",
+        "Ἀρχαία Ὀλυμπία",
+        "Ancient Olympia",
+        "伯羅奔尼撒"
+      ],
+      "sources": [
+        "unesco-olympia"
+      ]
+    },
+    {
+      "id": "olbia-pontica",
+      "name": "黑海奧爾比亞",
+      "en": "Olbia Pontica",
+      "coord": [
+        31.902,
+        46.692
+      ],
+      "start": -600,
+      "summary": "黑海北岸河口附近的古希臘城址，遺址位於今烏克蘭帕魯季內一帶。",
+      "summaryEn": "An ancient Greek settlement near an estuary on the northern Black Sea coast, near present-day Parutyne in Ukraine.",
+      "aliases": [
+        "Olbia",
+        "Pontic Olbia",
+        "Ὀλβία",
+        "Ольвія",
+        "Parutyne",
+        "奧爾比亞"
+      ],
+      "sources": [
+        "ieu-olbia",
+        "levantine-olbia"
+      ]
+    },
+    {
+      "id": "jelling",
+      "name": "耶靈",
+      "en": "Jelling",
+      "coord": [
+        9.42,
+        55.756
+      ],
+      "start": 965,
+      "summary": "丹麥日德蘭的王室紀念遺址，符文石、墓丘與教堂記錄十世紀前後的王權與宗教變化。",
+      "summaryEn": "A royal site in Jutland, Denmark, whose runic stones, mounds and church record changes in kingship and religion around the tenth century.",
+      "aliases": [
+        "Jelling stones",
+        "Jellingstenene",
+        "日德蘭",
+        "耶靈符文石"
+      ],
+      "sources": [
+        "nationalmuseum-jelling",
+        "unesco-jelling"
+      ]
+    },
+    {
+      "id": "dubrovnik",
+      "name": "杜布羅夫尼克",
+      "en": "Dubrovnik",
+      "coord": [
+        18.11,
+        42.641
+      ],
+      "start": 1377,
+      "summary": "亞得里亞海港口，歷史上也稱拉古薩。海上貿易、港口管理與十四世紀的隔離制度密切相關。",
+      "summaryEn": "An Adriatic port historically known as Ragusa, where maritime trade and port management informed fourteenth-century quarantine practices.",
+      "aliases": [
+        "Ragusa",
+        "Republic of Ragusa",
+        "拉古薩",
+        "杜布羅夫尼克老城"
+      ],
+      "sources": [
+        "unesco-dubrovnik",
+        "eid-dubrovnik-port"
+      ],
+      "names": [
+        {
+          "name": "拉古薩",
+          "en": "Ragusa",
+          "start": 1377,
+          "end": 1533
+        }
+      ]
+    },
+    {
+      "id": "kalmar",
+      "name": "卡爾馬",
+      "en": "Kalmar",
+      "coord": [
+        16.356,
+        56.66
+      ],
+      "start": 1397,
+      "summary": "今瑞典東南部港口。1397 年北歐三個王國的代表在此聚會，共同君主埃里克在此加冕。",
+      "summaryEn": "A port in south-eastern Sweden where representatives of three Nordic kingdoms met in 1397 and Eric was crowned common king.",
+      "aliases": [
+        "Calmar",
+        "Kalmar Castle",
+        "卡爾馬城堡",
+        "卡爾馬聯盟"
+      ],
+      "sources": [
+        "historiska-kalmar",
+        "skbl-margareta"
+      ]
+    },
+    {
+      "id": "mostar",
+      "name": "莫斯塔爾",
+      "en": "Mostar",
+      "coord": [
+        17.815,
+        43.337
+      ],
+      "start": 1566,
+      "summary": "波士尼亞與赫塞哥維納內雷特瓦河畔城市。地圖標記在 1566 年建成、1993 年毀壞並於 2004 年重建的老橋。",
+      "summaryEn": "A city on the Neretva River in Bosnia and Herzegovina. The marker is at the Old Bridge, first completed in 1566, destroyed in 1993 and rebuilt in 2004.",
+      "aliases": [
+        "Stari Most",
+        "Old Bridge",
+        "Mostar Old Bridge",
+        "內雷特瓦河",
+        "莫斯塔爾老橋"
+      ],
+      "sources": [
+        "unesco-mostar",
+        "unesco-mostar-reconstruction"
+      ]
+    },
+    {
+      "id": "helsinki",
+      "name": "赫爾辛基",
+      "en": "Helsinki",
+      "coord": [
+        24.939,
+        60.17
+      ],
+      "start": 1906,
+      "summary": "芬蘭的政治中心。二十世紀初的代表制度改革，改變了在此召開的議會的組成。",
+      "summaryEn": "Finland’s political centre, where parliamentary reform at the beginning of the twentieth century changed who could serve in the legislature.",
+      "aliases": [
+        "Helsingfors",
+        "Eduskunta",
+        "芬蘭議會"
+      ],
+      "sources": [
+        "finland-suffrage",
+        "finland-miina"
+      ]
+    },
+    {
+      "id": "gdansk",
+      "name": "格但斯克",
+      "en": "Gdańsk",
+      "coord": [
+        18.649,
+        54.362
+      ],
+      "start": 1980,
+      "summary": "波羅的海港口。地圖標記位在 1980 年罷工及談判的格但斯克造船廠所在區域。",
+      "summaryEn": "A Baltic port. The marker shows the shipyard area where the 1980 strike and talks took place.",
+      "aliases": [
+        "Gdansk",
+        "Danzig",
+        "Gdańsk Shipyard",
+        "但澤",
+        "列寧造船廠"
+      ],
+      "sources": [
+        "ecs-solidarity-1980",
+        "unesco-solidarity-demands"
+      ]
+    },
+    {
+      "id": "zagreb",
+      "name": "札格瑞布",
+      "en": "Zagreb",
+      "coord": [
+        15.977,
+        45.813
+      ],
+      "start": 2013,
+      "summary": "克羅埃西亞首都。2013 年 6 月底在此舉行加入歐洲聯盟的慶祝活動。",
+      "summaryEn": "Croatia’s capital, which hosted ceremonies marking the country’s entry into the European Union in 2013.",
+      "aliases": [
+        "Agram",
+        "Загреб",
+        "薩格勒布",
+        "扎格雷布"
+      ],
+      "sources": [
+        "ec-zagreb-accession",
+        "ec-croatia-accession"
+      ]
+    },
+    {
+      "id": "giurgiu-ruse",
+      "name": "久爾久—魯塞跨河通道",
+      "en": "Giurgiu–Ruse crossing",
+      "coord": [
+        25.97,
+        43.887
+      ],
+      "start": 2025,
+      "summary": "多瑙河上的羅馬尼亞與保加利亞跨境通道。圖釘標出兩岸城市之間的位置。",
+      "summaryEn": "A road and rail crossing over the Danube between Romania and Bulgaria. The marker identifies a crossing in the area affected by the Schengen decision.",
+      "aliases": [
+        "Giurgiu",
+        "Ruse",
+        "Rousse",
+        "Русе",
+        "Danube Bridge",
+        "多瑙河橋",
+        "多瑙河友誼橋"
+      ],
+      "sources": [
+        "council-schengen-romania-bulgaria",
+        "romania-border-schengen"
+      ]
     }
   ],
   "people": [
@@ -1939,9 +2435,161 @@
       ],
       "summary": "東德統一社會黨官員，在 1989 年 11 月 9 日記者會上宣布旅行規則變動。他對生效時間的回答經傳播後，民眾開始聚集到關卡。",
       "summaryEn": "An East German party official who announced changes in travel regulations on 9 November 1989. The announcement that they would take effect immediately brought crowds to border crossings."
+    },
+    {
+      "id": "margaret-i",
+      "name": "瑪格麗特一世",
+      "en": "Margaret I of Denmark",
+      "born": 1353,
+      "died": 1412,
+      "summary": "丹麥、挪威及瑞典的實際統治者。她支持由親族埃里克擔任共同君主，並在其加冕後繼續主導聯盟政務。",
+      "summaryEn": "The effective ruler of Denmark, Norway and Sweden. She promoted her relative Eric as common monarch and remained politically influential after his coronation.",
+      "places": [
+        "kalmar"
+      ],
+      "events": [
+        "kalmar-union"
+      ],
+      "sources": [
+        "historiska-kalmar",
+        "skbl-margareta"
+      ],
+      "aliases": [
+        "Margrete Valdemarsdatter",
+        "Margareta",
+        "Queen Margaret",
+        "Margrethe I"
+      ]
+    },
+    {
+      "id": "miina-sillanpaa",
+      "name": "米娜・西蘭派",
+      "en": "Miina Sillanpää",
+      "born": 1866,
+      "died": 1952,
+      "summary": "芬蘭勞工組織者與政治人物。她參與女性參政權運動，1907 年當選國會議員，後來成為芬蘭第一位女性政府部長。",
+      "summaryEn": "A Finnish labour organiser and politician who campaigned for women’s political rights. Elected to Parliament in 1907, she later became Finland’s first woman government minister.",
+      "places": [
+        "helsinki"
+      ],
+      "events": [
+        "finland-universal-suffrage"
+      ],
+      "sources": [
+        "finland-miina",
+        "finland-suffrage"
+      ],
+      "aliases": [
+        "Miina Sillanpaa",
+        "Wilhelmiina Riktig",
+        "西蘭帕"
+      ]
+    },
+    {
+      "id": "anna-walentynowicz",
+      "name": "安娜・瓦倫蒂諾維奇",
+      "en": "Anna Walentynowicz",
+      "born": 1929,
+      "died": 2010,
+      "summary": "格但斯克造船廠工人與工會運動者。1980 年遭解僱後，同事要求復職並展開罷工，隨後參與更廣泛的工會組織行動。",
+      "summaryEn": "A shipyard worker and trade union activist in Gdańsk. Her dismissal in 1980 prompted colleagues to strike for her reinstatement and formed part of the wider labour mobilisation.",
+      "places": [
+        "gdansk"
+      ],
+      "events": [
+        "gdansk-solidarity-agreement"
+      ],
+      "sources": [
+        "dzieje-walentynowicz",
+        "ecs-solidarity-1980"
+      ],
+      "aliases": [
+        "Anna Solidarność",
+        "Anna Walentynowicz",
+        "安娜・瓦連蒂諾維奇"
+      ]
     }
   ],
   "events": [
+    {
+      "id": "ancient-olympic-games",
+      "name": "古代奧林匹克賽會的早期紀年",
+      "en": "Early chronology of the ancient Olympic Games",
+      "start": -776,
+      "end": -776,
+      "tier": 3,
+      "category": "culture",
+      "summary": "西元前 776 年是古代奧林匹克賽會常用的早期紀年。賽會在伯羅奔尼撒半島的奧林匹亞舉行，配合宙斯祭典，隨著四年一度的聚會逐漸連結各地參賽者與觀眾。",
+      "summaryEn": "776 BCE is the conventional early date in the chronology of the ancient Olympic Games. At Olympia in the Peloponnese, contests formed part of a festival for Zeus that drew athletes and spectators at four-year intervals.",
+      "places": [
+        "olympia"
+      ],
+      "people": [],
+      "polities": [],
+      "sources": [
+        "unesco-olympia",
+        "ioc-ancient-olympics"
+      ],
+      "sections": [
+        {
+          "title": "聖域、賽會與傳統時間",
+          "text": "奧林匹亞原是宙斯崇拜的中心。宗教祭典與競技共用聖域周邊空間，現存遺址包括神廟、體育場和後來的訓練設施。賽事內容隨時間增加。西元前 776 年適合標為傳統紀年，若要追索節慶習俗起源，仍須讀取更早且零散的文獻與考古材料。",
+          "sources": [
+            "unesco-olympia",
+            "ioc-ancient-olympics"
+          ]
+        }
+      ],
+      "related": [],
+      "aliases": [
+        "Olympiad",
+        "Ancient Olympics",
+        "古希臘奧運",
+        "奧林匹亞賽會"
+      ],
+      "dateLabel": "傳統紀年約西元前 776 年",
+      "dateLabelEn": "Conventionally dated to 776 BCE"
+    },
+    {
+      "id": "olbia-colony-founded",
+      "name": "黑海奧爾比亞的形成",
+      "en": "Formation of Olbia on the Black Sea",
+      "start": -600,
+      "end": -575,
+      "tier": 3,
+      "category": "trade",
+      "summary": "西元前六世紀初，來自米利都等伊奧尼亞城市的移民在黑海北岸建立奧爾比亞。地方農牧、漁業和手工業發展，港口則使這處城邦與黑海及地中海的交易網絡相連。",
+      "summaryEn": "Settlers from Miletus and other Ionian cities founded Olbia on the northern Black Sea coast in the early sixth century BCE. Agriculture, fishing and crafts sustained a port tied into Black Sea and Mediterranean trade.",
+      "places": [
+        "olbia-pontica"
+      ],
+      "people": [],
+      "polities": [],
+      "sources": [
+        "ieu-olbia",
+        "levantine-olbia"
+      ],
+      "sections": [
+        {
+          "title": "濱海聚落與貿易",
+          "text": "奧爾比亞（Olbia Pontica）坐落於今烏克蘭南部的河口地帶。地理位置便於聯絡內陸生產區與沿岸航路。居民耕種、畜牧、捕魚、加工金屬和陶土，也參與與黑海其他城鎮的交易。遺址出土的陶器及分期提供研究移民活動與經濟聯繫的線索。「西元前六世紀初」是建城約期，時間軸以一段約略區間呈現。",
+          "sources": [
+            "ieu-olbia",
+            "levantine-olbia"
+          ]
+        }
+      ],
+      "related": [],
+      "aliases": [
+        "Pontic Olbia",
+        "Miletus",
+        "Ionian migration",
+        "黑海希臘殖民",
+        "米利都"
+      ],
+      "dateLabel": "約西元前六世紀初",
+      "dateLabelEn": "Early sixth century BCE (approximate)"
+    },
     {
       "id": "parthenon-construction",
       "name": "帕德嫩神廟興建",
@@ -2068,6 +2716,52 @@
       "summaryEn": "On Christmas Day 800, Pope Leo III conferred the imperial title on the Frankish ruler Charlemagne in Rome. The coronation created a new political connection among the imperial title in western Europe, the papacy and the Frankish court."
     },
     {
+      "id": "jelling-rune-stone",
+      "name": "耶靈大符文石立起",
+      "en": "Erection of the large Jelling Stone",
+      "start": 965,
+      "end": 965,
+      "tier": 3,
+      "category": "religion",
+      "summary": "約 965 年，丹麥君主藍牙哈拉爾在耶靈立大符文石，紀念父母，宣示自己對丹麥、挪威和基督教傳播的功績。碑文和石刻圖像保留了當時王權如何公開表述宗教及政治轉變。",
+      "summaryEn": "Around 965, Harald Bluetooth raised the large Jelling Stone to commemorate his parents and proclaim political and religious achievements. The inscription and carvings preserve the way royal power presented conversion and rule.",
+      "places": [
+        "jelling"
+      ],
+      "people": [],
+      "polities": [],
+      "sources": [
+        "nationalmuseum-jelling",
+        "unesco-jelling"
+      ],
+      "sections": [
+        {
+          "title": "用碑文閱讀王權",
+          "text": "大符文石的古北歐符文（runes）紀念戈姆與蒂拉，也聲稱哈拉爾統治丹麥及挪威並使丹麥人改宗。基督像與既有紋飾同時出現，見於墓丘、教堂和其他石碑組成的王室空間。碑文主要傳達君主希望留下的政績，若要理解各地改宗的時程，還須結合不同地區的物質遺存和文獻。",
+          "sources": [
+            "nationalmuseum-jelling",
+            "unesco-jelling"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "kyivan-rus-christianization",
+          "type": "context"
+        }
+      ],
+      "aliases": [
+        "Harald Bluetooth",
+        "Harald Blåtand",
+        "Jelling stones",
+        "Viking Age",
+        "維京時代",
+        "丹麥基督教化"
+      ],
+      "dateLabel": "約 965 年",
+      "dateLabelEn": "Around 965"
+    },
+    {
       "id": "kyivan-rus-christianization",
       "name": "基輔羅斯基督教化",
       "en": "Christianisation of Kyivan Rus’",
@@ -2184,6 +2878,128 @@
       "dateLabelEn": "15 June 1215",
       "summary": "1215 年英格蘭約翰王在蘭尼米德同意大憲章，以處理王權與反對派貴族之間的衝突。文書為王室行使若干權力加上程序限制，多次重頒後成為英格蘭法律史的重要文本。",
       "summaryEn": "King John accepted Magna Carta at Runnymede in 1215 during a conflict with his barons. The charter set procedural limits on some royal powers. Later reissues gave it a lasting place in English legal history."
+    },
+    {
+      "id": "ragusa-quarantine-decree",
+      "name": "拉古薩通過港口檢疫法令",
+      "en": "Ragusa’s maritime quarantine decree",
+      "start": 1377,
+      "end": 1377,
+      "tier": 2,
+      "category": "health",
+      "summary": "1377 年，拉古薩議會規定來自疫區的人員在指定區域停留三十天後才能入城。這項辦法以港口行政管理應對鼠疫威脅，讓防疫措施與維持商業航路同時納入規則。",
+      "summaryEn": "Ragusa’s council required people arriving from plague-affected areas to spend thirty days in designated locations before entering the city. The decree used port administration to manage epidemic risk while maintaining trade routes.",
+      "places": [
+        "dubrovnik"
+      ],
+      "people": [],
+      "polities": [],
+      "sources": [
+        "dubrovnik-plague-research",
+        "eid-dubrovnik-port",
+        "unesco-dubrovnik"
+      ],
+      "sections": [
+        {
+          "title": "港口如何回應鼠疫",
+          "text": "拉古薩（Ragusa，今杜布羅夫尼克）位於亞得里亞海東岸，海路和陸路貿易為城市帶來收入。十四世紀疫病持續威脅居民，當局需要同時處理商旅移動、貨物流通及可能傳入的感染。現存《綠冊》（Liber Viridis）保存大議會在 1377 年 7 月 27 日通過的措施。來自受感染地區的人員入城前，須在指定地點停留三十天，等候觀察有無病徵。",
+          "sources": [
+            "dubrovnik-plague-research",
+            "eid-dubrovnik-port",
+            "unesco-dubrovnik"
+          ]
+        },
+        {
+          "title": "從議會法令到執行制度",
+          "text": "指定停留區域讓觀察可以在城外進行，也讓港口有條件地維持與商旅的聯繫。連絡隔離人員、補給物品和執行違規處分，都成為地方治理的一部分。研究者利用城市檔案追蹤後續規則如何成熟，1390 年設立的常設衛生機構，便顯示臨時應變逐漸形成持續的行政工作。三十天的規定和後來採用的四十天期限屬於不同階段。",
+          "sources": [
+            "dubrovnik-plague-research",
+            "eid-dubrovnik-port"
+          ]
+        },
+        {
+          "title": "法令可以說明什麼",
+          "text": "這份法令是中世紀港口把貨物、人員通行與疾病風險放進同一套公共規則的例子。檔案對制度名稱、地點與處罰方式的記載比醫療理解更具體，因此適合用來研究政策決定和執行。當時對疾病原因的認知及各次疫情結果，需要其他資料補充。《綠冊》正本保存於杜布羅夫尼克，法令所在卷次可以核對。研究者也可以把議會決議和其後衛生機構的登記或處分資料對讀，分辨規則公布及各階段執行的差異。",
+          "sources": [
+            "dubrovnik-plague-research",
+            "eid-dubrovnik-port"
+          ]
+        }
+      ],
+      "related": [],
+      "aliases": [
+        "Ragusa maritime quarantine",
+        "Dubrovnik",
+        "Black Death",
+        "plague",
+        "Liber Viridis",
+        "鼠疫",
+        "黑死病",
+        "檢疫",
+        "隔離",
+        "港口"
+      ],
+      "dateLabel": "1377 年 7 月 27 日",
+      "dateLabelEn": "27 July 1377"
+    },
+    {
+      "id": "kalmar-union",
+      "name": "卡爾馬聯盟成立",
+      "en": "Formation of the Kalmar Union",
+      "start": 1397,
+      "end": 1397,
+      "tier": 2,
+      "category": "treaty",
+      "summary": "丹麥、挪威與瑞典的代表在卡爾馬談成三國共主的安排，埃里克受加冕為共同君主。瑪格麗特一世仍主導政務，各王國的法律與權力結構在同一王冠之下繼續運作。",
+      "summaryEn": "Representatives of Denmark, Norway and Sweden agreed at Kalmar to share a monarch, and Eric of Pomerania was crowned. Margaret I remained politically influential and the kingdoms retained their own institutions.",
+      "places": [
+        "kalmar"
+      ],
+      "people": [
+        "margaret-i"
+      ],
+      "polities": [
+        "kalmar-union"
+      ],
+      "sources": [
+        "historiska-kalmar",
+        "skbl-margareta",
+        "loc-sweden-vasa"
+      ],
+      "sections": [
+        {
+          "title": "三個王國與一位君主",
+          "text": "十四世紀晚期，瑪格麗特（Margaret I）透過攝政和各王國內的政治同盟累積權力。她的兒子奧拉夫去世後，她支持由親族埃里克繼承王冠。1397 年丹麥、挪威和瑞典代表在卡爾馬協商。埃里克（Eric of Pomerania）在場受加冕，形成三國共用王權的安排。瑪格麗特之後仍居於政策形成的核心。",
+          "sources": [
+            "historiska-kalmar",
+            "skbl-margareta"
+          ]
+        },
+        {
+          "title": "共主制度如何運作",
+          "text": "共主的政治安排依靠君主同各地諸侯、貴族和政治組織協商。瑞典部分貴族擔憂城堡與行政職務受到丹麥王室及其支持者控制，君主的軍事和稅收措施也時常招致反對。各王國保留自身法律與機構，讓抵抗者得以援引地方慣例提出不同的統治要求。卡爾馬會議因此是一個制度起點，運作方式須從其後的議政和地方衝突考察。",
+          "sources": [
+            "historiska-kalmar",
+            "skbl-margareta"
+          ]
+        },
+        {
+          "title": "分裂與區域外交",
+          "text": "瑞典在十五世紀數次脫離共同統治，又曾重返聯盟。1523 年古斯塔夫・瓦薩獲選為瑞典國王後，三國共主的安排結束。丹麥與挪威的政治關係繼續發展，使不同北歐王國在聯盟後出現各自的制度路徑。這些分歧解釋了北歐共主在同一憲制安排下何以具有不同的地方政治經驗。例如十五世紀瑞典的恩厄爾布雷克特（Engelbrekt）起事，使各地對稅收及地方管理的爭議直接進入聯盟政治。地方勢力可以據此重新協商對共同君主的支持。",
+          "sources": [
+            "historiska-kalmar",
+            "loc-sweden-vasa"
+          ]
+        }
+      ],
+      "related": [],
+      "aliases": [
+        "Kalmarunionen",
+        "Eric of Pomerania",
+        "Margaret of Denmark",
+        "北歐共主",
+        "卡爾馬聯合"
+      ]
     },
     {
       "id": "brunelleschi-dome",
@@ -2376,6 +3192,52 @@
       "dateLabelEn": "25 September 1555",
       "summary": "神聖羅馬帝國在宗教衝突與軍事對抗後，於奧格斯堡議會承認天主教和信奉《奧格斯堡信綱》的帝國等級可在帝國制度內共存。部分宗教團體及跨教派爭議仍缺乏同樣的保障。",
       "summaryEn": "The imperial diet at Augsburg gave Catholic and Lutheran estates a legal basis for coexistence in the Holy Roman Empire. The agreement left important disputes unresolved and other confessions lacked the same standing."
+    },
+    {
+      "id": "mostar-old-bridge",
+      "name": "莫斯塔爾老橋建成",
+      "en": "Completion of the Old Bridge at Mostar",
+      "start": 1566,
+      "end": 1566,
+      "tier": 3,
+      "category": "art",
+      "summary": "鄂圖曼時期，莫斯塔爾在內雷特瓦河上建成石拱橋聯通河岸。老橋成為城市的交通與建築地標，歷經二十世紀戰爭破壞，並於 2004 年重建。",
+      "summaryEn": "A stone arch bridge crossed the Neretva at Mostar in 1566 under Ottoman rule. It became both a route across the city and an architectural landmark. Destroyed during twentieth-century warfare, it was rebuilt in 2004.",
+      "places": [
+        "mostar"
+      ],
+      "people": [],
+      "polities": [
+        "ottoman-empire"
+      ],
+      "sources": [
+        "unesco-mostar",
+        "unesco-mostar-reconstruction"
+      ],
+      "sections": [
+        {
+          "title": "鄂圖曼城市中的公共工程",
+          "text": "蘇萊曼一世下令建造的石橋由建築師海魯丁（Mimar Hayruddin）設計，連接內雷特瓦河兩岸的街區。老橋的單拱輪廓和兩端防護塔構成莫斯塔爾老城的重要景觀。橋梁在 1993 年遭炮擊毀壞。重建以原有技術與材料為參考，在 2004 年完工，延續城市地標的公共用途。",
+          "sources": [
+            "unesco-mostar",
+            "unesco-mostar-reconstruction"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "dayton-peace-agreement",
+          "type": "context"
+        }
+      ],
+      "aliases": [
+        "Stari Most",
+        "Hayruddin",
+        "Neretva",
+        "Mostar Bridge",
+        "莫斯塔爾石橋",
+        "鄂圖曼建築"
+      ]
     },
     {
       "id": "union-of-lublin",
@@ -2994,6 +3856,68 @@
       "summaryEn": "Gregor Mendel presented years of observations on pea hybridisation in Brno in 1865, publishing the results the following year. He quantified the occurrence of traits across generations, laying part of the groundwork for genetics."
     },
     {
+      "id": "finland-universal-suffrage",
+      "name": "芬蘭議會改革確立普遍參政權",
+      "en": "Finland adopts universal parliamentary suffrage",
+      "start": 1906,
+      "end": 1907,
+      "tier": 2,
+      "category": "constitutional",
+      "summary": "1906 年，仍是俄羅斯帝國大公國的芬蘭改革議會制度，讓成年男女取得平等的國會投票權及候選資格。1907 年舉行第一次新制選舉，十九名女性當選。",
+      "summaryEn": "Finland, then a grand duchy of the Russian Empire, reformed its parliament in 1906 and granted adult women and men equal rights to vote and stand. Nineteen women were elected at the first election under the new rules in 1907.",
+      "places": [
+        "helsinki"
+      ],
+      "people": [
+        "miina-sillanpaa"
+      ],
+      "polities": [],
+      "sources": [
+        "finland-suffrage",
+        "finland-miina"
+      ],
+      "sections": [
+        {
+          "title": "舊有代表制度的侷限",
+          "text": "芬蘭在俄羅斯帝國內維持大公國的制度。舊議會按貴族、教士、市民和農民等級組成，許多成年居民少有以議會代表表達看法的管道。十九世紀末各類人民組織的活動愈趨頻繁，女性及勞工參政成為公開議題。1905 年政治危機和總罷工使代議改革加速，女性團體也要求投票及候選資格等同時納入。",
+          "sources": [
+            "finland-suffrage",
+            "finland-miina"
+          ]
+        },
+        {
+          "title": "從選民資格到議席",
+          "text": "改革於 1906 年設立一院制議會，以普遍和平等選舉取代依身分分列的代表制度，讓符合年齡與法律條件的女性及男性都可投票和參選。1907 年第一次國會選舉選出十九名女性。曾協助組織家務勞動者的米娜・西蘭派（Miina Sillanpää）即在其中，後續也進入政府。從爭取參政到當選，是法律開放、候選人組織與選舉實作相連的過程。",
+          "sources": [
+            "finland-suffrage",
+            "finland-miina"
+          ]
+        },
+        {
+          "title": "比較不同參政制度",
+          "text": "各地改革允許女性投票的時點，可能與開放參選、排除財產門檻、地方和全國選舉範圍的時點不一。芬蘭的例子把國會投票與參選一併納入這輪制度變革。1906 年的法制和 1907 年的選舉應分別考察，前者記錄制度改變，後者顯示在新規則下實際取得議席的群體。西蘭派在家務勞工組織的經驗，也提供從工作身分轉向國會代表的具體個案。她當選後持續從事社會政策工作，之後還在政府中任職。",
+          "sources": [
+            "finland-suffrage",
+            "finland-miina"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "declaration-of-rights",
+          "type": "context"
+        }
+      ],
+      "aliases": [
+        "Eduskunta",
+        "Finland women’s suffrage",
+        "Finnish parliamentary reform",
+        "女性參政權",
+        "婦女投票權",
+        "芬蘭國會"
+      ]
+    },
+    {
       "id": "sarajevo-assassination",
       "name": "塞拉耶佛刺殺與七月危機",
       "en": "Sarajevo assassination and the July Crisis",
@@ -3297,6 +4221,72 @@
       "summaryEn": "East Germany sealed routes into West Berlin in August 1961 and erected fences and barriers. The increasingly fortified border reshaped work, family contacts and movement across the city."
     },
     {
+      "id": "gdansk-solidarity-agreement",
+      "name": "格但斯克罷工與團結工聯成立",
+      "en": "Gdańsk strike and the formation of Solidarity",
+      "start": 1980,
+      "end": 1980,
+      "tier": 2,
+      "category": "society",
+      "summary": "1980 年夏天，格但斯克造船廠罷工擴大為跨企業行動。罷工委員會提出獨立工會等二十一項訴求，政府代表於八月底簽署協議。九月，各地工會代表決定籌組全國性的團結工聯。",
+      "summaryEn": "In summer 1980 a shipyard strike in Gdańsk spread across workplaces. A strike committee presented twenty-one demands, including independent trade unions. An agreement in August cleared the way for the decision in September to form a single national union, Solidarity.",
+      "places": [
+        "gdansk"
+      ],
+      "people": [
+        "anna-walentynowicz"
+      ],
+      "polities": [],
+      "sources": [
+        "unesco-solidarity-demands",
+        "ecs-solidarity-1980",
+        "dzieje-walentynowicz"
+      ],
+      "sections": [
+        {
+          "title": "地方勞工與跨企業聲援",
+          "text": "格但斯克造船廠已有工人組織的活動。1980 年 8 月，起重機操作員安娜・瓦倫蒂諾維奇（Anna Walentynowicz）遭廠方解僱，工人提出恢復其職務等要求。其他企業加入後，談判範圍由一廠的工作待遇擴展到多處工作場所的共同權利。多企業罷工委員會（Inter-Enterprise Strike Committee）使各處代表能共同協商並維持跨企業聲援。",
+          "sources": [
+            "ecs-solidarity-1980",
+            "dzieje-walentynowicz"
+          ]
+        },
+        {
+          "title": "二十一項訴求與簽約",
+          "text": "訴求既關乎工會能否獨立於當局、罷工權與資訊自由，也涉及工資、供應和照顧兒童等生活條件。罷工者公開展示訴求，讓協商內容可被在地工人與其他支持者核對。政府代表於 8 月 31 日同委員會在造船廠簽署格但斯克協議。9 月 17 日各地代表進一步決定建立單一全國工會「團結工聯」（Solidarność），使地方罷工後的組織得到較廣的協作形式。",
+          "sources": [
+            "unesco-solidarity-demands",
+            "ecs-solidarity-1980"
+          ]
+        },
+        {
+          "title": "如何閱讀訴求與結果",
+          "text": "公開文書保留工人對制度問題的具體主張，博物館和檔案中的影像及訪談則呈現各方如何在廠區內外形成代表、傳遞消息及交涉。獨立工會的制度性成果具有長期影響。考察其後的波蘭政治變化，仍需要追蹤當局與工會在各個階段作出的不同決定。二十一項訴求從保護工人家戶到要求公開資訊都有所涉及，也顯示工會成員在工資議題以外，如何把勞動條件同公共生活中的權利連結起來。",
+          "sources": [
+            "unesco-solidarity-demands",
+            "ecs-solidarity-1980"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "berlin-wall-fall",
+          "type": "context"
+        }
+      ],
+      "aliases": [
+        "Solidarność",
+        "Solidarity",
+        "Gdansk Agreement",
+        "21 demands",
+        "二十一項要求",
+        "團結工會",
+        "團結工聯"
+      ],
+      "dateLabel": "1980 年 8–9 月",
+      "dateLabelEn": "August–September 1980"
+    },
+    {
       "id": "berlin-wall-fall",
       "name": "柏林圍牆開放",
       "en": "Fall of the Berlin Wall",
@@ -3590,6 +4580,71 @@
       "summaryEn": "The Treaty on European Union was signed in 1992 and entered into force in 1993. It established the European Union, advanced economic and monetary union and introduced EU citizenship and new forms of policy cooperation."
     },
     {
+      "id": "dayton-peace-agreement",
+      "name": "代頓和平協議",
+      "en": "Dayton Peace Agreement",
+      "start": 1995,
+      "end": 1995,
+      "tier": 2,
+      "category": "treaty",
+      "summary": "波士尼亞戰爭的和平架構於 1995 年 11 月在美國代頓談定，12 月在巴黎簽署。協議包含停戰後的軍事安排、波士尼亞與赫塞哥維納的憲法，以及難民和流離失所者返鄉的規定。",
+      "summaryEn": "The framework to end the war in Bosnia and Herzegovina was initialled at Dayton in November 1995 and signed at Paris in December. It covers military implementation, a constitution and provisions for displaced persons and refugees to return.",
+      "places": [
+        "sarajevo",
+        "paris",
+        "mostar"
+      ],
+      "people": [],
+      "polities": [],
+      "sources": [
+        "osce-dayton",
+        "osce-dayton-annex",
+        "pace-dayton"
+      ],
+      "sections": [
+        {
+          "title": "從戰時停火到正式簽署",
+          "text": "1995 年秋季，各方首先談定停火安排和部分政治原則。波士尼亞與赫塞哥維納、克羅埃西亞及南斯拉夫聯邦共和國的代表，在國際斡旋下於美國俄亥俄州代頓附近繼續協商。各方於 11 月 21 日草簽總協議，12 月 14 日在巴黎正式簽署。地圖標記包含正式簽署地與受戰後安排影響的波士尼亞城市，代頓談判地在本圖涵蓋區之外。",
+          "sources": [
+            "osce-dayton",
+            "osce-dayton-annex"
+          ]
+        },
+        {
+          "title": "領土、國家與憲法",
+          "text": "協議各附件處理軍事執行、兩實體間界線、選舉及國家憲制。憲法附件確認波士尼亞與赫塞哥維納在國際法上的國家延續，並規定國內由波士尼亞與赫塞哥維納聯邦（Federation of Bosnia and Herzegovina）及塞族共和國（Republika Srpska）兩個政治實體組成。這些政治實體擁有各自機構，國家層級則有分配給共同機構的權限。",
+          "sources": [
+            "osce-dayton-annex",
+            "pace-dayton"
+          ]
+        },
+        {
+          "title": "和平協議的落實",
+          "text": "協議納入流離失所者與難民返鄉、人權、民事執行及國際監督。這些機制處理停戰之後仍需解決的安全、財產與政治代表問題。閱讀協議時，可分別追蹤國家疆界的延續、國內行政權限的調整及居民如何恢復遷徙權利，以免把三類不同效果合併成單一地圖界線。舉例而言，附件七以難民及流離失所者為對象，承認返回原有家園及取回財產或尋求補償的權利。這類規定影響家庭能否實際返鄉，其作用超出行政區界線的畫法。",
+          "sources": [
+            "osce-dayton-annex",
+            "pace-dayton"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "mostar-old-bridge",
+          "type": "context"
+        }
+      ],
+      "aliases": [
+        "Dayton Accords",
+        "Dayton–Paris Agreement",
+        "Bosnian War",
+        "波士尼亞戰爭",
+        "岱頓協議",
+        "達頓協議"
+      ],
+      "dateLabel": "1995 年 11 月 21 日草簽，12 月 14 日正式簽署",
+      "dateLabelEn": "Initialled 21 November 1995; signed 14 December 1995"
+    },
+    {
       "id": "eu-enlargement-2004",
       "name": "歐洲聯盟擴大至二十五國",
       "en": "European Union enlargement of 2004",
@@ -3639,6 +4694,100 @@
       "dateLabelEn": "1 May 2004",
       "summary": "2004 年 5 月 1 日，捷克、愛沙尼亞、賽普勒斯、拉脫維亞、立陶宛、匈牙利、馬爾他、波蘭、斯洛維尼亞及斯洛伐克加入歐盟，會員國總數由十五增加到二十五。",
       "summaryEn": "On 1 May 2004, Cyprus, Czechia, Estonia, Hungary, Latvia, Lithuania, Malta, Poland, Slovakia and Slovenia joined the European Union. Membership grew from fifteen countries to twenty-five."
+    },
+    {
+      "id": "croatia-joins-eu",
+      "name": "克羅埃西亞加入歐洲聯盟",
+      "en": "Croatia joins the European Union",
+      "start": 2013,
+      "end": 2013,
+      "tier": 3,
+      "category": "integration",
+      "summary": "克羅埃西亞經入盟談判與各國批准後，於 2013 年 7 月 1 日成為當時歐盟第 28 個成員國。這使歐盟條約和共同規範進一步延伸到亞得里亞海東岸。",
+      "summaryEn": "After accession negotiations and ratification by the parties, Croatia became the European Union’s twenty-eighth member on 1 July 2013, extending the reach of EU treaties and common rules along the eastern Adriatic.",
+      "places": [
+        "zagreb"
+      ],
+      "people": [],
+      "polities": [],
+      "sources": [
+        "ec-croatia-accession",
+        "croatia-accession-mfa",
+        "ec-zagreb-accession"
+      ],
+      "sections": [
+        {
+          "title": "從申請到會員生效",
+          "text": "克羅埃西亞於 2003 年提出申請，2005 年展開正式談判。談判按歐盟法規與公共政策的不同領域審查，2011 年完成談判並簽署入盟條約。克羅埃西亞與當時歐盟成員完成批准程序後，條約於 2013 年 7 月 1 日生效，札格瑞布舉行入盟活動。這項生效日期指歐盟會員身分，其他區域制度各有加入程序和時程。",
+          "sources": [
+            "ec-croatia-accession",
+            "croatia-accession-mfa",
+            "ec-zagreb-accession"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "eu-enlargement-2004",
+          "type": "context"
+        }
+      ],
+      "aliases": [
+        "Croatia EU membership",
+        "Hrvatska",
+        "EU28",
+        "歐盟東擴",
+        "克羅地亞加入歐盟"
+      ],
+      "dateLabel": "2013 年 7 月 1 日",
+      "dateLabelEn": "1 July 2013"
+    },
+    {
+      "id": "bulgaria-romania-schengen-land",
+      "name": "保加利亞與羅馬尼亞申根陸地邊境取消例行查驗",
+      "en": "Schengen land-border checks lifted for Bulgaria and Romania",
+      "start": 2024,
+      "end": 2025,
+      "tier": 3,
+      "category": "integration",
+      "summary": "保加利亞與羅馬尼亞於 2024 年 3 月先取消申根區內部空中與海上邊境的人員查驗。歐盟理事會同年 12 月再作決定，自 2025 年起撤除兩國申根區內部陸地邊境的例行人員查驗。",
+      "summaryEn": "Air and sea checks at internal Schengen borders were lifted in March 2024 for Bulgaria and Romania. A subsequent Council decision ended checks on persons at their internal land borders from 1 January 2025.",
+      "places": [
+        "giurgiu-ruse"
+      ],
+      "people": [],
+      "polities": [],
+      "sources": [
+        "council-schengen-romania-bulgaria",
+        "romania-border-schengen"
+      ],
+      "sections": [
+        {
+          "title": "空海與陸地分階段調整",
+          "text": "歐盟理事會先決議從 2024 年 3 月 31 日起取消兩國內部空海邊境對人員的身分查驗，陸地邊境程序當時仍繼續。2024 年底的新決議於 2025 年 1 月 1 日生效，將撤除例行人員查驗的範圍擴至內部陸地邊境。各國仍可依法進行抽查等警務工作。羅馬尼亞與保加利亞隔多瑙河相望的久爾久與魯塞，是地圖用於定位的跨境區域。",
+          "sources": [
+            "council-schengen-romania-bulgaria",
+            "romania-border-schengen"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "croatia-joins-eu",
+          "type": "context"
+        }
+      ],
+      "aliases": [
+        "Schengen acquis",
+        "Romania",
+        "Bulgaria",
+        "Giurgiu–Ruse",
+        "申根區",
+        "保加利亞加入申根",
+        "羅馬尼亞加入申根"
+      ],
+      "dateLabel": "2024 年 3 月 31 日至 2025 年 1 月 1 日",
+      "dateLabelEn": "31 March 2024 to 1 January 2025"
     }
   ]
 }

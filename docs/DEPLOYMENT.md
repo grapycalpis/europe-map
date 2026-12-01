@@ -24,13 +24,16 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory "$preview_dir"
 
 ```sh
 node scripts/europe/smoke.mjs http://127.0.0.1:4173/europe-map/
+node scripts/europe/browser-check.mjs http://127.0.0.1:4173/europe-map/
 ```
+
+瀏覽器測試需要 Playwright 1.62.1 與 Chromium。若採用已安裝的工具，可用 `PLAYWRIGHT_MODULE` 及 `CHROMIUM_EXECUTABLE` 指定模組及瀏覽器路徑。
 
 也可選用 `docker compose up --build`，再開啟 `http://127.0.0.1:8008/`。
 
 ## GitHub Actions
 
-`Deploy GitHub Pages` 會在推送到 `main`、向 `main` 發出 Pull Request 或手動執行時，建置資料、靜態網頁與搜尋索引，再執行回歸測試和專案子路徑的 HTTP 驗證。檢查通過後，只有指定 fork 的 `main` 能上傳並發布 `_site/`。部署工作確認 GitHub 設定的站址與正式站吻合，接著透過 HTTPS 測試已發布的資源，核對 `version.json` 裡的提交 SHA。同一分支每次只執行一個發布流程，GitHub 可能以新的執行取代等待中的執行。
+`Deploy GitHub Pages` 會在推送到 `main`、向 `main` 發出 Pull Request 或手動執行時，建置資料、靜態網頁與搜尋索引，再執行回歸測試、專案子路徑的 HTTP 驗證及 Chromium 的桌面和觸控流程。檢查通過後，只有指定 fork 的 `main` 能上傳並發布 `_site/`。部署工作確認 GitHub 設定的站址與正式站吻合，接著透過 HTTPS 測試已發布的資源，核對 `version.json` 裡的提交 SHA。同一分支每次只執行一個發布流程，GitHub 可能以新的執行取代等待中的執行。
 
 建置工作的 GitHub Token 具備 `contents: read`。部署工作另具備 `pages: write` 和 `id-token: write`。標準部署使用 GitHub 自動簽發的 Token 與 OIDC。Legacy Atlas Integrity CI 保留了上游的資料與功能回歸測試，可以手動執行。
 

@@ -11,7 +11,7 @@ const repository = fileURLToPath(new URL('../../', import.meta.url));
 const project = 'https://github.com/grapycalpis/europe-map';
 const upstream = 'https://github.com/DeanChensj/jiangshan-map';
 const canonical = 'https://grapycalpis.github.io/europe-map/';
-const version = '0.1.0';
+const version = '0.2.0';
 const historyDir = join(repository, 'data/europe');
 const geoDir = join(historyDir, 'geo');
 const output = join(repository, '_site');
@@ -118,7 +118,7 @@ function eventPage(event) {
 }
 
 function sourcesPage() {
-  const tiers = [1, 2, 3].map(tier => events.filter(event => event.tier === tier).length);
+  const tiers = tierCounts();
   const entries = sources.map(source => {
     const license = source.licenseUrl ? anchor(source.licenseUrl, source.license) : escape(source.license);
     const claims = source.supportedClaims ?? source.claims;
@@ -132,11 +132,15 @@ function sourcesPage() {
       <p>歐洲時序是基於 DeanChensj 的 Jiangshan Atlas 開發的衍生專案。歐洲版於 2026 年 12 月修改投影設定、鏡頭互動、介面及靜態網站建置，並建立歐洲地理與歷史資料。</p>
       <p>原版程式著作權 © 2026 DeanChensj。本專案的程式與原創歷史文字依 ${anchor('../LICENSE', 'GPL-3.0')} 發布。底圖與歷史幾何各自沿用下列授權。</p>
       <h2>內容涵蓋</h2>
-      <p>${events.length} 個已查閱來源的事件（重大 ${tiers[0]}、重要 ${tiers[1]}、時間軸補充 ${tiers[2]}），${history.people.length} 位人物、${history.places.length} 處地點，以及 ${snapshots.length} 個歷史疆域快照。介面年表從西元前 800 年延伸至 2026 年，涵蓋密度依時期而異。介面支援繁體中文與英文，完整文章主要使用繁體中文。</p>
+      <p>${events.length} 個已查閱來源的事件（重大 ${tiers[1]}、重要 ${tiers[2]}、時間軸補充 ${tiers[3]}），${history.people.length} 位人物、${history.places.length} 處地點，以及 ${snapshots.length} 個歷史疆域快照。介面年表從西元前 800 年延伸至 2026 年，涵蓋密度依時期而異。介面支援繁體中文與英文，完整文章主要使用繁體中文。</p>
       <p>歷史多邊形只套用於列出的資料年份。來源是小比例尺研究重建，範圍只含選定的政權。現代國界為參考層，圖層中含爭議線段。山區資料是山脈範圍示意，以同一套現代海岸線輔助定位。</p>
       <ul>${snapshots.map(snapshot => `<li>${anchor('../?year=' + snapshot.year, formatYear(snapshot.year))} · ${escape(snapshot.coverageZh)}</li>`).join('')}</ul>
       <p>${anchor(project + '/blob/main/docs/DATA_SOURCES.md', '地理資料處理與史料選擇紀錄')} · ${anchor('../version.json', '部署版本資訊')}</p>
       <h2>完整來源清單</h2><ul class="topic-list">${entries}</ul>`});
+}
+
+function tierCounts() {
+  return Object.fromEntries([1, 2, 3].map(tier => [tier, events.filter(event => event.tier === tier).length]));
 }
 
 function metadata() {
@@ -148,48 +152,69 @@ function metadata() {
   assert(/^(?:[a-f0-9]{40}|unknown)$/.test(commit), 'Unexpected Git commit value');
   const date = process.env.SOURCE_DATE_EPOCH ? new Date(Number(process.env.SOURCE_DATE_EPOCH) * 1000) : new Date();
   return {version, commit, builtAt: date.toISOString(), dataUpdated: '2026-12-01', source: project, upstream,
-    coverage: {events: events.length, people: history.people.length, places: history.places.length, snapshots: snapshots.map(entry => entry.year)}};
+    coverage: {events: events.length, tiers: tierCounts(), people: history.people.length, places: history.places.length,
+      polities: history.polities.length, eventRange: [events[0].start, Math.max(...events.map(event => event.end))],
+      snapshots: snapshots.map(entry => entry.year)}};
 }
 
+const versionInfo = metadata();
+const revision = versionInfo.commit === 'unknown' ? versionInfo.builtAt.replace(/\D/g, '') : versionInfo.commit.slice(0, 12);
+const stampHTML = html => html.replace(/(\b(?:href|src)="(?:\.\.?\/)+[^"?]+\.(?:css|js|svg))"/g,
+  `$1?v=${revision}"`);
+const stampImports = code => code.replace(/(\bfrom\s+['"]\.\/[a-z-]+\.js)(['"])/g, `$1?v=${revision}$2`);
 const stage = mkdtempSync(join(repository, '_site-build-'));
 const target = (name) => {
   const path = join(stage, name);
   mkdirSync(dirname(path), {recursive: true});
   return path;
 };
-const write = (name, contents) => writeFileSync(target(name), contents);
+const write = (name, contents) => writeFileSync(target(name), name.endsWith('.html') ? stampHTML(contents) : contents);
 const copy = (name, from) => copyFileSync(from, target(name));
 const writeJSON = (name, value) => write(name, JSON.stringify(value) + '\n');
 try {
   const siteDir = join(repository, 'site');
-  for (const file of readdirSync(siteDir)) copy(file, join(siteDir, file));
+  for (const file of readdirSync(siteDir)) {
+    const path = join(siteDir, file);
+    if (file.endsWith('.html')) write(file, readFileSync(path, 'utf8'));
+    else if (file.endsWith('.js')) write(file, stampImports(readFileSync(path, 'utf8')));
+    else copy(file, path);
+  }
   copy('LICENSE', join(repository, 'LICENSE'));
   write('.nojekyll', '');
-  writeJSON('version.json', metadata());
-  writeJSON('data/history.json', history);
+  writeJSON('version.json', versionInfo);
+  writeJSON('data/history.json', {...history, events: history.events.map(({sections, ...summary}) => summary)});
   writeJSON('data/search.json', makeSearchIndex(history));
   const geographicFiles = ['sources.json', 'snapshots/index.json', ...Object.keys(baseLayers).map(file => file + '.geojson'),
     ...snapshots.map(({path}) => 'snapshots/' + path)];
   for (const file of geographicFiles) copy('data/geo/' + file, join(geoDir, file));
-  for (const event of events) write(`topics/events/${event.id}/index.html`, eventPage(event));
+  for (const event of events) {
+    write(`topics/events/${event.id}/index.html`, eventPage(event));
+    writeJSON(`data/articles/${event.id}.json`, {id: event.id, sections: event.sections});
+  }
   write('topics/index.html', page({
     title: '歷史專題', root: '../', path: 'topics/', description: '依年代閱讀歐洲歷史事件文章與逐節文獻。',
     body: `<h1>歷史專題</h1><ul class="topic-list">${events.map(event =>
       `<li><strong>${anchor(`events/${event.id}/`, event.name)}</strong><span>${escape(formatSpan(event.start, event.end))}</span><p>${escape(event.summary)}</p></li>`).join('')}</ul>`,
   }));
   write('sources/index.html', sourcesPage());
+  write('topics/quiz/index.html', page({
+    title: '歷史地理測驗', root: '../../', path: 'topics/quiz/', description: '從史料中的事件辨認相關地點。',
+    body: `<h1 id="quiz-title">歷史地理測驗</h1><p id="quiz-description">從史料中的事件辨認相關地點。</p>
+      <section id="quiz"><noscript><p>互動測驗需要 JavaScript。</p></noscript></section>
+      <script type="module" src="../../quiz.js"></script>`,
+  }));
   write('404.html', page({
     title: '找不到頁面', root: '/europe-map/', path: '404.html', description: '返回歐洲時序互動地圖。',
     publish: false, body: '<h1>找不到頁面</h1><p>請從互動地圖或歷史專題繼續探索。</p>',
   }));
-  const paths = ['', 'topics/', 'sources/', ...events.map(({id}) => `topics/events/${id}/`)];
+  const paths = ['', 'topics/', 'topics/quiz/', 'sources/', ...events.map(({id}) => `topics/events/${id}/`)];
   write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     paths.map(path => `  <url><loc>${canonical}${path}</loc></url>`).join('\n') + '\n</urlset>\n');
   write('robots.txt', `User-agent: *\nAllow: /europe-map/\nSitemap: ${canonical}sitemap.xml\n`);
-  write('llms.txt', `# Chronicles of Europe · 歐洲時序\n\n> An interactive European history atlas with Traditional Chinese articles and original source references.\n\n- [Map](${canonical})\n- [Articles](${canonical}topics/)\n- [Sources and licences](${canonical}sources/)\n`);
+  write('llms.txt', `# Chronicles of Europe · 歐洲時序\n\n> An interactive European history atlas with Traditional Chinese articles and original source references.\n\n- [Map](${canonical})\n- [Articles](${canonical}topics/)\n- [Historical geography quiz](${canonical}topics/quiz/)\n- [Sources and licences](${canonical}sources/)\n`);
   const filePaths = readdirSync(stage, {recursive: true}).filter(file => statSync(join(stage, file)).isFile());
   const total = filePaths.reduce((sum, file) => sum + statSync(join(stage, file)).size, 0);
-  const core = filePaths.filter(file => file.startsWith('data/') && !file.startsWith('data/geo/snapshots/') ||
+  const core = filePaths.filter(file => (file.startsWith('data/') && !file.startsWith('data/geo/snapshots/') && !file.startsWith('data/articles/')) ||
     ['data/geo/snapshots/index.json', 'data/geo/snapshots/1648.geojson', 'index.html', 'version.json'].includes(file) ||
     file.endsWith('.js') || file.endsWith('.css'));
   const initialGzip = core.reduce((sum, file) => sum + gzipSync(readFileSync(join(stage, file))).length, 0);

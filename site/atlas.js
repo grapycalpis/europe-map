@@ -2,7 +2,7 @@ import {MapView} from './map-view.js';
 import {roles, strings} from './labels.js';
 import {
   categories, entityKinds, entityName, formatSpan, formatYear, fromIndex, inYear, makeLink, MAX_YEAR,
-  MIN_YEAR, readLink, relationshipLabels, searchIndex, START_YEAR, supportedYear, toIndex,
+  MIN_YEAR, readLink, relationshipLabels, releaseUrl, searchIndex, START_YEAR, supportedYear, toIndex,
 } from './model.js';
 
 const get = id => document.getElementById(id);
@@ -12,9 +12,9 @@ const fullRange = [0, toIndex(MAX_YEAR)];
 const resourceCache = new Map();
 
 function json(url) {
-  const key = String(url);
+  const key = releaseUrl(url).href;
   if (resourceCache.has(key)) return resourceCache.get(key);
-  const response = fetch(url).then(result => {
+  const response = fetch(key).then(result => {
     if (!result.ok) throw new Error(`${result.status} ${url}`);
     return result.json();
   }).catch(error => {
@@ -124,8 +124,9 @@ class EuropeAtlas {
     search.placeholder = this.t('searchPlaceholder');
     search.setAttribute('aria-label', this.t('search'));
     get('year-input').title = this.t('yearPrompt');
-    if (this.lang === 'en') document.querySelector('[data-home-link]').href = './?lang=en';
-    else document.querySelector('[data-home-link]').href = './';
+    const homeLink = this.lang === 'en' ? './?lang=en' : './';
+    for (const home of document.querySelectorAll('.brand, [data-home-link]')) home.href = homeLink;
+    get('quiz-link').href = './topics/quiz/' + (this.lang === 'en' ? '?lang=en' : '');
     const period = get('period');
     const previous = period.value;
     period.replaceChildren(new Option(this.t('allYears'), ''), ...this.data.periods.map(record =>
@@ -291,7 +292,7 @@ class EuropeAtlas {
     legend.replaceChildren();
     get('legend-count').textContent = this.current?.features.length || '';
     get('export').hidden = !metadata;
-    if (metadata) get('export').href = new URL(`snapshots/${metadata.path}`, geoRoot).href;
+    if (metadata) get('export').href = releaseUrl(new URL(`snapshots/${metadata.path}`, geoRoot)).href;
     const compareEntry = this.snapshots.get(compare);
     const compared = compare === year ? null : this.comparison;
     this.map.drawTerritories(this.current, compared, this.lang, selection, role => this.role(role));
@@ -300,7 +301,7 @@ class EuropeAtlas {
       coverage.textContent = `${this.t('approximate')} · ${description}`;
       const source = this.sources.get(metadata.sourceId);
       if (source) {
-        coverage.append(document.createTextNode(' · '));
+        coverage.append(document.createTextNode(' '));
         link(source.id === 'cliopatria' ? 'Cliopatria' : source.organization, './sources/#' + source.id, coverage);
       }
     } else {
@@ -389,33 +390,7 @@ class EuropeAtlas {
         this.lang === 'en' && (profile ?? record).summaryEn ? 'en' : 'zh-TW'), 'text-link');
     }
     const sourceIds = Array.from(new Set([...(record.sources ?? [record.sourceId]), ...(profile?.sources ?? [])].filter(Boolean)));
-    if (kind === 'event' && record.sections?.length) {
-      if (this.lang === 'en' && !record.sections.every(section => section.textEn)) {
-        element('p', this.t('primaryContent'), target, 'empty');
-      }
-      const toc = element('section', null, target, 'detail-content-section');
-      element('h3', this.t('contents'), toc);
-      const list = element('ol', null, toc);
-      record.sections.forEach((section, i) => {
-        const title = this.lang === 'en' ? section.titleEn || section.title : section.title;
-        const text = this.lang === 'en' ? section.textEn || section.text : section.text;
-        const id = `detail-section-${i + 1}`;
-        const item = element('li', null, list);
-        button(title, item, () => get(id).scrollIntoView({block: 'nearest'}), 'text-link');
-        const part = element('section', null, target, 'detail-content-section');
-        part.id = id;
-        if (this.lang === 'en' && !section.textEn) part.lang = 'zh-Hant';
-        element('h3', title, part);
-        for (const paragraph of text.split(/\n+/).filter(Boolean)) element('p', paragraph, part);
-        for (const source of section.sources ?? []) {
-          const match = this.sources.get(source);
-          if (!match) continue;
-          const cite = link(`[${sourceIds.indexOf(source) + 1}]`, match.url, part);
-          cite.className = 'source-number';
-          cite.title = match.title;
-        }
-      });
-    }
+    if (kind === 'event') this.renderArticle(record, element('div', null, target));
     if (kind === 'place' && record.names?.length) {
       const section = element('section', null, target, 'detail-content-section');
       element('h3', this.t('endonym'), section);
@@ -437,6 +412,55 @@ class EuropeAtlas {
     this.relatedList(this.t('aboutEntity'), related, target);
     this.relatedList(this.t('related'), (record.related ?? []).map(entry => ({...entry, kind: 'event'})), target);
     this.sourceList(sourceIds, target);
+  }
+
+
+  async renderArticle(event, target) {
+    target.replaceChildren();
+    const notice = element('p', this.t('articleLoading'), target, 'detail-content-section empty');
+    notice.setAttribute('role', 'status');
+    try {
+      const {sections} = await this.article(event.id);
+      if (!target.isConnected) return;
+      target.replaceChildren();
+      if (this.lang === 'en' && !sections.every(section => section.textEn)) {
+        element('p', this.t('primaryContent'), target, 'detail-content-section empty');
+      }
+      const toc = element('section', null, target, 'detail-content-section');
+      element('h3', this.t('contents'), toc);
+      const list = element('ol', null, toc);
+      sections.forEach((section, index) => {
+        const title = this.lang === 'en' ? section.titleEn || section.title : section.title;
+        const text = this.lang === 'en' ? section.textEn || section.text : section.text;
+        const id = `detail-section-${index + 1}`;
+        const item = element('li', null, list);
+        button(title, item, () => {
+          const sectionHeading = get(id).querySelector('h3');
+          sectionHeading.scrollIntoView({block: 'nearest'});
+          sectionHeading.focus({preventScroll: true});
+        }, 'text-link');
+        const part = element('section', null, target, 'detail-content-section');
+        part.id = id;
+        if (this.lang === 'en' && !section.textEn) part.lang = 'zh-Hant';
+        element('h3', title, part).tabIndex = -1;
+        for (const paragraph of text.split(/\n+/).filter(Boolean)) element('p', paragraph, part);
+        for (const source of section.sources) {
+          const match = this.sources.get(source);
+          const cite = link(`[${event.sources.indexOf(source) + 1}]`, match.url, part);
+          cite.className = 'source-number';
+          cite.title = match.title;
+        }
+      });
+    } catch {
+      if (!target.isConnected) return;
+      notice.textContent = this.t('articleError');
+      button(this.t('tryAgain'), target, () => this.renderArticle(event, target), 'text-link');
+    }
+  }
+
+  article(id) {
+    if (!this.entities.event.has(id)) return Promise.resolve(null);
+    return json(new URL(`data/articles/${id}.json`, base));
   }
 
   relatedList(title, relations, parent) {
@@ -729,7 +753,7 @@ class EuropeAtlas {
   exposeAPI() {
     const snapshot = year => {
       const entry = this.snapshots.get(year);
-      return entry ? json(new URL(`snapshots/${entry.path}`, geoRoot)) : Promise.resolve(null);
+      return entry ? json(new URL(`snapshots/${entry.path}`, geoRoot)).then(value => structuredClone(value)) : Promise.resolve(null);
     };
     window.atlasAPI = Object.freeze({
       getYear: () => this.state.year,
@@ -744,6 +768,7 @@ class EuropeAtlas {
       })),
       eventsAt: year => supportedYear(year) ? structuredClone(this.data.events.filter(event => inYear(event, year))) : [],
       snapshot,
+      article: id => this.article(id).then(value => structuredClone(value)),
       snapshots: () => structuredClone([...this.snapshots.values()]),
     });
   }

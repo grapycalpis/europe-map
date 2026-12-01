@@ -107,3 +107,10 @@ export function makeLink(state) {
   if (state.compare != null) params.set('compare', state.compare);
   return '?' + params.toString();
 }
+
+export function releaseUrl(value) {
+  const url = new URL(value);
+  const revision = new URL(import.meta.url).searchParams.get('v');
+  if (revision) url.searchParams.set('v', revision);
+  return url;
+}

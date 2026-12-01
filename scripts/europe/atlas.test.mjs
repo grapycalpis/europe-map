@@ -94,7 +94,11 @@ test('the generated release has only whitelisted modules and deployable relative
   assert(files.includes('.nojekyll'));
   for (const name of files) assert(!/^(js|scripts|workers|assets|\.git)\//.test(name), name);
   const home = readFileSync(new URL('index.html', output), 'utf8');
-  assert.match(home, /src="\.\/atlas\.js"/);
+  assert.match(home, /src="\.\/atlas\.js\?v=[0-9a-f]+"/);
+  const revision = /atlas\.js\?v=([0-9a-f]+)/.exec(home)[1];
+  const application = readFileSync(new URL('atlas.js', output), 'utf8');
+  assert(application.includes(`'./map-view.js?v=${revision}'`));
+  assert(application.includes(`'./model.js?v=${revision}'`));
   assert.doesNotMatch(home, /deanchen\.me|china_geo_data|\/jiangshan-map\/\?/);
   const article = readFileSync(new URL('topics/events/peace-of-westphalia/index.html', output), 'utf8');
   assert.match(article, /\.\.\/\.\.\/\.\.\/\?year=1648&amp;event=peace-of-westphalia/);

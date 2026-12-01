@@ -14,9 +14,13 @@ node --test scripts/europe/*.test.mjs
 python3 -m http.server 8000 --directory _site
 ```
 
-開啟 [localhost:8000](http://localhost:8000/)。輸入年份時，負數代表西元前。點選地圖標記、疆域或搜尋結果可閱讀原文、查閱來源及分享選取年月。疆域圖例提供其政治關係與來源，圖層可切換當代國界、比較快照以及下載 GeoJSON。
+開啟 [localhost:8000](http://localhost:8000/)。輸入年份時，負數代表西元前。點選地圖標記、疆域或搜尋結果可閱讀原文、查閱來源及分享選取年月。疆域圖例提供其政治關係與來源，圖層可切換當代國界、比較快照以及下載 GeoJSON。也可以從選單開啟地理測驗，並從答案回到有來源的事件與地圖。
 
 [架構與原版稽核](docs/ARCHITECTURE.md) · [開發計畫](docs/DEVELOPMENT_PLAN.md) · [開發進度](docs/PROGRESS.md) · [歷史撰寫規範](docs/HISTORICAL_STYLE_GUIDE.md) · [部署](docs/DEPLOYMENT.md)
+
+## 選用本地 MCP
+
+在 MCP 用戶端以 `node` 啟動 `scripts/europe/mcp-server.mjs`，參數使用此檔案的絕對路徑。支援目錄搜尋、含書目的文章查閱、指定年份的事件與疆域快照。工具透過標準輸出入讀取本機資料。
 
 ## 原版及授權
 
